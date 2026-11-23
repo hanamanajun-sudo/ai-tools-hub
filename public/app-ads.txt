@@ -162,3 +162,8 @@ pubmatic.com, 167130, RESELLER, 5d62403b186f2ace
 pubmatic.com, 165874, RESELLER, 5d62403b186f2ace
 pubmatic.com, 159501, RESELLER, 5d62403b186f2ace
 videoheroes.tv, 212499, RESELLER, 064bc410192443d8
+
+# Added 2026-11-24 from the Unity Monetization "missing authorized sellers" list
+monetrix.ai, 10761, RESELLER
+playdigo.com, 1965, RESELLER
+start.io, 131192070, RESELLER
