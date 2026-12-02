@@ -4,7 +4,7 @@ import { ArrowRight, Calendar } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { WorkCard, MakingCard } from "@/components/work-card";
-import { getPosts } from "@/lib/notion";
+import { getPosts } from "@/lib/posts";
 import { LIVE_WORKS, MAKING_WORKS } from "@/lib/works";
 import { CATEGORY_COLORS, DEFAULT_CATEGORY_COLOR } from "@/lib/post-categories";
 
@@ -14,7 +14,7 @@ import { CATEGORY_COLORS, DEFAULT_CATEGORY_COLOR } from "@/lib/post-categories";
 //
 // revalidate(시간 기반 ISR)는 OpenNext Cloudflare에서 큐 설정이 필수인데 이 프로젝트엔 큐가 없어
 // 동시 요청 시 재검증이 멈춘다(실측 Error 1102). 그래서 시간 기반 재검증 대신 매 요청 렌더링 —
-// 글 목록이 Notion에서 오므로 빌드 시점에 얼어붙지 않게 force-dynamic을 명시한다.
+// (글은 빌드 때 번들에 들어가지만, 렌더링 방식은 그대로 둔다 — 바꾸면 증분 캐시 위험이 다시 생긴다.)
 export const dynamic = "force-dynamic";
 
 const BASE_URL = "https://ktoolu.com";

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { Calendar, Tag, X } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { getPosts } from "@/lib/notion";
+import { getPosts } from "@/lib/posts";
 import { ALL_CATEGORIES, CATEGORY_COLORS, DEFAULT_CATEGORY_COLOR } from "@/lib/post-categories";
 
 export const metadata: Metadata = {

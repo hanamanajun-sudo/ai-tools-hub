@@ -1,0 +1,53 @@
+---
+title: "Claude Code 슬래시 커맨드 — 반복 작업을 단 한 줄로 끝내는 법"
+description: "/code-review, /feature-dev처럼 자주 쓰는 작업을 커맨드 하나로 끝내는 슬래시 커맨드. 직접 만드는 법과 실전 예시를 정리했습니다."
+category: "AI 개발 · 자동화"
+tags: []
+publishedAt: 2026-05-23
+cover: ""
+noIndex: false
+---
+<p>"코드 리뷰할 때마다 같은 말을 매번 입력하는 게 귀찮다"는 생각, 해보신 적 있으신가요? 슬래시 커맨드를 만들면 <code>/code-review</code>라고 한 줄만 쳐도 됩니다.</p>
+<h2>슬래시 커맨드가 뭔가요?</h2>
+<p>슬래시 커맨드는 자주 쓰는 프롬프트를 파일로 저장해두고, 짧은 명령어로 불러 쓰는 기능입니다.</p>
+<p>매번 이렇게 입력하는 대신:</p>
+<blockquote>"현재 코드에서 버그, 보안 취약점, 성능 문제를 찾아줘. TypeScript 타입 오류도 확인해줘. 심각도 순으로 정리해줘."</blockquote>
+<p>이렇게만 입력하면 됩니다:</p>
+<blockquote><code>/code-review</code></blockquote>
+<h2>어떻게 만드나요?</h2>
+<p>프로젝트 루트의 <code>.claude/commands/</code> 폴더에 마크다운 파일을 만들면 됩니다.</p>
+<pre><code class="language-javascript">프로젝트/
+  .claude/
+    commands/
+      code-review.md    → /code-review
+      feature-dev.md    → /feature-dev
+      commit.md         → /commit</code></pre>
+<p>파일 내용이 곧 프롬프트입니다.</p>
+<p><a href="http://code-review.md/"><strong>code-review.md</strong></a><strong> 예시:</strong></p>
+<pre><code class="language-markdown">현재 변경된 코드를 리뷰해줘.
+
+확인 항목:
+- 버그나 논리 오류
+- 보안 취약점 (SQL Injection, XSS 등)
+- 성능 문제
+- TypeScript 타입 오류
+- 함수/변수 네이밍
+
+심각도 높은 순으로 정리하고, 각 항목마다 수정 코드 예시도 같이 줘.</code></pre>
+<h2>인수(argument) 넘기기</h2>
+<p><code>$ARGUMENTS</code>를 쓰면 커맨드에 추가 정보를 넣을 수 있어요.</p>
+<p><a href="http://feature-dev.md/"><strong>feature-dev.md</strong></a><strong> 예시:</strong></p>
+<pre><code class="language-markdown">다음 기능을 개발해줘: $ARGUMENTS
+
+순서:
+1. 요구사항 분석 및 질문
+2. 구현 계획 제시
+3. 코드 작성
+4. 테스트 케이스 작성</code></pre>
+<p>사용할 때: <code>/feature-dev 로그인 페이지에 소셜 로그인 추가</code></p>
+<h2>자주 쓰는 커맨드 아이디어</h2>
+<div class="table-wrap"><table><thead><tr><th>커맨드</th><th>용도</th></tr></thead><tbody><tr><td><code>/code-review</code></td><td>변경된 코드 전체 리뷰</td></tr><tr><td><code>/feature-dev</code></td><td>새 기능 개발 시작</td></tr><tr><td><code>/commit</code></td><td>변경사항 분석 후 커밋 메시지 작성</td></tr><tr><td><code>/refactor</code></td><td>선택한 코드 리팩터링</td></tr><tr><td><code>/docs</code></td><td>함수/컴포넌트 문서화</td></tr><tr><td><code>/debug</code></td><td>에러 원인 분석 및 수정</td></tr><tr><td><code>/test</code></td><td>테스트 코드 작성</td></tr></tbody></table></div>
+<h2>전역 커맨드 설정</h2>
+<p>프로젝트마다 중복 만들기 싫다면 <code>~/.claude/commands/</code>에 넣으면 됩니다. 모든 프로젝트에서 공통으로 사용할 수 있어요.</p>
+<pre><code class="language-javascript">~/.claude/commands/              # macOS/Linux
+C:\Users\사용자명\.claude\commands\   # Windows</code></pre>

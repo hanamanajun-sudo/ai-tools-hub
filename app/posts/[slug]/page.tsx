@@ -5,7 +5,7 @@ import { ArrowLeft, Calendar, Clock, Tag } from "lucide-react";
 import { ShareButtons } from "@/components/share-buttons";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { getPost } from "@/lib/notion";
+import { getPost } from "@/lib/posts";
 import { breadcrumbJsonLd, safeJsonLd } from "@/lib/breadcrumb";
 import { CATEGORY_COLORS, CATEGORY_GRADIENTS, DEFAULT_CATEGORY_COLOR, DEFAULT_CATEGORY_GRADIENT } from "@/lib/post-categories";
 
@@ -13,7 +13,7 @@ type Props = { params: Promise<{ slug: string }> };
 
 const BASE_URL = "https://ktoolu.com";
 
-// force-dynamic: 빌드 시 정적 생성 안 함 → Worker에서 렌더링 → R2 접근 가능 → 이미지 영구 캐싱
+// force-dynamic: 예전(Notion·R2 시절)부터 유지하는 렌더링 방식. 글 데이터는 번들에 있다.
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

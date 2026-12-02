@@ -1,0 +1,55 @@
+---
+title: "GitHub에서 한국어로 검색해서 결과 나오게 하는 5가지 방법"
+description: "GitHub 영어 장벽을 느끼는 한국 개발자를 위한 실전 소개. AI 도구부터 크롬 확장까지 바로 쓸 수 있는 5가지 방법 정리."
+category: "AI 개발 · 자동화"
+tags: []
+publishedAt: 2026-06-03
+cover: ""
+noIndex: false
+---
+<p>저는 GitHub를 정말 좋아합니다. 수많은 오픈소스, 훌륨한 코드, 이슈 해결 사례들이 넘쳐나죠. 그런데 한 가지 큰 단점이 있습니다. <strong>한국어로 검색이 제대로 안 된다</strong>는 거예요.</p>
+<p>한국어로 검색하면 한국어로 올라온 레포나 이슈만 나오고, 그동안 쌓인 방대한 영어 콘텐츠는 거의 놓칙니다. 영어가 익숙하지 않으면 GitHub를 쓸 때마다 괜히 거리감이 느껴지더라고요. "이거 검색해야 하는데... 뭐라고 영어로 쳐야 하지?"라는 그 순간이 쌓이면 결국 GitHub 자체를 멀리하게 됩니다.</p>
+<p>그래서 오늘은 <strong>한국어로 질문해도 GitHub의 영어 데이터를 잘 찾아주고, 결과를 한글로 돌려주는 실전 방법 5가지</strong>를 정리했습니다. 저처럼 영어 장벽 느끼시는 분들에게 도움이 되길 바랍니다.</p>
+<hr />
+<h2>1. GitHub Copilot Chat / Cursor IDE</h2>
+<p>VS Code나 Cursor 안에서 직접 한국어로 물어보세요.</p>
+<ul><li>"GitHub에서 이 에러 해결한 Issue 찾아줘"</li><li>"이 기능 구현한 오픈소스 라이브러리 추천해줘"</li><li>"[특정 에러 메시지] 해결책 찾아줘"</li></ul>
+<p>Copilot이 GitHub 데이터를 실시간으로 검색·분석해서 한국어로 답변합니다. <strong>IDE 안에 있기 때문에 바로 코드로 적용할 수 있다</strong>는 게 가장 큰 장점입니다.</p>
+<hr />
+<h2>2. Perplexity AI / Claude / ChatGPT에 직접 위임</h2>
+<p>가장 빠르고 실용적인 방법입니다. AI 챗봇에게 이렇게 직접 부탁하세요.</p>
+<blockquote>"GitHub에서 [원하는 기능] 하는 오픈소스 찾아서 한글로 설명해줘"</blockquote>
+<blockquote>"이 에러 메시지를 해결한 GitHub Issue나 Stack Overflow 글 찾아서 요약해줘"</blockquote>
+<p>특히 <strong>Perplexity AI</strong>는 웹 실시간 검색이 강점으로, 출처 링크와 함께 한글 요약을 제공합니다. Claude, ChatGPT도 비슷하게 잘 작동해요.</p>
+<p>다만 AI 요약 특성상 <strong>출처 링크를 꼭 직접 확인하는 습관</strong>이 중요합니다. 가끔 없는 내용을 만들어내는 경우(환각)가 있거든요.</p>
+<hr />
+<h2>3. Google로 site:<a href="http://github.com/">github.com</a> 검색 + 키워드 번역</h2>
+<p>설치도 가입도 필요 없는 가장 간단한 방법입니다.</p>
+<p>구글 검색창에 이렇게 입력하세요.</p>
+<pre><code class="language-javascript">site:github.com JWT authentication FastAPI example</code></pre>
+<p>영어 키워드가 막한다면 <strong>파파고 또는 DeepL로 한국어 키워드를 먼저 영어로 번역</strong>한 뒤 GitHub 검색란에 넣는 방법도 있습니다. 단순하지만 의외로 정확도가 높아서, 복잡한 도구 없이도 원하는 레포와 이슈를 찾을 수 있습니다.</p>
+<hr />
+<h2>4. <a href="http://grep.app/">Grep.app</a> (코드 중심 검색 특화)</h2>
+<p><a href="http://grep.app/"><strong>grep.app</strong></a>(Vercel이 2024년 11월 공식 인수)은 수백만 개의 GitHub 레포를 코드 수준에서 초고속으로 검색할 수 있는 도구입니다.</p>
+<p>에러 메시지나 특정 함수명을 그대로 붙여넣어 검색하면 전 세계 프로젝트에서 어떻게 쓰이는지 바로 확인할 수 있어서, 특정 라이브러리 사용 예제를 찾을 때 특히 유용합니다.</p>
+<p>다만 한국어로 개념을 설명해서 찾기보다 <strong>영어 키워드·코드 스니펫 검색에 더 적합</strong>합니다.</p>
+<hr />
+<h2>5. Sourcegraph + Cody AI</h2>
+<p>기업용 코드 검색 플랫폼 <strong>Sourcegraph</strong>와 AI 어시스턴트 <strong>Cody</strong>의 조합입니다.</p>
+<p>Cody에게 한국어로 물어보면 GitHub 전체를 검색해 답변해줍니다. 복잡한 코드베이스 이해나 아키텍처 파악할 때 특히 강력합니다.</p>
+<p>⚠️ <strong>주의</strong>: 2025년 7월부터 Cody는 <strong>Sourcegraph Enterprise 전용</strong>으로 변경되었습니다. 개인 사용자 무료 플랜은 종료되었으므로, 기업/팀 환경이 아닌 경우 앞의 방법들을 먼저 시도해보세요.</p>
+<hr />
+<h2>나의 선택: GitHub 한국어 크롬 확장 프로그램</h2>
+<p>사실 저도 위의 방법들을 이것저것 써봤는데, 제가 선택한것은 <strong>일상적인 GitHub 사용에서 가장 먼저 효과를 본 건 의외로 가장 단순한 것</strong>이었습니다. </p>
+<p>크롬 웹스토어에서 <strong>"GitHub 한국어"</strong> 확장 프로그램을 설치하는 것입니다.</p>
+<p><strong>설치 링크</strong>: <a href="https://chromewebstore.google.com/detail/github-%ED%95%9C%EA%B5%AD%EC%96%B4-github-korean/fkddfdhkgfneiibakfdhgpbkkcnnlook?hl=ko">https://chromewebstore.google.com/detail/github-%ED%95%9C%EA%B5%AD%EC%96%B4-github-korean/fkddfdhkgfneiibakfdhgpbkkcnnlook?hl=ko</a></p>
+<p>이 확장을 설치하면 GitHub UI 자체가 한국어로 바뀌어서 인터페이스에서 오는 심리적 거리감이 확 줄어듭니다. 코드와 이슈 내용 자체가 번역되는 건 아니지만, <strong>"이 버튼이 뭐지? 이 메뉴가 뭐지?"</strong> 하는 UI 장벽이 사라지는 것만으로도 GitHub가 훨씬 편해졌어요.</p>
+<p>물론 한국어로 검색하고 결과를 얻는 것은 아니지만</p>
+<p>일단 UI 친숙함이 생기니까 영어 이슈나 문서도 번역기 돌려가며 읽을 마음이 생기더라고요. <strong>심리적 장벽을 낮추는 게 먼저</strong>였던 거죠.</p>
+<p>현재 이 확장을 설치하고 사용 중인데, 매우 만족하고 있습니다. GitHub에 거리감 느끼시는 분이라면 일단 이것부터 설치해보시길 강력히 추천합니다.</p>
+<p>(쓰다보니 이 확장 프로그램으로 유도하는듯한 늬앙스가 되었는데;;; 절대 이 확장 프로그램과 관련 없습니다. 여러가지 방법이 존재한다는것을 알려주는 블로그이니 본인에게 맞는 방법을 찾아보세요)</p>
+<hr />
+<h2>정리</h2>
+<div class="table-wrap"><table><thead><tr><th>방법</th><th>특징</th><th>난이도</th></tr></thead><tbody><tr><td>Copilot Chat / Cursor</td><td>IDE 내에서 한국어로 GitHub 검색</td><td>보통</td></tr><tr><td>Perplexity / Claude / ChatGPT</td><td>출처 포함 한글 요약</td><td>매우 쉬움</td></tr><tr><td>Google site:<a href="http://github.com/">github.com</a>  • 번역</td><td>설치 없이 바로 가능한 MVP</td><td>매우 쉬움</td></tr><tr><td><a href="http://grep.app/">Grep.app</a></td><td>코드·에러 기반 초고속 검색</td><td>쉬움</td></tr><tr><td>Sourcegraph + Cody</td><td>기업급 코드베이스 탐색 (Enterprise 전용)</td><td>보통</td></tr><tr><td><strong>GitHub 한국어 확장</strong></td><td><strong>UI 한국어화로 심리적 거리감 해소</strong></td><td><strong>매우 쉬움</strong></td></tr></tbody></table></div>
+<p>GitHub를 멀리하고 있었다면, 오늘부터 하나씩 시도해보세요. 저처럼 한국어 확장 하나로 갑자기 GitHub가 친숙해지는 경험을 하실 수도 있습니다.</p>
+<p></p>

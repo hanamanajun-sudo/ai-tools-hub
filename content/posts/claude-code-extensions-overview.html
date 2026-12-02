@@ -1,0 +1,20 @@
+---
+title: "Claude Code 확장 도구 3가지 — MCP, 슬래시 커맨드, 훅 한눈에 보기"
+description: "Claude Code를 훨씬 강력하게 만드는 세 가지 확장 도구. 각각 뭐가 다르고 언제 써야 하는지, 처음 접하는 분들을 위해 쉽게 정리했습니다."
+category: "AI 개발 · 자동화"
+tags: []
+publishedAt: 2026-05-23
+cover: ""
+noIndex: false
+---
+<p>Claude Code를 쓰다 보면 이런 생각이 드는 시점이 옵니다. "이걸 매번 직접 시켜야 하나?" "Notion이랑 연결할 수는 없나?" "반복되는 작업을 자동화할 수 없을까?"</p>
+<p>그 해답이 바로 Claude Code의 세 가지 확장 도구, <strong>MCP 서버</strong>, <strong>슬래시 커맨드</strong>, <strong>훅(Hooks)</strong>입니다.</p>
+<h2>세 가지가 어떻게 다른가요?</h2>
+<p>세 도구는 역할이 완전히 다릅니다. 간단하게 비유하면 이렇습니다.</p>
+<ul><li><strong>MCP 서버</strong>: Claude의 손발을 늘리는 것. Notion, Slack, GitHub 같은 외부 서비스를 Claude가 직접 다룰 수 있게 연결해줍니다.</li><li><strong>슬래시 커맨드</strong>: 자주 쓰는 작업을 단축키로 만드는 것. <code>/code-review</code>라고 입력하면 Claude가 정해진 방식으로 코드 리뷰를 시작합니다.</li><li><strong>훅(Hooks)</strong>: Claude가 알아서 움직이게 만드는 것. 특정 이벤트가 발생하면 자동으로 실행됩니다.</li></ul>
+<h2>언제 뭘 써야 하나요?</h2>
+<div class="table-wrap"><table><thead><tr><th>상황</th><th>쓸 도구</th></tr></thead><tbody><tr><td>Notion에 글 자동 등록하고 싶을 때</td><td>MCP 서버</td></tr><tr><td>코드 리뷰를 매번 같은 방식으로 받고 싶을 때</td><td>슬래시 커맨드</td></tr><tr><td>커밋할 때마다 자동으로 lint 실행하고 싶을 때</td><td>훅</td></tr><tr><td>슬랙 메시지를 Claude가 보내게 하고 싶을 때</td><td>MCP 서버</td></tr><tr><td>새 기능 개발 시 항상 같은 프롬프트로 출발하고 싶을 때</td><td>슬래시 커맨드</td></tr></tbody></table></div>
+<h2>같이 써도 되나요?</h2>
+<p>당연히 됩니다. 오히려 조합해서 쓸 때 진가가 드러납니다.</p>
+<p>예를 들어 <code>/feature-dev</code> 슬래시 커맨드로 작업을 시작하고, MCP로 연결된 GitHub에 자동으로 브랜치를 만들고, 커밋할 때 훅이 자동으로 코드 리뷰를 돌리는 식으로 연결할 수 있어요.</p>
+<p>처음에는 하나씩 써보다가, 익숙해지면 조합하는 걸 추천합니다. 다음 글에서 각각 설치부터 실전 활용법까지 자세히 다루겠습니다.</p>

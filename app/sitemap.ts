@@ -1,5 +1,5 @@
 import { MetadataRoute } from "next";
-import { getPosts } from "@/lib/notion";
+import { getPosts } from "@/lib/posts";
 
 const BASE_URL = "https://ktoolu.com";
 
