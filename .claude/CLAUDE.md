@@ -27,6 +27,17 @@ ktoolu.com 본체. 콘셉트는 "직접 만든 것과, 그걸 만들며 써본 �
 - 새 글 = 파일 추가 + push. 글 주소(slug)는 바꾸지 말 것(검색 노출).
 - 2026-12-02 이전엔 Notion DB 2개를 요청마다 읽었다. 그 DB는 백업으로 남아 있을 뿐 사이트는 읽지 않는다.
 
+## 프롬프트 도감(/atlas) — 2026-12-03 기반 구축
+- 데이터: `content/atlas/YYYY-MM-DD-<slug>.json` + `public/images/atlas/<slug>/`. **작성 규격·검증 기준은 `content/atlas/README.md`가 정본.**
+- 흐름: `scripts/lib/atlas-core.mjs`(검증) → `scripts/build-atlas.mjs`(검증 실패 시 빌드 중단, `lib/generated/atlas-*.ts` 생성) → `lib/atlas.ts`.
+  PR·배포 검증은 `node scripts/validate-atlas.mjs`(`npm run validate:atlas`). deploy.yml의 validate 잡이 배포를 막는다.
+- 라우트: `/atlas`(허브), `/atlas/[volume]`, `/atlas/c/[category]`. 카드 단독 URL 없음(앵커 `#c-01`).
+- **볼륨이 0개면 라우트는 404, 메뉴·푸터·사이트맵에도 안 나온다.** 첫 볼륨이 머지되면 자동으로 나타난다.
+- 이미지는 `<img>` 직접(이 배포에서 `/_next/image`는 404). WebP·350KB 이하·width/height 고정.
+- 제휴 링크는 `lib/affiliate.ts`에서만. 승인·조건 확정 전에는 `affiliateUrl`을 비워 둔다(추측 금지).
+- 영어판(aishotatlas.blogspot.com) 짝은 볼륨의 `enUrl` → hreflang. 영어판 쪽에도 ko 링크가 있어야 유효.
+- 자동 생성 담당(다른 AI)은 `content/atlas/**`, `public/images/atlas/**`만 쓴다. 머지는 사람(첫 3~5볼륨은 눈으로 확인).
+
 ## 남은 외부 서비스
 - **Notion은 대기명단 쓰기(`/api/waitlist`)에만** 쓴다. 시크릿 `NOTION_API_KEY_KTOOLU`(Worker 런타임),
   `NOTION_WAITLIST_DB_ID_KTOOLU`(wrangler vars). 대체하려면 D1/폼 서비스 필요.
