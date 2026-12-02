@@ -3,6 +3,17 @@
 > 2026-09-12부로 이 저장소가 **ktoolu.com 본체**가 되었다. 구 ktoolu.com 코드베이스
 > (`클로드cowork/ktoolu.com`, Vercel)는 더 이상 도메인을 서빙하지 않는다.
 
+## 2026-12-02 — Next.js 보안 업그레이드, Supabase 폐기, 글 저장소를 Notion에서 파일로
+
+- **업그레이드(`144aad9`)**: next 16.2.6→16.4.6, @opennextjs/cloudflare 1.19.11→1.20.19, wrangler 4.94→4.170. 운영 의존성 취약점 7→2건.
+- **Supabase 제거(`c8eb8b9`)**: 프로젝트가 사라져(DNS 조회 불가) `/prompts`가 비어 있었음. 코드·패키지·환경변수·방침 문구 제거, `/prompts/*`는 410.
+- **글 저장소 전환(`c8d8d11`)**: Notion API를 요청마다 호출하던 구조라 요청이 몰리면 글이 404가 됐고(검색 로봇 위험),
+  Notion 호스팅 이미지는 URL이 1시간 만료됐다. 라이브 13편을 `content/posts/*.html` + `public/post-images/`로 이전. 글 주소 불변.
+  라이브 확인: 글 13편 200·바이트 수 동일, 이미지 8장 200, 사이트맵 21개.
+- **Notion은 대기명단 쓰기에만 남김.** 미사용 GitHub 시크릿(`NOTION_API_KEY`, `NOTION_BLOG_DATABASE_ID`, `NEXT_PUBLIC_SUPABASE_*`)은 삭제 가능.
+- 교훈: 로컬 부하 시험이 라이브와 같은 Notion 키를 써서 라이브 글이 한 번 404가 됐다(추정). 외부 API를 부르는 시험은 키를 분리할 것.
+- 이 문서의 이전 섹션(Supabase·Notion·ai.ktoolu 언급)은 당시 기록이며 현재와 다를 수 있음. 현재 구조는 `.claude/CLAUDE.md`.
+
 ## 2026-10-17~18 — 애드센스 반려 대응: 콘셉트 재정의, 글 정리, 메인 리뉴얼
 
 > 새 세션은 이 섹션의 "현재 상태"와 "다음에 할 일"부터 읽을 것.
