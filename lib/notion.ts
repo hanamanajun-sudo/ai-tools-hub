@@ -245,7 +245,7 @@ function flattenBlocks(blocks: NotionBlock[]): NotionBlock[] {
   return blocks.flatMap((b) => [b, ...(b.children ? flattenBlocks(b.children) : [])]);
 }
 
-// Pre-resolve Notion-hosted images → Supabase permanent URLs
+// Pre-resolve Notion-hosted images → permanent URLs
 async function resolveImageBlocks(blocks: NotionBlock[]): Promise<Map<string, string>> {
   const map = new Map<string, string>();
   const imageBlocks = flattenBlocks(blocks).filter(

@@ -105,7 +105,6 @@ const SECTIONS: { title: string; body: React.ReactNode }[] = [
             </a>
           </li>
           <li><b>Cloudflare</b> — 사이트 호스팅 및 이미지 저장. 접속 로그가 서버에 기록됩니다.</li>
-          <li><b>Supabase</b> — AI 도구 소개 페이지의 프롬프트·모델 랭킹 데이터 저장(읽기 전용, 이용자가 직접 입력하는 정보 없음).</li>
           <li>
             <b>Google AdSense</b> — 광고 게재. 광고 쿠키가 사용됩니다.{" "}
             <a
