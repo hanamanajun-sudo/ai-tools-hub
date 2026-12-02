@@ -22,7 +22,12 @@ export function buildAtlas({ quiet = false } = {}) {
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || b.volume - a.volume);
 
   for (const v of sorted) {
-    fs.writeFileSync(path.join(volDir, `${v.slug}.ts`), `export default ${JSON.stringify(v)};\n`);
+    // JSON 리터럴은 타입이 넓게 잡혀(schemaVersion: number 등) AtlasVolume과 안 맞으므로 단언한다.
+    // 모양은 validate-atlas가 보증한다.
+    fs.writeFileSync(
+      path.join(volDir, `${v.slug}.ts`),
+      `import type { AtlasVolume } from "../../atlas-types";\n\nexport default ${JSON.stringify(v)} as unknown as AtlasVolume;\n`
+    );
   }
 
   const metas = sorted.map((v) => ({
