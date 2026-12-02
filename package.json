@@ -3,11 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node scripts/build-posts.mjs && next dev",
-    "build": "node scripts/build-posts.mjs && next build",
+    "dev": "node scripts/build-posts.mjs && node scripts/build-atlas.mjs && next dev",
+    "build": "node scripts/build-posts.mjs && node scripts/build-atlas.mjs && next build",
     "start": "next start",
     "lint": "eslint",
-    "build:worker": "node scripts/build-posts.mjs && opennextjs-cloudflare build",
+    "validate:atlas": "node scripts/validate-atlas.mjs",
+    "build:worker": "node scripts/build-posts.mjs && node scripts/build-atlas.mjs && opennextjs-cloudflare build",
     "preview": "npm run build:worker && wrangler dev",
     "deploy": "npm run build:worker && opennextjs-cloudflare deploy"
   },

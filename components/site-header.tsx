@@ -1,11 +1,12 @@
 import Link from "next/link";
-import { Sparkles, BookOpen, Wrench, Info } from "lucide-react";
+import { Sparkles, BookOpen, Wrench, Info, LayoutGrid } from "lucide-react";
+import { ATLAS_COUNT } from "@/lib/generated/atlas-count";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 // 2026-10-18 리뉴얼: 내비는 작품 / 글 / 소개 세 개. 예전 2단(AI 도구 디렉터리 카테고리 줄)과
 // "프롬프트" 링크(robots.txt로 막은 페이지)는 뺐다.
 interface SiteHeaderProps {
-  activePage?: "blog" | "prompts" | "made" | "about";
+  activePage?: "blog" | "prompts" | "made" | "about" | "atlas";
   blogCount?: number;
 }
 
@@ -33,6 +34,12 @@ export function SiteHeader({ activePage, blogCount }: SiteHeaderProps) {
             </Link>
 
             <nav aria-label="주 메뉴" className="flex items-center gap-1">
+              {ATLAS_COUNT > 0 && (
+                <Link href="/atlas" className={navClass(activePage === "atlas")}>
+                  <LayoutGrid className="h-4 w-4" />
+                  <span className="hidden sm:inline">도감</span>
+                </Link>
+              )}
               <Link href="/made" className={navClass(activePage === "made")}>
                 <Wrench className="h-4 w-4" />
                 <span className="hidden sm:inline">작품</span>

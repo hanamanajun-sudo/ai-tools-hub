@@ -4,8 +4,25 @@ on:
   push:
     branches: [master, main]
 
+# 배포가 겹치지 않게 한 줄로 세운다(매일 PR이 연달아 머지될 때 앞선 배포를 취소하지 않음)
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
 jobs:
+  # 도감 데이터 검증 — 실패하면 배포하지 않는다(scripts/validate-atlas.mjs)
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate atlas data
+        run: node scripts/validate-atlas.mjs
+
   deploy:
+    needs: validate
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

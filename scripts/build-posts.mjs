@@ -51,7 +51,8 @@ function parsePost(file) {
 const files = fs.existsSync(srcDir) ? fs.readdirSync(srcDir).filter((f) => f.endsWith(".html")) : [];
 const posts = files.map(parsePost).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug));
 
-fs.rmSync(outDir, { recursive: true, force: true });
+// outDir 전체를 지우지 않는다 — 도감(build-atlas.mjs)도 lib/generated/를 쓴다.
+fs.rmSync(bodyDir, { recursive: true, force: true });
 fs.mkdirSync(bodyDir, { recursive: true });
 
 for (const p of posts) {

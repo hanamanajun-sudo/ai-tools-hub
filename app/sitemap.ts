@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next";
 import { getPosts } from "@/lib/posts";
+import { getAtlasVolumes, getActiveCategories } from "@/lib/atlas";
 
 const BASE_URL = "https://ktoolu.com";
 
@@ -36,10 +37,26 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...(post.publishedAt ? { lastModified: new Date(post.publishedAt) } : {}),
   }));
 
-  const staticPaths = ["", "/posts", "/about", "/contact", "/privacy", "/story", "/made", "/guides/line-sticker-size"];
+  // 도감: 볼륨이 있을 때만. lastModified는 데이터의 실제 updatedAt(가짜 신선도 신호 방지).
+  const atlasVolumes = await getAtlasVolumes();
+  const atlasPages: MetadataRoute.Sitemap =
+    atlasVolumes.length === 0
+      ? []
+      : [
+          { url: `${BASE_URL}/atlas`, lastModified: new Date(atlasVolumes.reduce((m, v) => (v.updatedAt > m ? v.updatedAt : m), "")) },
+          ...getActiveCategories().map((c) => ({
+            url: `${BASE_URL}/atlas/c/${c.key}`,
+            lastModified: new Date(
+              atlasVolumes.filter((v) => v.category === c.key).reduce((m, v) => (v.updatedAt > m ? v.updatedAt : m), "")
+            ),
+          })),
+          ...atlasVolumes.map((v) => ({ url: `${BASE_URL}/atlas/${v.slug}`, lastModified: new Date(v.updatedAt) })),
+        ];
+
+  const staticPaths =["", "/posts", "/about", "/contact", "/privacy", "/story", "/made", "/guides/line-sticker-size"];
   const staticPages: MetadataRoute.Sitemap = staticPaths.map((path) => ({
     url: `${BASE_URL}${path}`,
   }));
 
-  return [...staticPages, ...postPages];
+  return [...staticPages, ...atlasPages, ...postPages];
 }

@@ -1,0 +1,22 @@
+name: Validate atlas
+
+# 도감 PR이 올라오면 머지 전에 검증한다. (배포 워크플로의 validate 잡과 같은 스크립트)
+on:
+  pull_request:
+    paths:
+      - 'content/atlas/**'
+      - 'public/images/atlas/**'
+      - 'scripts/validate-atlas.mjs'
+      - 'scripts/build-atlas.mjs'
+      - 'scripts/lib/atlas-core.mjs'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate atlas data
+        run: node scripts/validate-atlas.mjs

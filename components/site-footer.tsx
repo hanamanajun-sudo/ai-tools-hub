@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { Sparkles } from "lucide-react";
+import { ATLAS_COUNT } from "@/lib/generated/atlas-count";
 
 const NAV_LINKS = [
+  ...(ATLAS_COUNT > 0 ? [{ href: "/atlas", label: "도감" }] : []),
   { href: "/made", label: "작품" },
   { href: "/posts", label: "글" },
 ];
