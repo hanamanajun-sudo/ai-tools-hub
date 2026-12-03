@@ -3,7 +3,58 @@
 > 2026-09-12부로 이 저장소가 **ktoolu.com 본체**가 되었다. 구 ktoolu.com 코드베이스
 > (`클로드cowork/ktoolu.com`, Vercel)는 더 이상 도메인을 서빙하지 않는다.
 
+## 2026-12-03 — 프롬프트 도감(/atlas) 구축·첫 공개, 그리드 개편
+
+> **새 세션은 여기부터 읽을 것.** 도감 규격 정본은 `content/atlas/README.md`, 코드 구조는 `.claude/CLAUDE.md`.
+> 리뉴얼 논의·결정은 슬랙 #ktoolu 스레드(https://junonworld.slack.com/archives/C0CNGJD38C9/p1796138547455089).
+
+### 현재 상태
+- **라이브**: `/atlas`(카드 그리드 + 테마별 가이드), `/atlas/camera-angles`(Vol.01 구도·앵글, 카드 8장), `/atlas/c/angle`.
+  상단 메뉴 "도감", 사이트맵 24개(정적 8 + 도감 3 + 글 13). 기존 페이지 변화 없음.
+- **역할 분담**: 대박(다른 AI)이 볼륨 JSON·이미지를 `content/atlas/**`, `public/images/atlas/**`에만 PR로 올림.
+  PC 쪽(Claude Code)은 코드·설정·검증. **머지는 주논 확인 후**(첫 3~5볼륨은 눈으로 확인). master 머지 = 자동 배포.
+- **PR #2(Vol.01)** 대박이 주논 승인으로 머지(`fbdc4d1`).
+
+### 한 일 (커밋)
+1. `310e832` 도감 기반 — 라우트 3개(`/atlas`, `/atlas/[volume]`, `/atlas/c/[category]`), `scripts/validate-atlas.mjs`
+   (스키마·카드 6~30장·볼륨 4,000자·카드 300자·이미지 존재/350KB/실제 크기 일치·alt·프롬프트 한 줄·볼륨 간 3문장 연속 중복·금지 상투구),
+   `build-atlas.mjs`(검증 실패 시 빌드 중단), deploy.yml에 validate 잡 + `concurrency`, 도감 PR 전용 검증 워크플로.
+   볼륨 0개면 경로 404·메뉴/사이트맵 미노출.
+2. `e02accb` `lastVerified` 선택 필드화 — "마지막 검증일"은 **실제 모델에 다시 돌려 확인한 날만** 표시(없으면 숨김).
+   검증기의 "오늘"을 한국 시간(KST) 기준으로.
+3. PR #2에 직접 수정 `5712eeb` — 삭제된 영어판 `enUrl` 제거, 독자용 본문에서 art.ktoolu 내부 이력 삭제.
+4. `cef34d9` 주논 라이브 피드백 반영 — 볼륨 페이지 카드를 독립 박스로(사진은 박스 위쪽 끝까지),
+   `/atlas`를 전체 카드 그리드로(카테고리 탭·총 장수·최신순/볼륨순·랜덤 하나·♡즐겨찾기(localStorage)·바로 복사).
+   `build-atlas`가 카드 인덱스(`lib/generated/atlas-cards.ts`) 생성. 카드 선택 필드 `thumb`(그리드용 640px WebP, 100KB 이하) 추가.
+
+### 주논 확정 사항
+- 경로 `/atlas`, 메뉴명 "도감". 카드 단독 URL 없음(앵커 `#c-01`).
+- **도감 톤 = 사진·촬영 프롬프트 대백과.** 주논이 모든 모델을 직접 써볼 필요 없음. 이미지는 AI 생성이라고 밝히고,
+  모델별 팁은 "알려진 경향·작성 주의점"으로. 실제로 돌려본 것만 경험으로 쓴다(Vol.01 팁 24개는 실사용 확인 0건 → 표현 수정함).
+- 모델 비교 이미지는 넣지 않음. 이미지 생성은 대박 담당.
+- 영어판 aishotatlas(Blogspot)는 삭제. hreflang 없음. 영어가 필요해지면 ktoolu 안(`/en/atlas` 등)에서.
+- 매일 = 기존 볼륨에 카드 추가, 새 볼륨(새 URL)은 주 2개 이하. 제휴는 볼륨 하단 "관련 도구"만,
+  제휴 URL은 조건 확정 전까지 `lib/affiliate.ts`에서 비워 둠(지금은 블록이 화면에 안 나옴).
+
+### 다음에 할 일
+- [ ] 대박의 **Vol.02 「의상·스타일 — 고스트 룩북」 PR** 확인(검증 결과 + 내용 품질 + `thumb` 포함 여부) → 주논 머지.
+- [ ] Vol.01에 `thumb` 추가(대박, 여유 될 때).
+- [ ] "포즈" 카테고리가 필요하면 `lib/atlas.ts`의 `ATLAS_CATEGORIES`와 `scripts/lib/atlas-core.mjs`의 `CATEGORIES`, 타입에 추가.
+- [ ] 화면 확인: 브라우저 확장이 연결되지 않아 그리드·카드 박스·♡·랜덤은 HTML로만 검증했다. 모바일 실기 확인 필요.
+- [ ] art.ktoolu.com 정리: 남은 카드 1장(jp-street-snap-morning)은 Vol.01 c-01로 이관 완료. 301 규칙은 **와일드카드 금지**
+      (19+ URL `/p/selfie-beauty-filter`의 410을 덮음) — 개별 301로. 그 뒤 Pages 커스텀 도메인 해제·저장소 아카이브.
+- [ ] 애드센스 재심사: 도감 3볼륨 공개 + 2~4주 안정화 뒤 1회 요청.
+- [ ] 미사용 GitHub 시크릿 삭제(주논 직접): `NOTION_API_KEY`, `NOTION_BLOG_DATABASE_ID`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
+
+### 작업 요령(이번에 확인된 것)
+- Windows에선 OpenNext 미리보기가 안 됨 → Docker `node:22-bookworm`에서 `git archive` → `npm ci` → `npm run build:worker`
+  → `wrangler dev`로 시험. 실데이터 없이 빌드하면 안 보이는 오류가 있었음(생성 모듈 타입) — 가짜/실제 볼륨을 넣고 시험할 것.
+- 같은 셸에서 `wrangler dev &`를 띄운 뒤 `wait`를 쓰면 영원히 대기 — 동시요청 시험은 `wait $pids`로.
+- 라이브 확인은 주소마다 한 번씩만(부하 시험은 로컬에서만).
+
 ## 2026-12-02 — Next.js 보안 업그레이드, Supabase 폐기, 글 저장소를 Notion에서 파일로
+
+- **art 19+ 페이지 삭제**(art-ktoolu 저장소 `90ba6d2`): `/p/selfie-beauty-filter`와 이미지·영상은 Pages 미들웨어에서 410.
 
 - **업그레이드(`144aad9`)**: next 16.2.6→16.4.6, @opennextjs/cloudflare 1.19.11→1.20.19, wrangler 4.94→4.170. 운영 의존성 취약점 7→2건.
 - **Supabase 제거(`c8eb8b9`)**: 프로젝트가 사라져(DNS 조회 불가) `/prompts`가 비어 있었음. 코드·패키지·환경변수·방침 문구 제거, `/prompts/*`는 410.
