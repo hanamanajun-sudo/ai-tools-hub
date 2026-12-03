@@ -26,7 +26,7 @@ export type AtlasVolumeMeta = {
   description: string;
   publishedAt: string;
   updatedAt: string;
-  lastVerified: string;
+  lastVerified: string | null; // 실제 모델에서 다시 돌려 확인한 날. 없으면 표시 안 함
   cardCount: number;
   cover: AtlasImage;
   ogImage: AtlasImage | null;
@@ -46,7 +46,7 @@ export type AtlasVolume = {
   cards: AtlasCard[];
   publishedAt: string;
   updatedAt: string;
-  lastVerified: string;
+  lastVerified?: string; // 선택: 실제 모델에서 다시 돌려 확인한 날
   author: string;
   ogImage?: AtlasImage;
   enUrl?: string;
