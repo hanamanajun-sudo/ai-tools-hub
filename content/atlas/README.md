@@ -51,6 +51,7 @@
   "prompt": "영어 한 줄 …, 16:9 --ar 16:9",       // 줄바꿈 금지
   "tips": [ { "model": "Runway", "note": "…" } ],  // 1개 이상. 모델별 파라미터·실패 팁
   "image": { "src": "/images/atlas/camera-angles/c-01.webp", "width": 1672, "height": 941, "alt": "…" },
+  "thumb": { "src": "/images/atlas/camera-angles/c-01-thumb.webp", "width": 640, "height": 360 }, // 선택: /atlas 그리드용 축소본(폭 640px WebP, 100KB 이하). 없으면 원본을 씀
   "toolIds": []                                     // 선택
 }
 ```
@@ -63,6 +64,7 @@
 | 볼륨 본문 | 4,000자 이상 (`lede` + `howToUse` + 카드 본문) |
 | 카드 본문 | 300자 이상 (`when` + `body` + `tips[].note`) |
 | 이미지 | WebP, 350KB 이하, `width`/`height`가 실제 크기와 일치, `alt` 필수, 파일 존재 |
+| 그리드 썸네일(`thumb`, 선택) | WebP, 100KB 이하(권장 폭 640px·40~80KB), 실제 크기 일치 |
 | OG | WebP 또는 JPG, 300KB 이하 |
 | 날짜 | `YYYY-MM-DD`, **한국 시간(KST) 기준** 미래 날짜 금지, `updatedAt ≥ publishedAt`, `lastVerified`는 선택 |
 | 볼륨 간 중복 | 다른 볼륨과 같은 문장이 3개 이상 연속이면 실패 |

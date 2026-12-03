@@ -10,6 +10,12 @@ import { ROOT, validateAll } from "./lib/atlas-core.mjs";
 const outDir = path.join(ROOT, "lib", "generated");
 const volDir = path.join(outDir, "atlas-volumes");
 
+// 카드 요약: "언제 쓰나"의 첫 문장(최대 70자)
+function firstSentence(text) {
+  const s = String(text ?? "").split(/(?<=[.!?。])\s/)[0].trim();
+  return [...s].length > 70 ? [...s].slice(0, 69).join("") + "…" : s;
+}
+
 export function buildAtlas({ quiet = false } = {}) {
   const { volumes, errors } = validateAll();
   if (errors.length) return { ok: false, errors };
@@ -55,6 +61,32 @@ export function buildAtlas({ quiet = false } = {}) {
       `import type { AtlasVolume, AtlasVolumeMeta } from "../atlas-types";\n\n` +
       `export const atlasIndex: AtlasVolumeMeta[] = ${JSON.stringify(metas, null, 2)};\n\n` +
       `export const atlasLoaders: Record<string, () => Promise<AtlasVolume>> = {\n${loaders}\n};\n`
+  );
+  // /atlas 그리드용 카드 인덱스(카드 단위 메타). 정렬은 화면에서 한다.
+  const cardMetas = sorted.flatMap((v) =>
+    v.cards.map((c, i) => ({
+      key: `${v.slug}#${c.id}`,
+      volumeSlug: v.slug,
+      volume: v.volume,
+      volumeTitle: v.title,
+      category: v.category,
+      publishedAt: v.publishedAt,
+      order: i + 1,
+      id: c.id,
+      title: c.title,
+      titleEn: c.titleEn,
+      summary: firstSentence(c.when),
+      prompt: c.prompt,
+      image: c.thumb ? { ...c.thumb, alt: c.image.alt } : c.image,
+    }))
+  );
+  fs.writeFileSync(
+    path.join(outDir, "atlas-cards.ts"),
+    `// 자동 생성 파일 — 직접 고치지 마세요.
+import type { AtlasCardMeta } from "../atlas-types";
+
+export const atlasCards: AtlasCardMeta[] = ${JSON.stringify(cardMetas, null, 1)};
+`
   );
   fs.writeFileSync(path.join(outDir, "atlas-count.ts"), `// 자동 생성 파일\nexport const ATLAS_COUNT = ${sorted.length};\n`);
 

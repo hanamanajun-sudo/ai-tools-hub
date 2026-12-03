@@ -1,7 +1,8 @@
 import { atlasIndex, atlasLoaders } from "./generated/atlas-index";
-import type { AtlasCategory, AtlasVolume, AtlasVolumeMeta } from "./atlas-types";
+import { atlasCards } from "./generated/atlas-cards";
+import type { AtlasCategory, AtlasCardMeta, AtlasVolume, AtlasVolumeMeta } from "./atlas-types";
 
-export type { AtlasCategory, AtlasVolume, AtlasVolumeMeta, AtlasCard } from "./atlas-types";
+export type { AtlasCategory, AtlasVolume, AtlasVolumeMeta, AtlasCard, AtlasCardMeta } from "./atlas-types";
 
 // 도감 데이터는 content/atlas/*.json → (빌드 때) lib/generated/ 에서 온다. 외부 호출 없음.
 // 볼륨이 0개면 /atlas 경로는 404가 되고 메뉴·사이트맵에도 나타나지 않는다.
@@ -20,6 +21,10 @@ export function getCategoryMeta(key: string) {
 
 export async function getAtlasVolumes(): Promise<AtlasVolumeMeta[]> {
   return atlasIndex;
+}
+
+export async function getAllCards(): Promise<AtlasCardMeta[]> {
+  return atlasCards;
 }
 
 export async function getVolumesByCategory(category: string): Promise<AtlasVolumeMeta[]> {

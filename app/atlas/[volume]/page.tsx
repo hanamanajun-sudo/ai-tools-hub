@@ -149,10 +149,11 @@ export default async function AtlasVolumePage({ params }: Props) {
         </nav>
 
         {/* 카드 */}
-        <div className="space-y-12">
+        {/* 카드는 독립 박스 — 긴 카드를 스크롤하는 중에도 어디까지가 한 카드인지 보이게(2026-12-03 주논 요청) */}
+        <div className="space-y-8">
           {v.cards.map((c, i) => (
-            <article key={c.id} id={c.id} className="scroll-mt-20">
-              <figure className="mb-5 overflow-hidden rounded-2xl border border-border/40 bg-muted/30">
+            <article key={c.id} id={c.id} className="scroll-mt-20 overflow-hidden rounded-2xl border border-border/60 bg-card shadow-sm">
+              <figure className="bg-muted/30">
                 <img
                   src={c.image.src}
                   width={c.image.width}
@@ -162,8 +163,10 @@ export default async function AtlasVolumePage({ params }: Props) {
                   decoding="async"
                   style={{ width: "100%", height: "auto", aspectRatio: `${c.image.width} / ${c.image.height}` }}
                 />
-                <figcaption className="px-4 py-2 text-xs text-muted-foreground">AI-generated example</figcaption>
+                <figcaption className="border-b border-border/40 px-5 py-2 text-xs text-muted-foreground">AI-generated example</figcaption>
               </figure>
+
+              <div className="p-5 sm:p-7">
 
               <p className="mb-2 font-mono text-xs font-semibold tracking-wide text-primary">
                 {String(i + 1).padStart(2, "0")} · {cat?.label ?? v.category}
@@ -198,6 +201,7 @@ export default async function AtlasVolumePage({ params }: Props) {
                     <b className="text-foreground">{t.model}</b> — {t.note}
                   </p>
                 ))}
+              </div>
               </div>
             </article>
           ))}

@@ -14,7 +14,25 @@ export type AtlasCard = {
   tips: { model: string; note: string }[];
   body?: string; // 선택: 추가 해설(글자 수에 포함)
   image: AtlasImage;
+  thumb?: { src: string; width: number; height: number }; // 선택: 그리드용 축소본
   toolIds?: string[];
+};
+
+// /atlas 그리드용 카드 단위 메타(빌드 때 생성)
+export type AtlasCardMeta = {
+  key: string; // `${volumeSlug}#${id}`
+  volumeSlug: string;
+  volume: number;
+  volumeTitle: string;
+  category: AtlasCategory;
+  publishedAt: string;
+  order: number;
+  id: string;
+  title: string;
+  titleEn: string;
+  summary: string;
+  prompt: string;
+  image: AtlasImage;
 };
 
 export type AtlasVolumeMeta = {

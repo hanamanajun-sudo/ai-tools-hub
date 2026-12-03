@@ -19,6 +19,7 @@ export const LIMITS = {
   volumeTextMin: 4000, // lede + howToUse + 카드 본문(when + tips[].note + body) 합계(글자 수)
   cardTextMin: 300, // 카드 1장의 when + tips[].note + body 합계
   imageMaxBytes: 350 * 1024,
+  thumbMaxBytes: 100 * 1024, // 그리드용 축소본(선택). 권장: 폭 640px WebP 40~80KB
   ogMaxBytes: 300 * 1024,
   chips: 3,
   howToUse: 3,
@@ -113,7 +114,7 @@ export function loadVolumes() {
   return { volumes, errors };
 }
 
-function checkImage(errs, where, img, { slug, maxBytes, allowJpg = false }) {
+function checkImage(errs, where, img, { slug, maxBytes, allowJpg = false, requireAlt = true }) {
   if (!img || typeof img !== "object") return errs.push(`${where}: image 객체 없음`);
   const { src, width, height, alt } = img;
   if (!isStr(src)) return errs.push(`${where}: image.src 없음`);
@@ -126,7 +127,7 @@ function checkImage(errs, where, img, { slug, maxBytes, allowJpg = false }) {
   if (!Number.isInteger(width) || !Number.isInteger(height) || width <= 0 || height <= 0) {
     errs.push(`${where}: width/height는 양의 정수여야 함`);
   }
-  if (!isStr(alt)) errs.push(`${where}: image.alt 누락`);
+  if (requireAlt && !isStr(alt)) errs.push(`${where}: image.alt 누락`);
   const abs = path.join(PUBLIC_DIR, src);
   if (!fs.existsSync(abs)) return errs.push(`${where}: 이미지 파일 없음 — public${src}`);
   const buf = fs.readFileSync(abs);
@@ -207,6 +208,10 @@ export function validateVolume({ file, data: v }, today = todayKst()) {
     const t = len(cardText(c));
     if (t < LIMITS.cardTextMin) CE(`본문 ${t}자 < 최소 ${LIMITS.cardTextMin}자 (when + tips.note + body)`);
     if (isStr(v.slug)) checkImage(errs, w, c.image, { slug: v.slug, maxBytes: LIMITS.imageMaxBytes });
+    // thumb(선택): /atlas 그리드용 축소본. 없으면 그리드가 원본 image를 쓴다. alt는 image.alt를 같이 쓴다.
+    if (c.thumb !== undefined && isStr(v.slug)) {
+      checkImage(errs, `${w} thumb`, c.thumb, { slug: v.slug, maxBytes: LIMITS.thumbMaxBytes, requireAlt: false });
+    }
   });
 
   const total = len(volumeText(v));
