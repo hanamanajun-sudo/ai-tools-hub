@@ -32,7 +32,7 @@ export function AtlasVolumeCard({ v, priority = false }: { v: AtlasVolumeMeta; p
           {v.subtitle}
         </p>
         <div className="mt-4 flex items-center justify-between text-xs text-muted-foreground">
-          <span>카드 {v.cardCount}장 · 검증 {v.lastVerified}</span>
+          <span>카드 {v.cardCount}장{v.lastVerified ? ` · 검증 ${v.lastVerified}` : ` · ${v.updatedAt}`}</span>
           <span className="inline-flex items-center gap-1 font-semibold text-foreground group-hover:text-primary">
             보기 <ArrowRight className="h-3.5 w-3.5" />
           </span>

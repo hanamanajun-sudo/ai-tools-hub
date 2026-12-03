@@ -117,7 +117,10 @@ export default async function AtlasVolumePage({ params }: Props) {
           <p className="mb-5 text-lg text-muted-foreground" style={{ wordBreak: "keep-all" }}>{v.subtitle}</p>
           <p className="text-[1.0625rem] leading-[1.8] text-foreground/90" style={{ wordBreak: "keep-all" }}>{v.lede}</p>
           <p className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted-foreground">
-            <span className="inline-flex items-center gap-1.5"><ShieldCheck className="h-3.5 w-3.5" />마지막 검증일 {v.lastVerified}</span>
+            {/* "검증" = 프롬프트를 실제 모델에 다시 넣어 확인한 날. 확인한 적이 없으면 표시하지 않는다. */}
+            {v.lastVerified && (
+              <span className="inline-flex items-center gap-1.5"><ShieldCheck className="h-3.5 w-3.5" />마지막 검증일 {v.lastVerified}</span>
+            )}
             <span className="inline-flex items-center gap-1.5"><Calendar className="h-3.5 w-3.5" />발행 {v.publishedAt}{v.updatedAt !== v.publishedAt ? ` · 갱신 ${v.updatedAt}` : ""}</span>
           </p>
         </header>

@@ -138,7 +138,13 @@ function checkImage(errs, where, img, { slug, maxBytes, allowJpg = false }) {
   }
 }
 
-export function validateVolume({ file, data: v }, today = new Date().toISOString().slice(0, 10)) {
+// 날짜 기준은 한국 시간(KST). CI(UTC)에서도 한국 날짜로 "오늘"을 계산해, 한국 새벽에 쓴 오늘 날짜가
+// "미래"로 거부되지 않게 한다.
+export function todayKst() {
+  return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+export function validateVolume({ file, data: v }, today = todayKst()) {
   const errs = [];
   const E = (m) => errs.push(`${file}: ${m}`);
   const m = FILE_RE.exec(file);
@@ -157,9 +163,15 @@ export function validateVolume({ file, data: v }, today = new Date().toISOString
   if (!isStr(v.description)) E("description 누락");
   else if (len(v.description) > LIMITS.descriptionMax) E(`description ${len(v.description)}자 > ${LIMITS.descriptionMax}자`);
   if (!isStr(v.author)) E("author 누락");
-  for (const k of ["publishedAt", "updatedAt", "lastVerified"]) {
+  for (const k of ["publishedAt", "updatedAt"]) {
     if (!isDate(v[k])) E(`${k}는 YYYY-MM-DD`);
     else if (v[k] > today) E(`${k}(${v[k]})가 미래 날짜`);
+  }
+  // lastVerified(선택): 프롬프트를 실제 모델에 다시 넣어 확인한 날. 확인한 적이 없으면 넣지 않는다(화면에도 안 나옴).
+  if (v.lastVerified !== undefined) {
+    if (!isDate(v.lastVerified)) E("lastVerified는 YYYY-MM-DD (확인한 적이 없으면 필드를 빼세요)");
+    else if (v.lastVerified > today) E(`lastVerified(${v.lastVerified})가 미래 날짜`);
+    else if (isDate(v.publishedAt) && v.lastVerified < v.publishedAt) E("lastVerified가 publishedAt보다 앞섬");
   }
   if (isDate(v.publishedAt) && isDate(v.updatedAt) && v.updatedAt < v.publishedAt) E("updatedAt이 publishedAt보다 앞섬");
 

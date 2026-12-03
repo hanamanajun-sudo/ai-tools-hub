@@ -39,7 +39,7 @@ export function buildAtlas({ quiet = false } = {}) {
     description: v.description,
     publishedAt: v.publishedAt,
     updatedAt: v.updatedAt,
-    lastVerified: v.lastVerified,
+    lastVerified: v.lastVerified ?? null,
     cardCount: v.cards.length,
     cover: v.cards[0].image,
     ogImage: v.ogImage ?? null,
