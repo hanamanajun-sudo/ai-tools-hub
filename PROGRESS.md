@@ -41,8 +41,8 @@
 - [ ] Vol.01에 `thumb` 추가(대박, 여유 될 때).
 - [ ] "포즈" 카테고리가 필요하면 `lib/atlas.ts`의 `ATLAS_CATEGORIES`와 `scripts/lib/atlas-core.mjs`의 `CATEGORIES`, 타입에 추가.
 - [ ] 화면 확인: 브라우저 확장이 연결되지 않아 그리드·카드 박스·♡·랜덤은 HTML로만 검증했다. 모바일 실기 확인 필요.
-- [ ] art.ktoolu.com 정리: 남은 카드 1장(jp-street-snap-morning)은 Vol.01 c-01로 이관 완료. 301 규칙은 **와일드카드 금지**
-      (19+ URL `/p/selfie-beauty-filter`의 410을 덮음) — 개별 301로. 그 뒤 Pages 커스텀 도메인 해제·저장소 아카이브.
+- [x] art.ktoolu.com 정리(2026-12-06): 트래픽이 없어 301 없이 Pages 프로젝트 삭제. 남은 일은 주논이 직접 — Cloudflare DNS `art` 레코드 삭제, GitHub `art-ktoolu` 저장소 삭제.
+- [x] 여운 접음(2026-12-06): 홈·/made "만드는 중"에서 제거, Worker·D1 삭제, 저장소 아카이브.
 - [ ] 애드센스 재심사: 도감 3볼륨 공개 + 2~4주 안정화 뒤 1회 요청.
 - [ ] 미사용 GitHub 시크릿 삭제(주논 직접): `NOTION_API_KEY`, `NOTION_BLOG_DATABASE_ID`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
 
