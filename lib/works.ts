@@ -11,6 +11,10 @@ export type Work = {
   tagline: string;
   url: string;
   platform: "web" | "android";
+  /** 종류 표시용(없으면 앱·웹으로 표기) */
+  kind?: "game";
+  /** 스토어가 메인 링크일 때 곁들이는 웹 버전 주소(카드 아래 작은 링크) */
+  webUrl?: string;
 };
 
 /** 만드는 중 — 진행 여부를 아직 정하지 않은 것들. 미리보기 주소는 공개하지 않는다(링크 없음). */
@@ -31,9 +35,11 @@ export const LIVE_WORKS: Work[] = [
   {
     id: "simsns",
     name: "SNS 극락/나락 시뮬레이터",
-    tagline: "내가 올린 글이 SNS에서 극락으로 갈지 나락으로 갈지, 반응을 미리 체험해보는 시뮬레이터",
-    url: "https://simsns.ktoolu.com",
-    platform: "web",
+    tagline: "글 한 줄로 시작해 스튜디오·사무실·빌딩까지 키우는 SNS 크리에이터 성장 게임. 내가 올린 글이 극락으로 갈지 나락으로 갈지 반응을 미리 체험해요",
+    url: "https://play.google.com/store/apps/details?id=com.ktoolu.simsns",
+    platform: "android",
+    kind: "game",
+    webUrl: "https://simsns.ktoolu.com",
   },
   {
     id: "snsno",
@@ -56,12 +62,25 @@ export const LIVE_WORKS: Work[] = [
     url: "https://play.google.com/store/apps/details?id=com.chigovaca.app",
     platform: "android",
   },
+  {
+    id: "routimo",
+    name: "루티모",
+    tagline: "오늘 할 공부를 자동으로 추천해요. 시험 공부도 학교 워크북도 부모와 함께 확인하는 중고생 학습 루틴 관리 앱 (무료·광고 없음)",
+    url: "https://play.google.com/store/apps/details?id=com.hanamanajun.studyroutinemate",
+    platform: "android",
+  },
+  {
+    id: "walkworld",
+    name: "나 대신 세계일주",
+    tagline: "실제 지도 위를 여행자가 알아서 걸어가는 힐링 방치형 게임. 걷기·자전거·자동차, 배·비행기로 세계 어디든, 매일 아침 여행 일지가 도착해요",
+    url: "https://play.google.com/store/apps/details?id=com.hanamanajun.walkworld",
+    platform: "android",
+    kind: "game",
+  },
 ];
 
 export const MAKING_WORKS: MakingWork[] = [
   { id: "tier", name: "축티어", tagline: "티어표를 그리는 2D 티어 메이커" },
   { id: "novel", name: "소설 작성 도우미", tagline: "AI와 함께 소설 쓰기를 돕는 도구" },
-  // 2026-10-18 추가. 지금은 ktoolu 도메인이 아니라(vercel.app) 나중에 서브도메인으로 옮길 수 있음 —
-  // 운영 중으로 올릴 땐 주소를 서브도메인으로 바꾼 뒤 LIVE_WORKS로 옮길 것.
-  { id: "study", name: "스터디 루틴 메이트", tagline: "시험 날짜와 범위만 넣으면 하루 공부 분량이 자동으로 나와요" },
+  // 스터디 루틴 메이트는 2026-12-06 Play 스토어에 '루티모'로 출시돼 LIVE_WORKS로 옮겼다.
 ];

@@ -4,6 +4,8 @@ import { ArrowRight, Calendar } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { WorkCard, MakingCard } from "@/components/work-card";
+import { AtlasVolumeCard } from "@/components/atlas-volume-card";
+import { getAtlasVolumes } from "@/lib/atlas";
 import { getPosts } from "@/lib/posts";
 import { LIVE_WORKS, MAKING_WORKS } from "@/lib/works";
 import { CATEGORY_COLORS, DEFAULT_CATEGORY_COLOR } from "@/lib/post-categories";
@@ -50,6 +52,7 @@ function SectionHeader({ title, href, linkLabel }: { title: string; href?: strin
 
 export default async function HomePage() {
   const posts = await getPosts();
+  const volumes = await getAtlasVolumes();
 
   return (
     <div className="min-h-screen bg-background">
@@ -85,6 +88,20 @@ export default async function HomePage() {
             ))}
           </div>
         </section>
+
+        {/* 도감 — 볼륨이 0개면 /atlas가 404이므로 섹션도 숨긴다 */}
+        {volumes.length > 0 && (
+          <section id="atlas" className="mb-14">
+            <SectionHeader title="프롬프트 도감" href="/atlas" linkLabel="도감 전체 보기" />
+            <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {volumes.slice(0, 3).map((v) => (
+                <li key={v.slug}>
+                  <AtlasVolumeCard v={v} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {/* 만드는 중 */}
         {MAKING_WORKS.length > 0 && (
