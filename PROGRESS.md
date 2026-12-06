@@ -3,6 +3,32 @@
 > 2026-09-12부로 이 저장소가 **ktoolu.com 본체**가 되었다. 구 ktoolu.com 코드베이스
 > (`클로드cowork/ktoolu.com`, Vercel)는 더 이상 도메인을 서빙하지 않는다.
 
+## 2026-12-06 — 메인 작품 카드 개편(스토어 직행·신작), 홈 도감 섹션, 안 쓰는 프로젝트 정리
+
+### 사이트 변경 (PR #4, 배포 성공·라이브 확인)
+- **SNS 극락/나락 시뮬레이터**: 카드 링크를 Play 스토어(`com.ktoolu.simsns`)로 직행, 종류 "게임"(배지 "Android 게임").
+  웹판(simsns.ktoolu.com)은 살아 있지만 메인에서는 링크하지 않기로 함(주논 결정 — 웹 보조 링크 안도 만들었다 뺐다).
+- **루티모**(구 스터디 루틴 메이트): Play 스토어 출시(`com.hanamanajun.studyroutinemate`) → "만드는 중"에서 "운영 중"으로 이동.
+- **나 대신 세계일주** 신규: 힐링 방치형 게임(`com.hanamanajun.walkworld`), 종류 "게임". 이름·설명은 스토어 페이지에서 확인해 작성.
+- `lib/works.ts`의 `Work`에 `kind?: "game"` 추가, `components/work-card.tsx`가 종류 배지 표시.
+- **홈에 "프롬프트 도감" 섹션** 추가(볼륨 카드 최대 3개 + "도감 전체 보기"). 볼륨 0개면 숨김.
+  상단 메뉴의 도감 항목은 원래 있었다(모바일은 아이콘만 보임 — 글자 넣을지는 미정).
+- 검증: Docker(node:22) `npm ci` + `npm run build` 통과(타입체크 포함) → PR 머지 → 배포 후 라이브 홈 HTML에서 확인.
+  이 PC엔 `node_modules`가 없으므로 로컬 타입체크는 Docker로.
+
+### 안 쓰는 프로젝트 정리 (사이트 밖, 2026-12-05~06)
+- 방식: 주논이 하나씩 지목 → 확인·경고 → 로컬은 휴지통, Cloudflare는 wrangler 삭제, GitHub는 아카이브(삭제 권한 없음).
+- 끝낸 것: ai·life·money·japan·korea·world.infoepic, ai.ktoolu, art.ktoolu, aidate, 여운, eBay 쇼핑 에이전트, 네이버 블로그 공장류, 논리공방,
+  paperclip, promft, crop.ktoolu 옛 백업, dev/lalalakorea 외. Search Console의 infoepic 하위 속성 4개 제거.
+- **남김**: dev/bigiobigio·bigiobigio-astro(쇼핑컵) — 미커밋 변경과 git 없는 유일한 사본, shoppingcup.pages.dev 라이브라 지우지 않음.
+- 상세 목록·"절대 지우지 말 것"(서명 키, DB 백업, audio-studio-mcp 등)은 Claude 메모리 `project-local-cleanup-2026-12`.
+
+### 다음에 할 일
+- [ ] 쇼핑컵(bigiobigio) 접을지 결정 → 접으면 소스 zip 보관 → 폴더 삭제 → shoppingcup.pages.dev·D1 폐기(그때 따로 확인).
+- [ ] 모바일에서 상단 메뉴 "도감"에 글자를 넣을지 결정.
+- [ ] 주논 직접: 안 쓰는 API 키 폐기, 네이버·promft 계정 비밀번호 변경, Clerk 여운 앱·aidate OAuth 클라이언트 정리.
+- 도감·애드센스 관련 할 일은 아래 12-03 섹션 목록 그대로.
+
 ## 2026-12-03 — 프롬프트 도감(/atlas) 구축·첫 공개, 그리드 개편
 
 > **새 세션은 여기부터 읽을 것.** 도감 규격 정본은 `content/atlas/README.md`, 코드 구조는 `.claude/CLAUDE.md`.
