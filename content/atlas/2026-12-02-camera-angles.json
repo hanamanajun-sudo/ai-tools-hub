@@ -3,10 +3,10 @@
   "slug": "camera-angles",
   "category": "angle",
   "volume": 1,
-  "title": "구도·앵글 9가지 — 같은 사람, 같은 거리, 다른 이야기",
-  "subtitle": "카메라를 어디에 두느냐만 바꿔도 장면의 뜻이 달라집니다. 프롬프트에 그대로 넣는 카메라 위치 아홉 개.",
-  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 카메라 구도 9가지. 아이레벨 거리 스냅부터 로우·하이·더치 앵글, 미디엄, 클로즈업, 오버 더 숄더, 설정 샷, 프레임 인 프레임까지 생성 이미지와 한국 로케이션 예시로 정리했습니다.",
-  "lede": "카메라를 배운 적 없어도 구도는 지시할 수 있습니다. 프롬프트에서 카메라의 높이와 화각을 정하는 단어 몇 개면 충분하고, 그 단어들이 장면의 감정까지 바꿉니다. 이 볼륨의 이미지 아홉 장은 모두 AI로 생성한 것이고, 두 번째부터 아홉 번째 카드는 인물 한 명, 카멜 트렌치 한 벌, 서울 한 곳을 공통 조건으로 두고 프롬프트의 앵글만 바꿔 만들었으며 첫 카드는 일본 아침 거리 스냅입니다. 카메라가 어디에 서 있느냐만 다른데, 어떤 컷은 주인공이 되고 어떤 컷은 사건의 증거가 됩니다. 각 카드에는 생성 결과 이미지, 언제 이 앵글을 꺼내야 하는지, 복사해서 쓸 영어 프롬프트, 그리고 모델별로 알려진 경향과 프롬프트 작성 주의점을 담았습니다. 카드의 모델 이름은 각 모델에 직접 프롬프트를 넣어 확인한 결과가 아니라, 공개된 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 그래서 팁은 시험 성적이 아니라 같은 실수를 줄이기 위한 체크리스트로 읽어 주세요. 결과물은 모델과 버전에 따라 달라지니 프롬프트도 팁도 보장이 아니라 출발점으로 쓰세요.",
+  "title": "구도·앵글 10가지 — 같은 사람, 같은 거리, 다른 이야기",
+  "subtitle": "카메라를 어디에 두느냐만 바꿔도 장면의 뜻이 달라집니다. 프롬프트에 그대로 넣는 카메라 위치 열 개.",
+  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 카메라 구도 10가지. 아이레벨 거리 스냅부터 로우·하이·더치 앵글, 미디엄, 클로즈업, 오버 더 숄더, 설정 샷, 프레임 인 프레임, 버즈아이 뷰까지 생성 이미지와 한국 로케이션 예시로 정리했습니다.",
+  "lede": "카메라를 배운 적 없어도 구도는 지시할 수 있습니다. 프롬프트에서 카메라의 높이와 화각을 정하는 단어 몇 개면 충분하고, 그 단어들이 장면의 감정까지 바꿉니다. 이 볼륨의 이미지 열 장은 모두 AI로 생성한 것이고, 두 번째부터 열 번째 카드는 인물 한 명, 카멜 트렌치 한 벌, 서울 한 곳을 공통 조건으로 두고 프롬프트의 앵글만 바꿔 만들었으며 첫 카드는 일본 아침 거리 스냅입니다. 카메라가 어디에 서 있느냐만 다른데, 어떤 컷은 주인공이 되고 어떤 컷은 사건의 증거가 됩니다. 각 카드에는 생성 결과 이미지, 언제 이 앵글을 꺼내야 하는지, 복사해서 쓸 영어 프롬프트, 그리고 모델별로 알려진 경향과 프롬프트 작성 주의점을 담았습니다. 카드의 모델 이름은 각 모델에 직접 프롬프트를 넣어 확인한 결과가 아니라, 공개된 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 그래서 팁은 시험 성적이 아니라 같은 실수를 줄이기 위한 체크리스트로 읽어 주세요. 결과물은 모델과 버전에 따라 달라지니 프롬프트도 팁도 보장이 아니라 출발점으로 쓰세요.",
   "howToUse": [
     "프롬프트를 복사한 뒤 필요 없는 단어를 지웁니다. 앵글과 렌즈를 가리키는 단어가 뼈대이고, 옷·날씨·장소는 내 소재로 갈아 끼우는 자리입니다.",
     "Midjourney가 아니면 끝의 `--ar 16:9`를 지웁니다. 그 앞의 \"16:9\"라는 단어만으로도 프레임 비율은 전달됩니다. 다른 모델은 이 플래그를 모른 채 글자로 읽어 화면에 \"--ar 16:9\"를 그려 넣을 수 있습니다.",
@@ -33,6 +33,11 @@
         "height": 720,
         "alt": "아침 햇빛이 드는 상점가 거리, 노란 안전선 안에 서서 옆을 바라보는 긴 흑발의 젊은 여성"
       },
+      "thumb": {
+        "src": "/images/atlas/camera-angles/c-01-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
       "toolIds": ["kling", "pixverse"]
     },
     {
@@ -54,6 +59,11 @@
         "width": 1672,
         "height": 941,
         "alt": "무릎 높이에서 올려다본 서울의 교차로, 카멜 트렌치를 입은 여성 뒤로 유리 빌딩이 하늘로 모이고 햇빛이 부딪힌다"
+      },
+      "thumb": {
+        "src": "/images/atlas/camera-angles/c-02-thumb.webp",
+        "width": 640,
+        "height": 360
       },
       "toolIds": ["runway", "kling", "midjourney"]
     },
@@ -77,6 +87,11 @@
         "height": 941,
         "alt": "높은 곳에서 내려다본 한강변 빈 광장, 가운데에 홀로 서 있는 카멜 트렌치의 여성과 길게 늘어진 그림자"
       },
+      "thumb": {
+        "src": "/images/atlas/camera-angles/c-03-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
       "toolIds": ["runway", "pixverse", "midjourney"]
     },
     {
@@ -98,6 +113,11 @@
         "width": 1672,
         "height": 941,
         "alt": "기울어진 화면으로 잡은 밤의 골목, 젖은 바닥에 붉고 푸른 네온이 번지고 카멜 트렌치의 여성이 뒤를 돌아본다"
+      },
+      "thumb": {
+        "src": "/images/atlas/camera-angles/c-04-thumb.webp",
+        "width": 640,
+        "height": 360
       },
       "toolIds": ["kling", "runway", "midjourney"]
     },
@@ -121,6 +141,11 @@
         "height": 941,
         "alt": "카페 창가에서 종이컵을 두 손으로 든 카멜 트렌치의 여성, 따뜻한 오후 빛이 얼굴에 닿는다"
       },
+      "thumb": {
+        "src": "/images/atlas/camera-angles/c-05-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
       "toolIds": ["kling", "midjourney", "pixverse"]
     },
     {
@@ -142,6 +167,11 @@
         "width": 1672,
         "height": 941,
         "alt": "눈과 콧대만 남긴 익스트림 클로즈업, 한쪽 눈에 초점이 맞고 뒤로 도시의 불빛이 흐려진다"
+      },
+      "thumb": {
+        "src": "/images/atlas/camera-angles/c-06-thumb.webp",
+        "width": 640,
+        "height": 360
       },
       "toolIds": ["midjourney", "runway", "kling"]
     },
@@ -165,6 +195,11 @@
         "height": 941,
         "alt": "정장을 입은 남자의 어깨 너머로 본 카페 테이블, 카멜 트렌치의 여성이 초점이 맞은 채 앉아 있다"
       },
+      "thumb": {
+        "src": "/images/atlas/camera-angles/c-07-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
       "toolIds": ["runway", "kling", "pixverse"]
     },
     {
@@ -186,6 +221,11 @@
         "width": 1672,
         "height": 941,
         "alt": "한강 위 보행교 난간에 선 작은 인물, 보랏빛과 호박색으로 물든 하늘 아래 도시와 차량 불빛이 펼쳐진다"
+      },
+      "thumb": {
+        "src": "/images/atlas/camera-angles/c-08-thumb.webp",
+        "width": 640,
+        "height": 360
       },
       "toolIds": ["midjourney", "runway", "pixverse"]
     },
@@ -216,10 +256,38 @@
         "height": 360
       },
       "toolIds": ["midjourney", "kling", "runway"]
+    },
+    {
+      "id": "c-10",
+      "title": "버즈아이 뷰 · 톱다운 샷",
+      "titleEn": "Bird's-Eye View / Top-Down Shot",
+      "when": "카메라 렌즈를 바닥과 직각으로 세워 머리 위에서 곧장 내려다보면, 얼굴보다 동선과 그림자 패턴이 먼저 읽힙니다. 45도쯤 위에서 비스듬히 내려다보는 하이 앵글과 달리 사선 원근이 거의 남지 않아, 사람과 바닥이 평면 도형처럼 겹칩니다. 그래서 표정이 아니라 무늬로 장면을 설명해야 할 때 이 컷을 꺼내 씁니다. 줄무늬나 격자, 반복되는 계단처럼 위에서 내려다볼 무늬가 있는 장소에서 힘이 살아납니다.",
+      "body": "국내에서는 광화문 세종대로의 넓은 횡단보도, 성수동 골목의 보도블록, 지하철 계단, 카페의 원형 테이블, 실내 수영장 물놀이터처럼 위에서 내려다볼 무늬가 있는 곳이 잘 맞습니다. 횡단보도의 흰 줄과 인물이 만드는 대각선 그림자, 반복되는 계단참, 테이블 위에 늘어놓은 접시들이 위에서 보면 그 자체로 그래픽이 됩니다. 인물을 화면 정중앙에 두면 도형이 대칭으로 정리되고, 구석으로 밀면 비어 있는 바닥의 면적이 이야기를 대신합니다.\n\n프롬프트에서 가장 자주 실패하는 지점은 각도입니다. \"bird's-eye view\"나 \"top-down shot\"만 적으면 모델은 대개 45~60도에서 비스듬히 내려다본 하이 앵글로 그립니다. \"90 degree top-down view, camera directly overhead, lens perpendicular to the ground\", \"no perspective distortion\"처럼 직각을 문장으로 못 박아야 평면에 가까워집니다. 그림자도 함께 지정하세요. \"long diagonal shadow in late afternoon\"처럼 빛의 방향과 시간을 적으면 바닥이 비로소 질감을 얻고 인물이 떠 보이는 느낌이 사라집니다. 바닥은 \"dark asphalt\"·\"wet concrete\"·\"tiled pavement\"처럼 재질을 말해 주고, 하이라이트가 날아가지 않도록 \"soft even exposure\"를 붙이는 편이 안전합니다.\n\n릴스나 클립용 9:16 세로로 쓸 때는 처음부터 세로로 생성하세요. 가로로 만든 결과의 가운데만 잘라 쓰면 가로로 누운 횡단보도 줄무늬가 세로로 서 버려 장소가 읽히지 않습니다. 세로에서는 인물을 화면 위쪽 3분의 1에 두고 발밑 그림자를 아래로 길게 남기면, 넘기는 손가락이 멈추는 한 컷이 됩니다.",
+      "chips": ["수직 90도", "동선·패턴", "기하학 구도"],
+      "spec": "수직 90도 부감 · 24mm 광각 · 오후 사광",
+      "prompt": "90 degree top-down bird's-eye view, camera directly overhead with the lens perpendicular to the ground, 24mm wide lens, a young woman in a camel wool trench coat walking across the white stripes of a Seoul crosswalk in late afternoon, long diagonal shadow on dark asphalt, a few pedestrians at the edges with their own long shadows, crisp architectural geometry, no perspective distortion, natural daylight, cinematic color grading, photorealistic, no text, 16:9 --ar 16:9",
+      "tips": [
+        { "model": "Midjourney", "note": "\"bird's-eye view\"만 적으면 45도 남짓의 높은 하이 앵글로 나오기 쉽습니다. \"camera directly above, 90 degree top-down\"처럼 각도를 숫자로 못 박고 `--ar 16:9`를 붙이세요. `--style raw`는 과한 채도와 인물 보정을 줄이는 데 도움이 됩니다." },
+        { "model": "Kling", "note": "위에서 내려다본 인물은 걷는 동안 다리와 그림자가 프레임마다 흔들리기 쉽습니다. \"only the woman walks, the ground stays fixed\"처럼 바닥 고정을 적고, 인물 그림자와 정지 물체 그림자가 따로 노는지 확인하세요." },
+        { "model": "Runway", "note": "톱다운 구도에서 카메라를 조금이라도 기울이면 수평이 무너져 장면 전체가 흔들립니다. 움직임을 넣으려면 \"slow overhead dolly forward\"처럼 바닥과 평행한 이동만 요청하세요." },
+        { "model": "PixVerse", "note": "횡단보도를 요청하면 줄 개수와 간격이 프레임마다 달라지기 쉽습니다. \"seven white stripes, even spacing\"처럼 수를 지정하거나, 줄무늬를 배경으로 두는 짧은 클립으로 쓰는 편이 안전합니다." }
+      ],
+      "image": {
+        "src": "/images/atlas/camera-angles/c-10.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "90도 위에서 내려다본 서울의 횡단보도, 흰 줄 위로 카멜 트렌치를 입은 여성이 걷고 길게 비스듬한 그림자가 깔린다"
+      },
+      "thumb": {
+        "src": "/images/atlas/camera-angles/c-10-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": ["midjourney", "kling", "runway"]
     }
   ],
   "publishedAt": "2026-12-02",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/camera-angles/og.jpg",
