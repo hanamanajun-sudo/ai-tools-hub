@@ -13,8 +13,6 @@ export type Work = {
   platform: "web" | "android";
   /** 종류 표시용(없으면 앱·웹으로 표기) */
   kind?: "game";
-  /** 스토어가 메인 링크일 때 곁들이는 웹 버전 주소(카드 아래 작은 링크) */
-  webUrl?: string;
 };
 
 /** 만드는 중 — 진행 여부를 아직 정하지 않은 것들. 미리보기 주소는 공개하지 않는다(링크 없음). */
@@ -39,7 +37,6 @@ export const LIVE_WORKS: Work[] = [
     url: "https://play.google.com/store/apps/details?id=com.ktoolu.simsns",
     platform: "android",
     kind: "game",
-    webUrl: "https://simsns.ktoolu.com",
   },
   {
     id: "snsno",

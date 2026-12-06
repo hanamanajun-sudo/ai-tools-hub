@@ -16,10 +16,9 @@ function platformLabel(work: Work) {
   return PLATFORM_LABEL[work.platform];
 }
 
-/** 운영 중인 작품 카드 — 누르면 작품(서브도메인·스토어)으로 바로 이동. webUrl이 있으면 카드 아래에 웹 버전 작은 링크 */
+/** 운영 중인 작품 카드 — 누르면 작품(서브도메인·스토어)으로 바로 이동 */
 export function WorkCard({ work, source }: { work: Work; source: string }) {
   return (
-    <div className="relative h-full">
     <OutboundLink
       href={work.url}
       eventName="made_card_click"
@@ -43,17 +42,6 @@ export function WorkCard({ work, source }: { work: Work; source: string }) {
         <ExternalLink className="h-3 w-3 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
       </span>
     </OutboundLink>
-    {work.webUrl && (
-      <OutboundLink
-        href={work.webUrl}
-        eventName="made_card_click"
-        eventParams={{ tool_id: work.id, tool_name: work.name, source, target: "web" }}
-        className="absolute bottom-5 right-5 text-xs text-muted-foreground underline-offset-2 hover:text-foreground hover:underline"
-      >
-        웹에서 해보기
-      </OutboundLink>
-    )}
-    </div>
   );
 }
 
