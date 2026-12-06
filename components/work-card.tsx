@@ -11,6 +11,11 @@ function hostLabel(work: Work) {
   return work.platform === "android" ? "Google Play" : work.url.replace(/^https?:\/\//, "");
 }
 
+function platformLabel(work: Work) {
+  if (work.kind === "game") return work.platform === "android" ? "Android 게임" : "게임";
+  return PLATFORM_LABEL[work.platform];
+}
+
 /** 운영 중인 작품 카드 — 누르면 작품(서브도메인·스토어)으로 바로 이동 */
 export function WorkCard({ work, source }: { work: Work; source: string }) {
   return (
@@ -25,7 +30,7 @@ export function WorkCard({ work, source }: { work: Work; source: string }) {
           운영 중
         </span>
         <span className="rounded-full bg-secondary/60 px-2.5 py-0.5 text-xs font-medium text-muted-foreground">
-          {PLATFORM_LABEL[work.platform]}
+          {platformLabel(work)}
         </span>
       </div>
       <h3 className="mb-1.5 font-semibold text-foreground transition-colors group-hover:text-primary">{work.name}</h3>
