@@ -173,7 +173,7 @@
         "width": 640,
         "height": 360
       },
-      "toolIds": ["midjourney", "runway", "kling"]
+      "toolIds": ["midjourney", "runway", "kling", "magnific"]
     },
     {
       "id": "c-07",
@@ -299,5 +299,5 @@
     "title": "Vol.02 의상·스타일 — 고스트 룩북",
     "teaser": "같은 인물에게 옷만 갈아입히는 법, 옷걸이에 인형이 없는 투명 마네킹 연출, 그리고 의상을 프레임에 고정하는 문장."
   },
-  "toolIds": ["runway", "kling", "pixverse", "midjourney"]
+  "toolIds": ["runway", "kling", "pixverse", "midjourney", "magnific"]
 }

@@ -9,6 +9,7 @@ export const ATLAS_TOOLS: Record<string, AtlasTool> = {
   runway: { name: "Runway" },
   kling: { name: "Kling" },
   midjourney: { name: "Midjourney" },
+  magnific: { name: "Magnific", affiliateUrl: "https://referral.magnific.com/mzbamp8J" },
 };
 
 // 제휴 링크가 하나라도 화면에 나가면 볼륨 하단에 상시 노출(표시광고법: 대가 관계 고지)
