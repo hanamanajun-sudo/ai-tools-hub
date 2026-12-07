@@ -3,14 +3,14 @@
   "slug": "ghost-lookbook",
   "category": "outfit",
   "volume": 2,
-  "title": "고스트 룩북 6가지 — 사람을 지우고 옷만 남기는 법",
-  "subtitle": "투명 마네킹, 수직 플랫레이, 같은 모델의 연속 룩. 파는 옷이 아니라 입는 옷으로 보이게 만드는 스튜디오 연출 여섯 가지.",
-  "description": "AI 이미지·영상 프롬프트로 의상을 보여주는 연출 6가지. 인물 없는 고스트 마네킹, 플랫레이 코디, 원단 클로즈업, 드레이프 실루엣, 백스테이지 스타일링까지 생성 이미지와 함께 정리했습니다.",
-  "lede": "옷은 사람이 입어야 옷이 되지만, 팔리는 순간은 사람이 빠진 자리에서 결정될 때가 많습니다. 상세 페이지를 넘겨 보면 모델 컷보다 고스트 마네킹 컷을 오래 바라보게 되는 이유도 그래서입니다. 입은 사람의 표정과 포즈가 빠지면 남는 것은 실루엣과 원단과 봉제뿐이고, 그 셋이 옷의 값을 대신 말해줍니다. 이 볼륨의 여섯 장은 모두 AI로 생성했고, 같은 옷장을 다른 방식으로 보여주는 순서로 묶었습니다. 정면으로 세우고, 바닥에 펼치고, 한 사람에게 계속 입히고, 렌즈를 원단 가까이 붙이고, 바람을 넣고, 마지막으로 그 옷이 걸려 있던 행거까지 담습니다. 프롬프트에서 옷을 지시하는 말은 재질과 핏과 길이 세 가지로 거의 정해지고, 사람을 지우는 말은 생각보다 짧습니다.",
+  "title": "고스트 룩북 16가지 — 사람을 지우고 옷만 남기는 법",
+  "subtitle": "투명 마네킹, 수직 플랫레이, 같은 모델의 연속 룩에 프렌치 트위드부터 새틴 슬립까지 열 벌의 풀 코디를 더했습니다. 파는 옷이 아니라 입는 옷으로 보이게 만드는 스튜디오 연출 열여섯 가지.",
+  "description": "AI 이미지 프롬프트로 옷만 남겨 보여주는 고스트 룩북 16장. 연출 6가지에 프렌치 트위드·트렌치 오피스·아가일 베스트 등 풀 코디 10벌을 더해 생성 이미지와 함께 정리했습니다.",
+  "lede": "옷은 사람이 입어야 옷이 되지만, 팔리는 순간은 사람이 빠진 자리에서 결정될 때가 많습니다. 상세 페이지를 넘겨 보면 모델 컷보다 고스트 마네킹 컷을 오래 바라보게 되는 이유도 그래서입니다. 입은 사람의 표정과 포즈가 빠지면 남는 것은 실루엣과 원단과 봉제뿐이고, 그 셋이 옷의 값을 대신 말해줍니다. 이 볼륨의 열여섯 장은 모두 AI로 생성했습니다. 앞의 여섯 장은 같은 옷장을 다른 방식으로 보여주는 연출이고, 뒤의 열 장은 크림 트위드 셋업에서 샴페인 새틴 슬립까지 계절을 건너며 한 사람의 옷장을 순서대로 세운 풀 코디입니다. 정면으로 세우고, 바닥에 펼치고, 한 사람에게 계속 입히고, 렌즈를 원단 가까이 붙이고, 바람을 넣고, 마지막으로 그 옷이 걸려 있던 행거까지 담았습니다. 프롬프트에서 옷을 지시하는 말은 재질과 핏과 길이 세 가지로 거의 정해지고, 사람을 지우는 말은 생각보다 짧습니다.",
   "howToUse": [
     "옷을 지시하는 말은 재질·핏·길이 세 가지로 나눠 씁니다. oversized camel wool coat처럼 형용사 두 개와 소재 한 개면 실루엣이 거의 정해지고, 색을 하나 더 붙이면 코디가 완성됩니다.",
-    "사람이 필요 없는 컷에는 no person, no model, no face, no hands를 나눠 넣습니다. 한 번만 쓰면 팔이나 목덜미가 프레임 가장자리에 남는 경우가 흔합니다.",
-    "같은 모델의 룩북을 이어 만들 때는 조명 문장과 배경 문장을 글자까지 같게 복사하고, 인물 고정 기능(Midjourney --cref, Runway 레퍼런스)을 함께 씁니다. 옷만 바꾸고 나머지를 고정하는 순서가 핵심입니다."
+    "사람이 필요 없는 컷에는 no person, no model, no face, no hands를 나눠 넣습니다. 한 번만 쓰면 팔이나 목덜미가 프레임 가장자리에 남는 경우가 흔합니다. 풀 코디 열 벌은 여기에 no legs, no skin, nothing inside the clothes를 더해 상의부터 신발까지 전부 공중에 띄웁니다.",
+    "같은 룩북을 이어 만들 때는 조명 문장과 배경 문장을 글자까지 같게 복사하고, 옷만 바꿉니다. 배경을 seamless light warm grey studio background로 고정하면 열 장을 나란히 놓아도 한 시리즈로 읽힙니다."
   ],
   "cards": [
     {
@@ -300,6 +300,486 @@
         "pixverse",
         "runway"
       ]
+    },
+    {
+      "id": "c-07",
+      "title": "프렌치 트위드 셋업 룩",
+      "titleEn": "French Tweed Setup",
+      "when": "크림 트위드 재킷과 네이비 플리츠 스커트를 한 벌로 세운 프렌치 셋업 컷입니다. 짧은 재킷과 긴 스커트의 비율이 한 화면에 서면 셋업의 값이 어디서 오는지가 바로 보입니다. 봄 아우터와 하객 룩을 함께 소개할 때 대표 컷으로 쓰기 좋습니다.",
+      "body": "트위드는 프롬프트에서 가장 다루기 어려운 소재 중 하나입니다. boucle tweed라고만 적으면 표면이 곰털처럼 부풀어 올라 재킷이 아니라 담요처럼 보이고, 반대로 tweed만 적으면 매끈한 flannel이 나옵니다. tightly woven boucle tweed with visible yarn slubs, flat surface, no fuzz처럼 짜임과 표면을 함께 지시하고, 가장자리는 frayed trim 대신 frayed raw edge trim으로 적어야 실밥이 술처럼 늘어지지 않습니다. 네이비 플리츠 스커트는 knife pleats, each fold sharp and separated를 넣지 않으면 한 덩어리 남색 판으로 뭉개지기 쉽습니다. 진주 목걸이는 목이 없으니 공중에 뜬 채로 그려지는데, short pearl necklace floating at the empty neckline처럼 위치를 문장으로 고정해야 목선 위에 걸립니다.\n\n체인 미니백은 어깨도 손도 없으니 몸 옆 허공에 걸린 형태가 됩니다. strap hanging in the air beside the jacket처럼 적으면 끈이 자연스럽게 늘어지고, 체인은 fine gold chain, small links로 디테일을 정해 주세요. 셋업은 상의와 하의의 명도 차가 결과를 좌우하므로 크림과 네이비처럼 밝기를 크게 벌리는 편이 썸네일에서도 형태가 읽힙니다. 얼굴이 없는 대신 목선의 프릴과 단추 하나가 시선을 받으므로, 목걸이의 위치를 조금만 틀어도 사진의 인상이 달라집니다.",
+      "chips": [
+        "트위드 셋업",
+        "하객 룩",
+        "진주 액세서리"
+      ],
+      "spec": "정면 · 50mm · 라이트 그레이 무대 · 소프트박스 양측 · 진주 하이라이트",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit standing upright in mid-air on an invisible body, cream French tweed cropped jacket with frayed trim and small plain gold buttons, navy pleated mini skirt just below the jacket hem, short pearl necklace floating at the empty neckline, small plain black quilted chain mini bag hanging beside the skirt, black patent leather mary jane flats standing below the hem, no head, no face, no arms, no hands, no legs, no skin, nothing inside the clothes, garments holding their shape, no logo, no brand mark, unbranded plain hardware, seamless light warm grey studio background, bright soft even light, one soft shadow under the shoes, straight-on front view, full outfit from shoe tips to neckline with generous margin, no tag, no label, no collar label, no inner tag, no text, no lettering, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "boucle tweed만 적으면 표면이 털처럼 부풀고, tweed만 적으면 매끈한 울이 나옵니다. tightly woven과 no fuzz를 짝으로 넣고 --style raw로 두면 짜임이 살아 있습니다."
+        },
+        {
+          "model": "Magnific",
+          "note": "업스케일에서 재킷 가장자리의 올이 술처럼 길게 늘어나기 쉽습니다. frayed trim을 다시 넣어 업스케일하거나, 끝단만 살짝 잘라내는 편이 안전합니다."
+        },
+        {
+          "model": "Kling",
+          "note": "플리츠가 영상에서 부채처럼 접히며 주름 수가 바뀌는 일이 있습니다. pleat count stays fixed, skirt hangs still를 넣고 카메라를 고정하세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "진주 목걸이가 두 줄로 늘어나거나 체인으로 바뀌는 경우가 있습니다. one short pearl necklace, no other necklace를 넣어 소품 수를 고정합니다."
+        }
+      ],
+      "toolIds": [
+        "midjourney",
+        "magnific",
+        "kling"
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-07.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "사람 없이 서 있는 프렌치 트위드 셋업 — 크림 트위드 크롭 재킷과 네이비 플리츠 스커트, 공중에 뜬 진주 목걸이, 블랙 체인 미니백과 메리제인 플랫, 연회색 스튜디오 배경"
+      },
+      "thumb": {
+        "src": "/images/atlas/ghost-lookbook/c-07-thumb.webp",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "id": "c-08",
+      "title": "리조트 쉬폰 원피스 룩",
+      "titleEn": "Resort Chiffon Dress",
+      "when": "라벤더 오프숄더 쉬폰 원피스에 라탄 백을 매치한 리조트 컷입니다. 바람이 스치는 여름 휴양지 룩을 정지 화면에서 보여주려면 원단의 떨림과 밑단의 무게가 함께 보여야 합니다. 여행 카테고리와 리조트 시즌 기획에서 첫 장으로 쓰는 컷입니다.",
+      "body": "쉬폰은 비치는 소재라 고스트 마네킹과 만나면 옷이 사라집니다. chiffon dress만 적으면 안쪽이 배경으로 뚫려 드레스가 유령처럼 흐릿해지므로, layered chiffon over an opaque lining, the dress reads as one solid pastel volume처럼 안감을 먼저 정해야 실루엣이 남습니다. 오프숄더 밴드는 어깨가 없으면 붙잡아 줄 것이 없어 아래로 흘러내리는데, ruched off-shoulder band holding its shape, the band stays level처럼 적어 수평을 고정하세요. 롱 원피스는 밑단이 바람에 날리면 발이 없는 빈 공간이 드러나므로 hem falling straight with a soft weight를 함께 넣습니다.\n\n리조트 무드의 절반은 소품이 만듭니다. 라탄 토트와 밀짚 모자는 woven rattan, visible weave, natural straw color처럼 짜임을 지시하지 않으면 업스케일 단계에서 픽셀 덩어리로 뭉개집니다. 파스텔 라벤더는 채도를 낮게 잡아야 흰 배경에서 형광으로 뜨지 않고, 샌들은 thin white straps, two straps only처럼 끈 개수를 정해 주면 발등이 없는 자리에 끈이 겹쳐 그려지는 일이 줄어듭니다. 배경을 순백으로 두면 쉬폰의 투명감이 사라지므로, 이 장은 회색 무대의 중간 톤이 오히려 원단을 살립니다.",
+      "chips": [
+        "리조트 룩",
+        "쉬폰 원피스",
+        "라탄 소품"
+      ],
+      "spec": "정면 · 50mm · 밝은 회색 무대 · 확산광 · 밑단까지 여백",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit standing upright in mid-air on an invisible body, pastel lavender off-shoulder chiffon long dress with a softly ruffled hem and a thin waist tie, wide-brim straw hat hanging beside the dress, woven rattan tote bag hanging beside the skirt, white strappy flat sandals standing below the hem, no head, no face, no arms, no hands, no legs, no skin, nothing inside the clothes, garments holding their shape, no logo, no brand mark, unbranded plain hardware, seamless light warm grey studio background, bright soft even light, one soft shadow under the shoes, straight-on front view, full outfit from shoe tips to neckline with generous margin, no tag, no label, no collar label, no inner tag, no text, no lettering, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "쉬폰에 lining 문장이 빠지면 드레스 안쪽이 배경으로 뚫려 옷이 반쯤 사라집니다. opaque lining을 먼저 쓰고 sheer chiffon을 뒤에 붙이는 순서가 결과가 좋습니다."
+        },
+        {
+          "model": "Kling",
+          "note": "바람을 넣으면 밑단이 화면 밖으로 날아가 발이 있어야 할 자리가 비어 보입니다. slight breeze, hem moves gently로 세기를 줄이고 카메라를 고정하세요."
+        },
+        {
+          "model": "Magnific",
+          "note": "라탄 짜임과 밀짚 결이 업스케일에서 문양처럼 뭉개집니다. 업스케일 전에 visible weave, natural fiber를 다시 넣고 크리에이티브 강도는 낮추는 편이 낫습니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "밀짚 모자가 프레임 밖으로 밀리거나 얼굴처럼 보이는 형태가 생기기 쉽습니다. hat has no face, stays at the side를 넣어 소품 위치를 고정합니다."
+        }
+      ],
+      "toolIds": [
+        "midjourney",
+        "kling",
+        "pixverse"
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-08.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "사람 없이 공중에 서 있는 라벤더 쉬폰 롱 원피스 — 오프숄더 러플 밴드와 리본 허리끈, 옆에 걸린 밀짚 모자와 라탄 토트백, 밑단 아래 흰 스트랩 샌들"
+      },
+      "thumb": {
+        "src": "/images/atlas/ghost-lookbook/c-08-thumb.webp",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "id": "c-09",
+      "title": "트렌치 오피스 룩",
+      "titleEn": "Trench Office Look",
+      "when": "베이지 트렌치코트를 열어 입고 셔츠와 슬랙스를 겹친 오피스 컷입니다. 코트 한 장으로 계절과 출근복을 동시에 설명하는 구성이라, 브랜드의 기본기를 보여주는 대표 컷으로 자주 쓰입니다. 가을·겨울 시즌 기획의 첫 장에 어울립니다.",
+      "body": "트렌치는 겹겹이 입는 옷이라 프레임 안에 층이 세 개 생깁니다. 코트, 셔츠, 슬랙스의 경계가 흐려지면 한 덩어리 베이지로 보이므로, beige trench over an ivory shirt over charcoal trousers처럼 위에서 아래로 색을 나열하는 순서로 적는 편이 안전합니다. 더블 브레스티드 단추는 좌우가 어긋나기 쉬워 two rows of buttons aligned, evenly spaced를 넣고, 벨트는 loosely knotted with both ends hanging처럼 끝을 늘어뜨려야 허리에 사람이 있다는 착각이 생기지 않습니다. 셔츠 목선은 비워 둬야 하는데, 모델은 습관처럼 목 안쪽에 살색을 칠하므로 empty neckline, nothing inside the collar를 반복해 넣으세요.\n\n와이드 슬랙스는 밑단이 신발 위에서 한 번 접혀 떨어지는 길이가 가장 자연스럽습니다. hem breaking once above the loafers처럼 길이를 정하고, 앞선을 sharp front crease로 살리면 다리 없이도 핏이 읽힙니다. 레더 토트는 바닥에 세워 두면 옷의 키를 가늠하는 자가 됩니다. 구조가 잡힌 가방은 structured leather tote standing on the floor처럼 세워 달라고 적어야 축 늘어진 천 가방으로 바뀌지 않습니다. 코트 안쪽 라벨이나 셔츠 목 뒤의 택은 업스케일에서 글자처럼 또렷해지므로 no inner tag를 프롬프트 끝에 한 번 더 붙이는 편이 좋습니다.",
+      "chips": [
+        "오피스 룩",
+        "레이어드",
+        "와이드 슬랙스"
+      ],
+      "spec": "정면 · 50mm · 라이트 그레이 무대 · 소프트박스 정면 · 층별 색 분리",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit standing upright in mid-air on an invisible body, beige oversized double-breasted trench coat worn open with the belt loosely knotted, ivory crisp button-up shirt underneath with a blank collar and no inner tag, charcoal wide-leg tailored slacks, structured brown leather tote bag standing beside the slacks, black leather loafers standing below the hem, no head, no face, no arms, no hands, no legs, no skin, nothing inside the clothes, garments holding their shape, no logo, no brand mark, unbranded plain hardware, seamless light warm grey studio background, bright soft even light, one soft shadow under the shoes, straight-on front view, full outfit from shoe tips to neckline with generous margin, no tag, no label, no collar label, no inner tag, no text, no lettering, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "셔츠 목 안쪽에 살색이 스며드는 실패가 잦습니다. empty neckline과 nothing inside the collar를 따로 넣고, 목선은 반드시 프레임 안쪽 여백에 두세요."
+        },
+        {
+          "model": "Magnific",
+          "note": "코트 안감 라벨과 셔츠 택이 글자처럼 살아납니다. 업스케일 전에 no label, no lettering을 넣고 남은 표식은 잘라내는 편이 안전합니다."
+        },
+        {
+          "model": "Kling",
+          "note": "벨트 끝이 흔들리며 두 개가 세 개로 늘어납니다. two belt ends only, gentle movement를 넣고 벨트가 접히는 구간을 고정하세요."
+        },
+        {
+          "model": "Runway",
+          "note": "와이드 슬랙스가 걷는 동작에서 치마처럼 붙어 버립니다. wide leg with a defined crease, fabric keeps its width를 넣어 실루엣을 유지합니다."
+        }
+      ],
+      "toolIds": [
+        "midjourney",
+        "magnific",
+        "kling"
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-09.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "사람 없이 서 있는 트렌치 오피스 룩 — 열어 입은 베이지 트렌치코트와 아이보리 셔츠, 차콜 와이드 슬랙스, 바닥에 세운 브라운 레더 토트백과 블랙 로퍼"
+      },
+      "thumb": {
+        "src": "/images/atlas/ghost-lookbook/c-09-thumb.webp",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "id": "c-10",
+      "title": "데님 크롭 & 플레어 원피스 룩",
+      "titleEn": "Denim Crop & Flare Dress",
+      "when": "인디고 데님 재킷 위에 버터 옐로우 플레어 원피스를 얹은 캐주얼 컷입니다. 질감이 강한 데님과 부드러운 원피스를 한 화면에서 대비시키면 소재 설명이 문장 없이 끝납니다. 봄·가을 데일리 룩 제안에 잘 맞습니다.",
+      "body": "데님은 색보다 짜임이 먼저입니다. indigo denim이라고만 하면 청바지 사진처럼 밝은 파랑이 나오므로 deep indigo denim, visible twill texture, copper rivets, tonal stitching처럼 네 가지를 한 번에 적는 편이 좋습니다. 크롭 재킷은 원피스 위에 얹히기 때문에 어깨선이 사라지면 재킷이 셔츠처럼 보입니다. structured shoulders holding the cropped shape를 넣고, 소매는 rolled up once at the cuff로 접어 두면 빈 소매가 납작하게 붙지 않습니다.\n\n플레어 원피스는 다리가 없어도 A라인이 유지되어야 합니다. fitted bodice, skirt flaring out from the waist, hem standing away from the body처럼 벌어짐을 명시하지 않으면 일자 원피스로 그려집니다. 버터 옐로우는 흰 배경에서 쉽게 하얗게 날아가므로 soft butter yellow, warm but not neon처럼 채도를 눌러 주세요. 라탄 미니백과 흰 스니커즈는 프레임 아래쪽에 작게 놓아 캐주얼한 무게를 잡고, 스니커즈는 low-top canvas, flat white sole로 형태를 고정합니다. 데님 재킷의 여밈은 단추 대신 지퍼로 그려지는 일이 많으니 front zip, metal zipper visible을 넣어 확인하세요.",
+      "chips": [
+        "데님 레이어드",
+        "플레어 원피스",
+        "캐주얼"
+      ],
+      "spec": "정면 · 50mm · 라이트 그레이 무대 · 살짝 낮은 눈높이 · A라인 유지",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit standing upright in mid-air on an invisible body, indigo denim cropped jacket with rolled sleeves over a butter yellow flare mini dress with a fitted bodice, small woven straw mini bag on a thin strap hanging beside the skirt, white low-top canvas sneakers standing below the hem, no head, no face, no arms, no hands, no legs, no skin, nothing inside the clothes, garments holding their shape, no logo, no brand mark, unbranded plain hardware, seamless light warm grey studio background, bright soft even light, one soft shadow under the shoes, straight-on front view, full outfit from shoe tips to neckline with generous margin, no tag, no label, no collar label, no inner tag, no text, no lettering, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "데님의 스티치 색을 지정하지 않으면 흰 실이 과하게 도드라져 장난감처럼 보입니다. tonal stitching과 visible twill을 함께 넣으세요."
+        },
+        {
+          "model": "Kling",
+          "note": "플레어 밑단이 움직이며 일자로 말리는 일이 있습니다. hem stays flared, gentle sway를 넣고 카메라는 고정하세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "스니커즈가 두 켤레로 늘어나거나 끈이 발등 위로 떠다닙니다. one pair only, laces tied, shoes on the floor를 넣어 고정합니다."
+        },
+        {
+          "model": "Magnific",
+          "note": "데님 셀비지와 리벳이 업스케일에서 금속 점으로 번집니다. copper rivets, small and flat로 크기를 정해 주고 강도를 낮추세요."
+        }
+      ],
+      "toolIds": [
+        "midjourney",
+        "pixverse",
+        "kling"
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-10.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "사람 없이 공중에 선 데님 크롭 재킷과 버터 옐로우 플레어 원피스 — 옆에 걸린 라탄 미니백, 밑단 아래 흰 캔버스 스니커즈, 연회색 배경"
+      },
+      "thumb": {
+        "src": "/images/atlas/ghost-lookbook/c-10-thumb.webp",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "id": "c-11",
+      "title": "모노톤 니트 & 와이드 팬츠 룩",
+      "titleEn": "Minimal Knit & Wide Pants",
+      "when": "그레이 터틀넥과 크림 와이드 팬츠만 남긴 모노톤 미니멀 컷입니다. 색을 지우면 남는 것이 핏과 원단뿐이라, 브랜드의 기본 라인을 보여주는 컷으로 쓰기 좋습니다. 가을·겨울 니트 기획이나 데일리 룩 제안에 어울립니다.",
+      "body": "미니멀 룩은 디테일이 적어서 실수가 더 잘 보입니다. 터틀넥은 목 구멍이 검게 뚫린 원이 되는데, 모델이 그 안에 턱이나 목을 그려 넣는 일이 흔합니다. neck opening empty, dark inside, no skin at the collar처럼 세 번 나눠 적고, ribbed roll neck holding a round shape로 형태를 잡아 주세요. 니트의 골은 fine vertical ribbing, even tension으로 지시하면 세로 줄이 흐트러지지 않습니다. 소매는 손목이 없으니 sleeve ends falling naturally, no hands를 넣어야 끝단이 공중에서 둥글게 말립니다.\n\n크림 울 와이드 팬츠는 색이 밝아 주름이 사라지기 쉽습니다. sharp pressed crease down the front, heavy wool drape를 넣어야 다리 대신 천의 무게가 보입니다. 앵클부츠는 스웨이드라 결이 뭉개지기 쉬우니 taupe suede, soft nap, clean seam 정도로 짧게 적는 편이 낫습니다. 실버 숄더백은 금속 반사가 하이라이트로 타 버리므로 brushed silver, soft reflection, no glare처럼 광을 눌러 주고, 가방은 몸 옆선에서 반 발짝 떨어뜨려 두면 회색 배경과 경계가 살아납니다. 색이 두 가지뿐인 컷은 배경 톤이 반 톤만 틀어져도 옷이 배경에 먹히므로, 무대는 옷보다 밝게 두는 편이 안전합니다.",
+      "chips": [
+        "모노톤",
+        "니트·슬랙스",
+        "미니멀"
+      ],
+      "spec": "정면 · 85mm · 라이트 그레이 무대 · 부드러운 사광 · 세로 골 강조",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit standing upright in mid-air on an invisible body, soft light grey ribbed turtleneck knit with long sleeves, cream wool wide-leg trousers with a pressed crease, small brushed silver shoulder bag hanging beside the trousers, taupe suede ankle boots standing below the hem, no head, no face, no arms, no hands, no legs, no skin, nothing inside the clothes, garments holding their shape, no logo, no brand mark, unbranded plain hardware, seamless light warm grey studio background, bright soft even light, one soft shadow under the shoes, straight-on front view, full outfit from shoe tips to neckline with generous margin, no tag, no label, no collar label, no inner tag, no text, no lettering, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "터틀넥 목 안쪽에 살색이나 턱이 그려지는 실패가 가장 잦습니다. no skin at the collar를 넣고 목선을 프레임 여백 안쪽에 크게 잡으세요."
+        },
+        {
+          "model": "Magnific",
+          "note": "리브 골이 업스케일에 사라지며 매끈한 판이 됩니다. fine ribbing, visible knit texture를 다시 넣고 디테일 보정 강도를 낮추세요."
+        },
+        {
+          "model": "Runway",
+          "note": "니트 소매가 팔처럼 굽어 움직입니다. sleeves hang straight, no hands를 넣고 카메라 이동을 막으세요."
+        },
+        {
+          "model": "Kling",
+          "note": "와이드 팬츠 밑단이 바람에 말려 올라가 부츠가 드러납니다. hem stays down, cloth falls heavy를 넣어 고정합니다."
+        }
+      ],
+      "toolIds": [
+        "midjourney",
+        "magnific",
+        "runway"
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-11.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "사람 없이 서 있는 모노톤 룩 — 그레이 리브 터틀넥 니트와 크림 울 와이드 팬츠, 옆에 걸린 실버 숄더백, 밑단 아래 스웨이드 앵클부츠"
+      },
+      "thumb": {
+        "src": "/images/atlas/ghost-lookbook/c-11-thumb.webp",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "id": "c-12",
+      "title": "플로럴 뷔스티에 & 카디건 룩",
+      "titleEn": "Floral Bustier & Cardigan",
+      "when": "잔꽃 뷔스티에에 아이보리 크롭 카디건을 걸친 봄 시즌 컷입니다. 안에 입는 옷과 걸치는 옷이 한 프레임에 겹쳐져 레이어링의 순서를 그대로 보여줍니다. 봄 신상 기획이나 데이트 룩 제안에 쓰기 좋습니다.",
+      "body": "뷔스티에는 몸의 모양을 그대로 본뜬 옷이라 사람이 빠지면 안이 텅 빈 컵처럼 보입니다. structured bustier with boning, holding its shape, nothing inside를 넣어 옷 자체가 서 있는 느낌을 만들어야 하고, 그렇지 않으면 속이 꺼진 조끼처럼 그려집니다. 잔꽃무늬는 ditsy floral print, small dense flowers, repeat every few centimetres처럼 크기와 밀도를 지정하지 않으면 손바닥만 한 꽃이 흩뿌려집니다.\n\n크롭 카디건은 팔이 없으니 소매가 축 늘어져야 자연스럽습니다. cardigan worn open, sleeves hanging relaxed and empty, no arms inside를 넣으면 소매가 몸통에 붙어 팔처럼 보이는 일이 줄어듭니다. 흰 와이드 팬츠와 뮬은 바닥 쪽 무게를 잡아 주고, 미니 크로스백은 strap crossing in front of the trousers로 위치를 정하면 허리에서 잘리지 않습니다. 봄 시즌 컷이라 배경은 다른 장보다 반 톤 밝게 두면 꽃무늬가 죽지 않습니다. 카디건 단추는 열린 상태에서도 한두 개가 잠겨 보이는 경우가 많으니 fully unbuttoned를 명시하세요.",
+      "chips": [
+        "뷔스티에",
+        "플로럴",
+        "봄 시즌"
+      ],
+      "spec": "정면 · 50mm · 밝은 회색 무대 · 확산광 · 반 톤 밝은 배경",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit standing upright in mid-air on an invisible body, tiny cream floral print bustier top with thin straps, ivory cropped knit cardigan worn open over it with sleeves pushed up, white wide-leg linen trousers, small cream leather crossbody bag hanging beside the trousers, cream leather mule heels standing below the hem, no head, no face, no arms, no hands, no legs, no skin, nothing inside the clothes, garments holding their shape, no logo, no brand mark, unbranded plain hardware, seamless light warm grey studio background, bright soft even light, one soft shadow under the shoes, straight-on front view, full outfit from shoe tips to neckline with generous margin, no tag, no label, no collar label, no inner tag, no text, no lettering, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "플로럴 프린트의 꽃 크기가 매번 달라집니다. small dense flowers, uniform repeat를 넣고 seed를 고정해 같은 원단을 이어 쓰세요."
+        },
+        {
+          "model": "Kling",
+          "note": "카디건 소매가 팔처럼 휘어 움직입니다. sleeves empty, no arms를 넣고 상반신만 고정 촬영하세요."
+        },
+        {
+          "model": "Magnific",
+          "note": "꽃잎 경계가 뭉개져 물감 얼룩이 됩니다. 업스케일 전에 crisp print edges를 넣고 강도를 낮추세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "크로스백 끈이 목에 걸린 목걸이처럼 올라갑니다. strap across the hip, bag at the side를 넣어 위치를 고정합니다."
+        }
+      ],
+      "toolIds": [
+        "midjourney",
+        "kling",
+        "magnific"
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-12.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "사람 없이 서 있는 플로럴 뷔스티에와 아이보리 크롭 카디건 — 흰 와이드 팬츠, 옆에 걸린 크림 크로스백, 밑단 아래 뮬 힐, 밝은 회색 배경"
+      },
+      "thumb": {
+        "src": "/images/atlas/ghost-lookbook/c-12-thumb.webp",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "id": "c-13",
+      "title": "바시티 & 카고 스트릿 룩",
+      "titleEn": "Varsity & Cargo Street",
+      "when": "블랙·크림 바시티 자켓과 올리브 카고 스커트를 묶은 스트릿 컷입니다. 부피가 큰 상의와 주머니 많은 하의를 함께 세워 스트릿 특유의 무게를 보여줍니다. 10대·20대 캐주얼 라인이나 시즌 한정 컬렉션에 어울립니다.",
+      "body": "바시티 자켓은 리브 조직이 생명입니다. ribbed collar, cuffs and hem, tight knit처럼 세 곳을 모두 적어야 목과 밑단이 흐물흐물해지지 않고, snap buttons in a straight line으로 앞여밈을 고정하세요. 블랙과 크림의 배색은 경계선이 흐려지면 회색으로 섞이므로 high contrast two-tone, crisp color break between the panels을 넣는 편이 좋습니다.\n\n카고 스커트는 주머니가 많아 실루엣이 무너지기 쉽습니다. flap pockets with clean stitching, straight midi hem, drawstring at the hem 정도로 정리하고, 나일론 호보백은 glossy nylon, soft folds, one wide strap처럼 광과 접힘을 함께 지시해야 비닐봉지처럼 보이지 않습니다. 청키 스니커즈는 두툼한 밑창이 프레임 아래로 삐져나오기 쉬우니 chunky sole fully in frame, one pair only를 넣고, 스트릿 룩은 카메라를 정면에 두되 눈높이를 살짝 낮춰 다리 쪽 부피를 크게 잡으면 균형이 맞습니다. 자켓 소매는 손이 없으니 cuff ends hanging straight로 형태를 유지하세요.",
+      "chips": [
+        "스트릿",
+        "바시티 자켓",
+        "카고 스커트"
+      ],
+      "spec": "정면 · 45mm · 라이트 그레이 무대 · 낮은 눈높이 · 청키 밑창까지",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit standing upright in mid-air on an invisible body, black and cream varsity jacket with ribbed cuffs and collar, olive green cargo midi skirt with flap pockets and a drawstring hem, black nylon hobo bag hanging beside the skirt, chunky white and grey sneakers standing below the hem, no head, no face, no arms, no hands, no legs, no skin, nothing inside the clothes, garments holding their shape, no logo, no brand mark, unbranded plain hardware, seamless light warm grey studio background, bright soft even light, one soft shadow under the shoes, straight-on front view, full outfit from shoe tips to neckline with generous margin, no tag, no label, no collar label, no inner tag, no text, no lettering, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "리브 목을 적지 않으면 목이 늘어난 니트처럼 흐물해집니다. ribbed collar, cuffs and hem을 세 곳 모두 적으세요."
+        },
+        {
+          "model": "Kling",
+          "note": "호보백의 광택이 영상에서 유리처럼 반짝입니다. soft nylon sheen, no glassy reflection을 넣어 광을 눌러 주세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "청키 스니커즈 밑창이 두 겹으로 겹쳐 보입니다. one pair only, sole fully visible를 넣고 카메라를 고정합니다."
+        },
+        {
+          "model": "Magnific",
+          "note": "카고 주머니 뚜껑이 업스케일에서 지퍼로 바뀝니다. flap pockets with snap buttons을 다시 적고 강도를 낮추세요."
+        }
+      ],
+      "toolIds": [
+        "midjourney",
+        "kling",
+        "pixverse"
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-13.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "사람 없이 서 있는 스트릿 룩 — 블랙·크림 바시티 자켓과 올리브 카고 미디 스커트, 옆에 걸린 블랙 나일론 호보백, 밑단 아래 청키 스니커즈"
+      },
+      "thumb": {
+        "src": "/images/atlas/ghost-lookbook/c-13-thumb.webp",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "id": "c-14",
+      "title": "세이지 벨티드 셔츠 원피스 룩",
+      "titleEn": "Sage Belted Shirt Dress",
+      "when": "세이지 그린 셔츠 원피스에 리본 벨트를 묶은 단정한 컷입니다. 원피스 한 장으로 허리선과 깃과 소매를 모두 보여줘야 하는 구성이라, 실루엣 설명이 긴 상품에 잘 맞습니다. 출근과 나들이를 함께 노리는 미들 시즌 기획에 어울립니다.",
+      "body": "셔츠 원피스는 단추와 깃, 벨트가 한 몸에 있어서 프롬프트가 길어집니다. collared shirt dress, button placket down the front, rolled sleeves처럼 셔츠의 요소를 먼저 세우고, 리본 벨트는 softly knotted ribbon belt, two ends hanging loose로 적어야 선물 포장처럼 단단한 나비매듭이 되지 않습니다. 세이지 그린은 회색이 섞인 초록이라 조명이 차가우면 청록으로 치우치므로 soft sage green, muted and warm를 넣어 색을 잡아 주세요.\n\n긴 소매 셔츠 원피스는 소매가 공중에서 접혀야 합니다. sleeves hanging with a soft fold, no arms처럼 적으면 소매가 몸통에 달라붙지 않습니다. 리본 스트랩 가방은 끈이 어깨를 감싸는 형태라 목선 옆에 둥글게 걸어 두고, 스트랩 힐 샌들은 thin ankle straps, heel standing on the floor로 바닥 접지를 확인하세요. 배경은 다른 장보다 반 톤 어둡게 두면 세이지 그린이 배경에 먹히지 않습니다. 셔츠 원피스는 단추가 한쪽으로 쏠리기 쉬우니 buttons in one straight line을 적어 앞여밈을 바로 세우세요.",
+      "chips": [
+        "셔츠 원피스",
+        "리본 벨트",
+        "세이지 그린"
+      ],
+      "spec": "정면 · 50mm · 중간 회색 무대 · 소프트박스 양측 · 반 톤 어두운 배경",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit standing upright in mid-air on an invisible body, sage green belted shirt dress with a self-tie ribbon waist, collar and rolled sleeves, cream leather shoulder bag with a ribbon strap hanging beside the skirt, beige strappy heeled sandals standing below the hem, no head, no face, no arms, no hands, no legs, no skin, nothing inside the clothes, garments holding their shape, no logo, no brand mark, unbranded plain hardware, seamless light warm grey studio background, bright soft even light, one soft shadow under the shoes, straight-on front view, full outfit from shoe tips to neckline with generous margin, no tag, no label, no collar label, no inner tag, no text, no lettering, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "리본 벨트가 단단한 나비매듭으로 그려지기 쉽습니다. softly knotted, two ends hanging loose를 넣어 힘을 빼세요."
+        },
+        {
+          "model": "Runway",
+          "note": "셔츠 원피스 소매가 팔처럼 굽어 움직입니다. sleeves hang straight, no arms를 넣고 카메라를 고정하세요."
+        },
+        {
+          "model": "Magnific",
+          "note": "단추와 깃 경계가 업스케일에서 뭉개집니다. buttons in one straight line, clean collar seam을 다시 적고 강도를 낮추세요."
+        },
+        {
+          "model": "Kling",
+          "note": "스트랩 힐 샌들의 끈이 발등 위로 떠다닙니다. straps on the foot, heels on the floor를 넣어 접지를 고정하세요."
+        }
+      ],
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "magnific"
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-14.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "사람 없이 서 있는 세이지 그린 셔츠 원피스 — 리본 벨트를 묶은 허리, 옆에 걸린 크림 리본 숄더백, 밑단 아래 스트랩 힐 샌들"
+      },
+      "thumb": {
+        "src": "/images/atlas/ghost-lookbook/c-14-thumb.webp",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "id": "c-15",
+      "title": "프레피 아가일 베스트 룩",
+      "titleEn": "Preppy Argyle Vest",
+      "when": "아가일 베스트 아래 스트라이프 셔츠를 받쳐 입힌 프레피 컷입니다. 패턴 두 개가 겹치는 구성이라, 프린트를 프롬프트로 통제하는 연습에 가장 좋은 장입니다. 가을 백투스쿨 기획이나 클래식 라인 소개에 어울립니다.",
+      "body": "아가일은 마름모가 어긋나면 바로 티가 납니다. argyle pattern in navy and cream, diamonds aligned in a grid, thin red accent lines처럼 정렬과 보조선을 함께 적고, 스트라이프 셔츠와 만나는 목선에서는 두 패턴이 간섭해 물결무늬가 생기기 쉬우니 crisp horizontal stripes on the sleeves, no moire를 넣어 주세요. 베스트의 V넥은 셔츠 깃 위에 얹혀야 하므로 vest V-neck sitting over the shirt collar로 층을 정합니다.\n\n스트라이프 셔츠는 소매가 길게 늘어지는데, 소매 끝이 손목 대신 허공에서 끝나므로 cuff ending in the air, no hands를 넣으면 형태가 유지됩니다. 베이지 미디 스커트는 주름이 위에서 아래까지 이어지게 deep knife pleats, even spacing으로 적고, 사첼백은 structured satchel with a buckled flap, strap hanging beside the skirt처럼 구조를 잡아 주세요. 프레피 룩은 소품이 많아 색이 넘치기 쉬우니 네이비, 크림, 베이지 세 색으로 제한한다는 문장을 프롬프트 끝에 한 번 더 넣는 편이 좋습니다. 셔츠 깃 안쪽 라벨은 업스케일에서 글자로 살아나므로 no inner tag를 함께 적으세요.",
+      "chips": [
+        "프레피",
+        "아가일 니트",
+        "레이어드"
+      ],
+      "spec": "정면 · 50mm · 라이트 그레이 무대 · 균일 확산광 · 패턴 정렬",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit standing upright in mid-air on an invisible body, navy and cream argyle knit vest layered over a white and blue striped cotton shirt with a neat blank collar and no inner tag, beige pleated midi skirt, brown leather satchel bag hanging beside the skirt, brown leather penny loafers standing below the hem, no head, no face, no arms, no hands, no legs, no skin, nothing inside the clothes, garments holding their shape, no logo, no brand mark, unbranded plain hardware, seamless light warm grey studio background, bright soft even light, one soft shadow under the shoes, straight-on front view, full outfit from shoe tips to neckline with generous margin, no tag, no label, no collar label, no inner tag, no text, no lettering, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "마름모와 스트라이프가 만나는 목선에서 무아레가 생깁니다. no moire, crisp stripes를 넣고 두 패턴 사이에 여백을 만들어 주세요."
+        },
+        {
+          "model": "Magnific",
+          "note": "아가일 대각선이 업스케일에서 흐려지며 얼룩이 됩니다. diamonds aligned in a grid를 다시 넣고 크리에이티브 강도를 낮추세요."
+        },
+        {
+          "model": "Kling",
+          "note": "셔츠 소매가 팔처럼 굽거나 두 개로 늘어납니다. sleeves straight, no hands를 넣고 상반신만 고정하세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "사첼백 끈이 목에 걸린 넥타이처럼 올라옵니다. strap over one shoulder, bag at the hip를 넣어 위치를 고정합니다."
+        }
+      ],
+      "toolIds": [
+        "midjourney",
+        "magnific",
+        "kling"
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-15.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "사람 없이 서 있는 프레피 룩 — 네이비 아가일 니트 베스트 아래 스트라이프 셔츠, 베이지 플리츠 미디 스커트, 옆에 걸린 브라운 사첼백, 밑단 아래 로퍼"
+      },
+      "thumb": {
+        "src": "/images/atlas/ghost-lookbook/c-15-thumb.webp",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "id": "c-16",
+      "title": "새틴 슬립 & 시어 볼레로 룩",
+      "titleEn": "Satin Slip & Sheer Bolero",
+      "when": "샴페인 새틴 슬립에 시어 볼레로를 얹은 이브닝 컷입니다. 광택이 강한 원단과 비치는 원단을 한 화면에 두어, 소재 대비를 가장 극적으로 보여주는 구성입니다. 연말 파티 기획이나 이브닝 라인 소개에 어울립니다.",
+      "body": "새틴은 빛을 크게 반사하는 소재라 하이라이트가 흰 덩어리로 타 버리기 쉽습니다. champagne satin, soft liquid sheen, no blown highlights처럼 광의 세기를 먼저 정하고, slip dress는 몸이 없으면 천이 아래로 흘러내리므로 thin straps holding the neckline, the dress keeps its shape를 넣어야 합니다. 시어 볼레로는 뒤로 배경이 비치는 것이 정상이지만, 그 사이에 살색이 끼면 실패입니다. sheer organza bolero, fully transparent, background visible through the fabric, no skin underneath처럼 투명의 대상까지 적어 주세요.\n\n슬립 드레스의 사선 재단은 밑단이 비스듬히 떨어지는데, hem falling in a soft diagonal으로 길이를 잡으면 몸 없이도 새틴의 무게가 읽힙니다. 클러치는 바닥에 세워 두고 champagne satin clutch standing upright로 형태를 고정하고, 스틸레토는 thin stiletto heel, one pair only로 힐이 늘어나는 것을 막으세요. 어두운 배경 대신 밝은 무대를 쓰면 금색 새틴이 회색으로 죽지 않고, 그림자는 신발 아래 한 겹만 남깁니다. 볼레로 소매는 투명해서 안쪽이 비치므로, 소매 주름이 배경색으로만 표현되는지 마지막에 확인하세요.",
+      "chips": [
+        "이브닝",
+        "새틴 슬립",
+        "시어 볼레로"
+      ],
+      "spec": "정면 · 85mm · 밝은 회색 무대 · 부드러운 사광 · 새틴 광 억제",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit standing upright in mid-air on an invisible body, champagne gold satin slip midi dress with thin straps and a softly liquid drape, sheer ivory organza bolero worn over the shoulders with long loose sleeves, small champagne satin clutch bag standing beside the skirt, ivory satin stiletto heels standing below the hem, no head, no face, no arms, no hands, no legs, no skin, nothing inside the clothes, garments holding their shape, no logo, no brand mark, unbranded plain hardware, seamless light warm grey studio background, bright soft even light, one soft shadow under the shoes, straight-on front view, full outfit from shoe tips to neckline with generous margin, no tag, no label, no collar label, no inner tag, no text, no lettering, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "새틴 하이라이트가 흰 덩어리로 타 버립니다. soft sheen, no blown highlights를 넣고 exposure를 낮춰 두는 편이 안전합니다."
+        },
+        {
+          "model": "Runway",
+          "note": "시어 볼레로가 영상에서 불투명 천으로 바뀌며 옷이 두 겹으로 겹칩니다. sheer, transparent to the background를 계속 유지하세요."
+        },
+        {
+          "model": "Magnific",
+          "note": "투명 볼레로 안쪽에 살색이 새로 칠해지는 경우가 있습니다. 업스케일 전에 no skin underneath를 다시 넣고 결과를 확인하세요."
+        },
+        {
+          "model": "Kling",
+          "note": "스틸레토 힐이 걷는 동작에서 세 개로 늘어납니다. one pair of heels, static camera를 넣어 고정합니다."
+        }
+      ],
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "magnific"
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-16.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "사람 없이 서 있는 샴페인 새틴 슬립 미디 드레스와 시어 볼레로 — 바닥에 세운 클러치, 밑단 아래 새틴 스틸레토 힐, 밝은 회색 배경"
+      },
+      "thumb": {
+        "src": "/images/atlas/ghost-lookbook/c-16-thumb.webp",
+        "width": 640,
+        "height": 360
+      }
     }
   ],
   "publishedAt": "2026-12-08",
