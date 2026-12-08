@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "slug": "ghost-lookbook",
+  "category": "outfit",
+  "volume": 2,
+  "title": "고스트 룩북 10착 — 8등신 비율과 옅은 회색 배경으로 옷만 세우는 법",
+  "subtitle": "사람을 지우고 옷 한 벌만 공중에 세우는 열 가지 코디. 짧은 상의부터 긴 코트까지, 같은 프레임과 같은 배경 위에서 비율만 다르게 놓는 방법.",
+  "description": "투명 마네킹 위에 옷 한 벌을 세우는 고스트 룩북 10착. 8등신 비율, 옅은 회색 스튜디오 배경, 코디별 영어 프롬프트와 모델별 주의점을 정리했습니다.",
+  "lede": "옷을 팔 때 사람을 지우는 이유는 얼굴을 가리기 위해서가 아니라, 남은 실루엣만으로 값어치를 말하게 하기 위해서입니다. 이 볼륨의 열 장은 모두 AI로 생성했고, 조건은 하나로 묶었습니다. 옅은 회색(#E8E9EC) 심리스 배경, 화면 높이의 76퍼센트를 차지하는 옷, 위아래 12퍼센트씩의 여백, 그리고 짧은 몸통에 긴 다리를 두는 8등신 비율입니다. 코디는 프렌치 트위드 셋업에서 시작해 터틀넥과 슬랙스, 실크 블라우스, 트렌치와 데님, 네이비 블레이저, 플리츠 롱스커트, 레더 재킷과 카고, 울 코트와 롱부츠, 스트라이프 셔츠, 새틴 슬립까지 열 벌로 이어집니다. 프레임이 같으면 옷을 바꿔도 카드가 흔들리지 않고, 그래서 도감 한 줄로 나란히 놓을 수 있습니다. 각 카드에는 생성 이미지, 어떤 자리에 쓰는 코디인지, 비율과 질감을 프롬프트로 옮기는 문장, 그리고 모델별로 알려진 경향을 담았습니다. 카드의 모델 이름은 직접 돌려 본 결과가 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것이라, 시험 성적이 아니라 같은 실수를 줄이는 체크리스트로 읽어 주세요.",
+  "howToUse": [
+    "비율은 문장 하나로 정합니다. 짧은 몸통, 긴 다리, 8등신, 허리에서 신발까지가 상의의 두 배 같은 문장을 코디 설명 맨 뒤에 붙이고, 프레임 비율은 16:9로 고정하세요.",
+    "배경은 색을 숫자로 말합니다. very pale light gray, reads as RGB 232 234 237처럼 값을 적으면 모델이 밝은 회색으로 잡고, 크림색 의상과의 경계도 살아납니다.",
+    "목선이 열린 옷은 안쪽 라벨이 드러납니다. 비율 확인이 목적이면 터틀넥이나 스탠드 칼라로 목선을 닫고, 열린 목선이 필요하면 no inner tag, no label을 한 번 더 넣고 결과에서 글자를 확인하세요."
+  ],
+  "cards": [
+    {
+      "id": "c-01",
+      "title": "프렌치 트위드 미니 셋업",
+      "titleEn": "French Tweed Mini Set",
+      "when": "봄 아우터와 하객 룩을 한 장으로 묶고 싶을 때 쓰는 구성입니다. 짧은 재킷과 짧은 플리츠 스커트가 만드는 비율이 이 컷의 전부라서, 옷의 값보다 실루엣이 먼저 읽힙니다. 트위드는 표면의 잔털과 프린지 트림이 있어 조명이 약해도 질감이 남습니다.",
+      "body": "짧은 상의와 짧은 하의를 함께 세우면 옷이 화면 위쪽 절반에 몰리고 아래쪽이 비어 보입니다. 이때 스커트 밑단에서 신발까지의 빈 공간을 재킷 높이의 두 배쯤으로 잡으면 그 여백이 다리로 읽히고, 절반만 남기면 짧은 다리로 읽힙니다. 크림색 트위드는 옅은 회색 배경과 명도 차가 작아 경계가 흐려지기 쉬우므로 배경을 한 단계 어둡게 두고 재킷 테두리에 얇은 그림자를 남깁니다.\n\n소품은 두 개까지가 적당합니다. 금 단추와 진주 목걸이와 검은 체인 백을 모두 넣으면 화면에 밝은 점이 셋이 되어 시선이 흩어집니다. 체인 백은 스커트 옆선에서 반 발짝 바깥에, 목걸이는 목선이 빈 자리에 정확히 걸어 두세요.",
+      "chips": ["프렌치 무드", "하객 룩", "짧은 셋업"],
+      "spec": "정면 · 50mm · 옅은 회색 심리스 · 확산광 · 신발 아래 그림자 한 겹",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit floating on an invisible body, cream French tweed cropped jacket with frayed trim and small plain gold buttons, navy pleated mini skirt just below the jacket hem, one short pearl necklace inside the empty collar, small black quilted bag beside the skirt, black patent loafers hovering far below the hem, the empty air between the skirt hem and the shoes about twice the height of the jacket, no head, no face, no neck, no arms, no hands, no skin, nothing inside the clothes, garments holding their shape, eight head tall proportions with a short torso and extremely long slim legs, high-key seamless studio backdrop in a very pale light gray, soft even light, one soft shadow under the shoes, no tag, no label, no text, 16:9 --ar 16:9",
+      "tips": [
+        { "model": "Midjourney", "note": "트위드의 잔털은 --style raw에서 살아 있고 stylize를 올리면 프린지가 붓터치처럼 뭉개집니다. 짧은 셋업은 발끝이 잘리기 쉬우니 full outfit in frame을 덧붙이세요." },
+        { "model": "Magnific", "note": "업스케일 뒤 목선 안쪽과 안감에 의미 없는 글자가 생기는 경우가 흔합니다. 업스케일 전에 no label, no text를 다시 넣고, 남은 글자는 잘라내는 편이 안전합니다." },
+        { "model": "PixVerse", "note": "구두가 두 켤레로 늘어나거나 프레임 밖으로 밀리는 일이 있습니다. one pair of loafers, shoes fully in frame을 넣고 카메라는 fixed frontal, no orbit으로 고정하세요." }
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-01.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "사람 없이 서 있는 크림 트위드 재킷과 네이비 플리츠 미니스커트 — 진주 목걸이, 검은 체인 백, 검은 로퍼, 옅은 회색 스튜디오 배경"
+      },
+      "thumb": { "src": "/images/atlas/ghost-lookbook/c-01-thumb.webp", "width": 640, "height": 360 },
+      "toolIds": ["midjourney", "magnific", "pixverse"]
+    },
+    {
+      "id": "c-02",
+      "title": "크림 터틀넥 & 와이드 슬랙스",
+      "titleEn": "Cream Turtleneck & Wide Slacks",
+      "when": "브랜드의 기본 라인을 보여주는 컷입니다. 색을 두 가지로 줄이면 남는 것이 핏과 원단뿐이라, 시즌마다 같은 구도로 다시 찍어도 비교가 됩니다. 니트 기획의 첫 장이나 출근복 안내에 그대로 쓰기 좋습니다.",
+      "body": "터틀넥은 목선이 닫혀 있어 옷 안쪽이 보이지 않는 가장 안전한 상의입니다. 고스트 마네킹에서 목구멍이 열리면 안쪽 뒤판과 라벨이 같이 드러나기 때문에, 비율을 확인하려는 컷에서는 터틀넥이나 스탠드 칼라를 고르는 편이 결과가 깔끔합니다.\n\n하이웨이스트 와이드 슬랙스는 허리선을 올리고 밑단을 발목에 맞춰, 바지 길이가 상의의 한 배 반을 넘도록 지시합니다. 세로로 선 앞주름 두 줄이 실루엣을 대신 설명하고, 밑단과 스니커즈 사이는 손가락 하나 폭만 남깁니다. 가방은 힙 옆에 세워 두되 손잡이가 밑단을 넘지 않게 하세요.",
+      "chips": ["미니멀", "오피스 데일리", "니트 라인"],
+      "spec": "정면 · 85mm · 옅은 회색 심리스 · 부드러운 사광 · 세로 주름 강조",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit floating on an invisible body, cream ribbed wool turtleneck sweater, very high waisted charcoal grey wide-leg tailored slacks with sharp front creases and a clean hem at the ankle, brown leather tote bag beside the hip, white low-top canvas sneakers just below the trouser hem, the trousers more than one and a half times the height of the sweater, no head, no face, no neck, no arms, no hands, no skin, nothing inside the clothes, eight head tall proportions with a short torso and extremely long slim legs, high-key seamless studio backdrop in a very pale light gray, soft even light, no tag, no label, no text, 16:9 --ar 16:9",
+      "tips": [
+        { "model": "Midjourney", "note": "터틀넥의 넥 부분은 접힌 두 겹이 뭉개지기 쉽습니다. folded turtleneck collar, two clear layers를 넣으면 목이 하나의 원통으로 나오는 것을 줄일 수 있습니다." },
+        { "model": "Kling", "note": "영상으로 넘기면 넥이 목처럼 부풀거나 바지 주름이 물결처럼 흔들립니다. static garment, only light changes를 적고 카메라를 고정하세요." },
+        { "model": "Magnific", "note": "울 니트의 골은 업스케일에서 이득이 큰 편이지만, 골이 세로로 늘어나면 저지처럼 보입니다. 업스케일 뒤 골 간격을 원본과 비교해 보세요." }
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-02.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "크림 리브 터틀넥과 차콜 와이드 슬랙스 — 갈색 토트백과 흰 스니커즈, 옅은 회색 배경의 고스트 마네킹 컷"
+      },
+      "thumb": { "src": "/images/atlas/ghost-lookbook/c-02-thumb.webp", "width": 640, "height": 360 },
+      "toolIds": ["midjourney", "kling", "magnific"]
+    },
+    {
+      "id": "c-03",
+      "title": "아이보리 실크 블라우스 & 새틴 미디",
+      "titleEn": "Silk Blouse & Satin Midi",
+      "when": "하객 룩이나 데이트 룩처럼 광택이 일하는 자리에 쓰는 구성입니다. 실크의 무광과 새틴의 유광이 한 화면에 나란히 서면 소재 설명이 문장 없이 끝납니다. 봄·가을 결혼식 시즌 기획의 대표 컷으로도 잘 맞습니다.",
+      "body": "새틴은 하이라이트가 세로로 길게 흐르는 원단이라, 정면 확산광에서 가장 값있게 보입니다. 위에서 내리찍는 빛은 광을 한 줄로 압축하고, 옆에서 비스듬히 넣는 빛은 주름마다 경계를 만들어 원단을 싸구려로 보이게 합니다.\n\n미디 길이는 밑단과 샌들 사이를 종아리 하나 정도로 남깁니다. 블라우스의 블루종 소매는 어깨를 부풀려 상체를 짧게 만들고, 그만큼 하체가 길어 보입니다. 목선에는 진주 하나짜리 목걸이만 걸어 두세요. 블라우스가 하얗고 배경도 밝으면 목선 경계가 사라지므로, 목걸이가 경계선 역할을 합니다.",
+      "chips": ["하객 룩", "실크·새틴", "미디 스커트"],
+      "spec": "정면 · 50mm · 옅은 회색 심리스 · 정면 확산광 · 하이라이트 억제",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit floating on an invisible body, ivory silk blouse with soft blouson sleeves tucked into a dusty rose satin midi skirt falling just below the calf, thin gold necklace with a single pearl at the empty neckline, small cream leather shoulder bag beside the skirt, cream strappy heeled sandals standing below the hem, the empty air between the hem and the sandals about the length of one calf, no head, no face, no neck, no arms, no hands, no skin, nothing inside the clothes, eight head tall proportions with a short torso and extremely long slim legs, high-key seamless studio backdrop in a very pale light gray, soft even light, no tag, no label, no text, 16:9 --ar 16:9",
+      "tips": [
+        { "model": "Midjourney", "note": "새틴은 stylize가 높으면 유화처럼 번집니다. --style raw에 low contrast를 붙이고, satin sheen on the vertical folds처럼 광의 방향을 적어 주세요." },
+        { "model": "Runway", "note": "영상에서는 스커트 자락이 물처럼 흐르는 장면이 잘 나오지만, 블라우스 소매까지 같이 흔들리면 옷이 풀린 것처럼 보입니다. skirt only moves로 범위를 좁히세요." },
+        { "model": "Magnific", "note": "광택 원단은 업스케일에서 하이라이트가 하얗게 날아가기 쉽습니다. 업스케일 전에 노출을 반 단계 낮추고, 날아간 부분은 원본에서 다시 합성하세요." }
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-03.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "아이보리 실크 블라우스와 더스티 로즈 새틴 미디 스커트 — 크림 숄더백과 샌들, 목선의 진주 목걸이, 옅은 회색 배경"
+      },
+      "thumb": { "src": "/images/atlas/ghost-lookbook/c-03-thumb.webp", "width": 640, "height": 360 },
+      "toolIds": ["midjourney", "runway", "magnific"]
+    },
+    {
+      "id": "c-04",
+      "title": "트렌치코트 & 스트레이트 데님",
+      "titleEn": "Trench & Straight Denim",
+      "when": "계절이 바뀌는 시기의 출근복과 주말복을 한 장에 담는 구성입니다. 코트 한 장이 계절을 설명하고, 그 아래 셔츠 대신 터틀넥을 넣으면 겨울까지 이어집니다. 아우터 기획의 대표 컷으로 가장 무난한 선택입니다.",
+      "body": "코트를 열어 입은 컷은 겹친 층의 색이 분리되어야 읽힙니다. 베이지 코트, 크림 니트, 미드 블루 데님처럼 명도와 채도를 한 칸씩 띄워 두면 층이 겹쳐 보이고, 비슷한 톤으로 묶으면 한 덩어리로 뭉칩니다.\n\n안쪽에 터틀넥을 넣으면 목선이 닫혀 코트 깃 안쪽의 라벨이 보이지 않습니다. 허리 벨트는 묶어서 매듭 하나만 남기고, 늘어진 자락이 X자를 만들게 두세요. 데님은 스트레이트 핏으로 발목에서 한 번 끊고, 앵클 부츠의 목이 그 아래로 이어지게 하면 다리 길이가 끊기지 않습니다.",
+      "chips": ["트렌치", "데님", "계절 전환"],
+      "spec": "정면 · 50mm · 옅은 회색 심리스 · 소프트박스 양측 · 층별 색 분리",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit floating on an invisible body, long beige double-breasted trench coat with the belt loosely tied and worn open over a cream fine-gauge turtleneck sweater, straight-leg mid-blue denim jeans with a clean ankle length hem, black leather ankle boots standing below the hem, the jeans more than one and a half times the height of the sweater, no head, no face, no neck, no arms, no hands, no skin, nothing inside the clothes, eight head tall proportions with a short torso and extremely long slim legs, high-key seamless studio backdrop in a very pale light gray, soft even light, no tag, no label, no text, 16:9 --ar 16:9",
+      "tips": [
+        { "model": "Midjourney", "note": "트렌치 깃은 겹이 많아 프레임 안에서 뭉치기 쉽습니다. crisp notched lapels, two clean layers를 넣고, 벨트는 loosely knotted belt로 길이를 정해 주세요." },
+        { "model": "PixVerse", "note": "코트 자락이 바람에 날리는 장면을 요청하면 벨트가 풀린 것처럼 나옵니다. belt stays tied, coat hem moves slightly처럼 고정할 부분을 함께 적으세요." },
+        { "model": "Magnific", "note": "데님의 셀비지와 스티치가 업스케일에서 살아나지만, 청바지 주머니 라벨에 글자가 생기기 쉽습니다. no label on the pocket을 다시 넣으세요." }
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-04.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "베이지를 연 트렌치코트 아래 크림 터틀넥과 미드 블루 스트레이트 데님, 검은 앵클 부츠 — 옅은 회색 배경의 고스트 룩북"
+      },
+      "thumb": { "src": "/images/atlas/ghost-lookbook/c-04-thumb.webp", "width": 640, "height": 360 },
+      "toolIds": ["midjourney", "pixverse", "magnific"]
+    },
+    {
+      "id": "c-05",
+      "title": "네이비 블레이저 & 버뮤다",
+      "titleEn": "Navy Blazer & Bermuda",
+      "when": "출근복과 주말복 사이에 있는 구성입니다. 재킷은 단정한데 하의가 무릎에서 끊기기 때문에, 같은 재킷으로 두 가지 표정을 만들 수 있습니다. 여름 오피스 기획이나 리조트 출근복 제안에 어울립니다.",
+      "body": "버뮤다는 다리를 일부러 잘라 보이게 하는 몇 안 되는 하의입니다. 그래서 8등신을 만들려면 밑단이 무릎 위로 올라가면 안 되고 정확히 무릎에 걸쳐야 합니다. 밑단이 무릎보다 짧으면 허벅지만 길어 보이고, 무릎을 넘으면 종아리가 사라집니다.\n\n재킷은 어깨를 자연스럽게 두고 단추를 잠그지 않은 채로 세웁니다. 네이비 재킷과 흰 티의 경계가 이 컷의 유일한 강한 대비이므로, 벨트와 로퍼는 눈에 덜 띄는 색으로 두세요. 재킷 깃 안쪽에 생기는 회색 띠는 옷 안쪽 그늘이라 그대로 두는 편이 자연스럽습니다.",
+      "chips": ["버뮤다", "여름 오피스", "재킷 스타일링"],
+      "spec": "정면 · 50mm · 옅은 회색 심리스 · 균일 확산광 · 무릎 길이 유지",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit floating on an invisible body, navy single-breasted blazer with soft natural shoulders worn open over a crisp white heavyweight crew-neck tee, pearl grey tailored knee-length bermuda shorts with a sharp pressed crease, slim black leather belt, tan leather loafers standing below the shorts, the bare space below the shorts about the length of one calf, no head, no face, no neck, no arms, no hands, no skin, nothing inside the clothes, eight head tall proportions with a short torso and extremely long slim legs, high-key seamless studio backdrop in a very pale light gray, soft even light, no tag, no label, no text, 16:9 --ar 16:9",
+      "tips": [
+        { "model": "Midjourney", "note": "blazer를 지시하면 단추가 저절로 잠기는 경우가 있습니다. worn open, unbuttoned front를 넣고, 티셔츠 목선은 plain crew neckline으로 못 박으세요." },
+        { "model": "Kling", "note": "재킷 깃의 그림자가 프레임마다 커졌다 작아지며 깜빡입니다. static shadows, fixed camera를 적어 두세요." },
+        { "model": "Magnific", "note": "버뮤다의 앞주름은 업스케일에 유리하지만, 재킷 안감 로고가 선명해지기도 합니다. 상의 안쪽에 글자가 없는지 업스케일 후 확인하세요." }
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-05.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "네이비 블레이저와 흰 크루넥 티, 펄 그레이 버뮤다 쇼츠 — 검은 벨트와 탄 로퍼, 옅은 회색 스튜디오 배경"
+      },
+      "thumb": { "src": "/images/atlas/ghost-lookbook/c-05-thumb.webp", "width": 640, "height": 360 },
+      "toolIds": ["midjourney", "kling", "magnific"]
+    },
+    {
+      "id": "c-06",
+      "title": "캐시미어 카디건 & 플리츠 롱스커트",
+      "titleEn": "Cashmere Cardigan & Pleats",
+      "when": "가을 니트 기획과 단정한 데일리 룩 사이를 잇는 구성입니다. 상체는 부드럽고 하체는 주름으로 곧게 떨어져서, 같은 니트라도 다른 인상을 만듭니다. 가을·겨울 시즌 첫 장에 놓기 좋습니다.",
+      "body": "플리츠는 주름의 수가 곧 밀도입니다. 주름이 성기면 원단이 아니라 커튼처럼 보이므로 many fine knife pleats처럼 수를 적어 주고, 주름의 방향이 밑단까지 흐트러지지 않게 해야 합니다.\n\n롱스커트는 밑단이 발목에 닿아 신발과 거의 붙습니다. 이때 부츠는 밑단 뒤로 살짝만 보이게 두고, 부츠의 목이 스커트 폭보다 좁아야 다리가 가늘어 보입니다. 카디건은 단추를 열어 안쪽 캐미솔의 색을 한 단계 밝게 하면 상체에 깊이가 생깁니다.",
+      "chips": ["가을 니트", "플리츠", "롱스커트"],
+      "spec": "정면 · 85mm · 옅은 회색 심리스 · 부드러운 정면광 · 주름 밀도 강조",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit floating on an invisible body, oatmeal cashmere cardigan with small mother-of-pearl buttons worn open over a matching fine knit camisole, long pleated skirt in deep chocolate brown falling to the ankle with many fine knife pleats, brown suede ankle boots standing just below the hem, the skirt more than twice the height of the cardigan, no head, no face, no neck, no arms, no hands, no skin, nothing inside the clothes, eight head tall proportions with a short torso and extremely long slim legs, high-key seamless studio backdrop in a very pale light gray, soft even light, no tag, no label, no text, 16:9 --ar 16:9",
+      "tips": [
+        { "model": "Midjourney", "note": "플리츠는 definite 자주 성기게 나옵니다. many narrow pleats, regular spacing을 넣고 --style raw로 두면 주름 간격이 고르게 나옵니다." },
+        { "model": "Runway", "note": "영상에서는 주름이 걷는 동작에 맞춰 접혀야 자연스럽습니다. skirt sways with each step처럼 주름의 움직임을 따로 적으세요." },
+        { "model": "Magnific", "note": "카디건의 단추 구멍과 실밥이 업스케일에서 과하게 선명해집니다. 선명도는 원단에만 올리고 단추는 그대로 두세요." }
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-06.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "오트밀 캐시미어 카디건과 안쪽 니트 캐미솔, 초콜릿 브라운 플리츠 롱스커트 — 갈색 스웨이드 앵클 부츠, 옅은 회색 배경"
+      },
+      "thumb": { "src": "/images/atlas/ghost-lookbook/c-06-thumb.webp", "width": 640, "height": 360 },
+      "toolIds": ["midjourney", "runway", "magnific"]
+    },
+    {
+      "id": "c-07",
+      "title": "레더 크롭 재킷 & 카고 팬츠",
+      "titleEn": "Leather Biker & Cargo",
+      "when": "스트릿 라인이나 시즌 한정 컬렉션을 소개할 때 쓰는 구성입니다. 크롭 재킷과 하이웨이스트 와이드 팬츠가 허리선을 올리고 하체를 길게 만듭니다. 무게가 있는 소재를 밝은 배경에 세우면 대비가 가장 선명합니다.",
+      "body": "짧은 가죽 재킷은 어깨선이 또렷해야 값이 보입니다. 재킷 끝이 허리 위에서 끊기고 팬츠의 허리선이 그 아래에서 시작되면, 두 선 사이의 간격이 그대로 다리 길이의 시작점이 됩니다. 검정 광택은 배경과 경계가 흐려지므로 옅은 회색 배경에서 림라이트를 한 번 넣어 실루엣을 남깁니다.\n\n화면에서 빛나는 것은 실버 지퍼뿐이어야 합니다. 카고의 플랩 주머니는 실루엣을 넓히므로 허벅지 바깥선보다 안쪽에 두고, 플랫폼 부츠로 밑단의 무게를 받칩니다.",
+      "chips": ["스트릿", "레더 재킷", "카고 팬츠"],
+      "spec": "정면 · 45mm · 옅은 회색 심리스 · 림라이트 · 검정 경계 유지",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit floating on an invisible body, black leather cropped biker jacket with small silver zips over a plain white tee with a clean crew neckline, black wide-leg cargo trousers with flat flap pockets and a hem at the ankle, black chunky platform boots standing below the hem, the trousers more than one and a half times the height of the jacket, no head, no face, no neck, no arms, no hands, no skin, nothing inside the clothes, eight head tall proportions with a short torso and extremely long slim legs, high-key seamless studio backdrop in a very pale light gray, soft even light with a faint rim light, no tag, no label, no text, 16:9 --ar 16:9",
+      "tips": [
+        { "model": "Midjourney", "note": "검정 가죽은 배경과 붙어 실루엣이 사라지기 쉽습니다. faint rim light on the shoulders와 subtle gray edge를 넣고, 배경은 더 밝히지 마세요." },
+        { "model": "PixVerse", "note": "카고 주머니가 프레임마다 늘어나거나 두 개로 갈라집니다. two flat cargo pockets, exact count를 넣고 fixed camera로 두세요." },
+        { "model": "Magnific", "note": "가죽의 미세한 주름은 업스케일에서 좋아지지만, 지퍼 이빨이 뭉개지면 저가로 보입니다. 지퍼 부분만 원본과 비교해 보세요." }
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-07.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "블랙 레더 크롭 바이커 재킷과 흰 티, 블랙 와이드 카고 팬츠 — 플랫폼 부츠, 옅은 회색 배경의 스트릿 룩북"
+      },
+      "thumb": { "src": "/images/atlas/ghost-lookbook/c-07-thumb.webp", "width": 640, "height": 360 },
+      "toolIds": ["midjourney", "pixverse", "magnific"]
+    },
+    {
+      "id": "c-08",
+      "title": "오버사이즈 울 코트 & 롱부츠",
+      "titleEn": "Oversized Wool Coat & Tall Boots",
+      "when": "겨울 아우터의 대표 컷입니다. 코트 하나로 계절과 체형 가리기를 동시에 보여주는 구성이라, 아우터 기획의 표지로 자주 쓰입니다. 코트의 부피와 부츠의 세로선이 대비를 만듭니다.",
+      "body": "오버사이즈 코트는 어깨가 떨어져 실루엣이 옆으로 넓어집니다. 그대로 두면 사각형이 되므로 허리 벨트를 묶어 X자를 만들고, 자락이 무릎 아래로 떨어지게 두어야 세로선이 살아납니다. 안쪽에는 검정 터틀넥과 슬림 팬츠를 넣어 코트 안쪽을 어둡게 정리합니다.\n\n롱부츠는 무릎까지 올라오고, 코트 자락은 그 바로 아래에서 끊깁니다. 부츠와 코트 사이에 팬츠가 조금 보이면 세로선이 세 번 끊겨 다리가 짧아 보이므로, 이 구간은 최대한 단순하게 두세요. 울의 잔털은 사광에서만 보이므로 빛을 정면에 두고 질감은 확대 컷에 맡깁니다.",
+      "chips": ["울 코트", "롱부츠", "겨울 아우터"],
+      "spec": "정면 · 50mm · 옅은 회색 심리스 · 정면광 · 허리 벨트로 X자",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit floating on an invisible body, camel oversized wool coat with dropped shoulders and a long belted waist worn open over a black turtleneck and black slim trousers, tall black knee-high leather boots standing below the coat hem, the coat falls just below the knee, no head, no face, no neck, no arms, no hands, no skin, nothing inside the clothes, eight head tall proportions with a short torso and extremely long slim legs, high-key seamless studio backdrop in a very pale light gray, soft even light, no tag, no label, no text, 16:9 --ar 16:9",
+      "tips": [
+        { "model": "Midjourney", "note": "오버사이즈 코트는 어깨가 과하게 떨어져 소매가 팔 길이를 넘습니다. dropped shoulders, sleeves end at the wrist처럼 끝점을 적어 주세요." },
+        { "model": "Kling", "note": "긴 코트 자락은 영상에서 걸음마다 부풀어 인물이 두 배로 보입니다. gentle sway, coat stays closed로 움직임을 줄이세요." },
+        { "model": "Magnific", "note": "캐멀 울은 업스케일에서 색이 노랗게 뜨는 경우가 있습니다. 업스케일 후 화이트 밸런스만 다시 잡으면 원래 톤으로 돌아옵니다." }
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-08.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "캐멀 오버사이즈 울 코트를 벨트로 묶어 열어 입은 모습 — 검정 터틀넥과 슬림 팬츠, 검정 니하이 부츠, 옅은 회색 배경"
+      },
+      "thumb": { "src": "/images/atlas/ghost-lookbook/c-08-thumb.webp", "width": 640, "height": 360 },
+      "toolIds": ["midjourney", "kling", "magnific"]
+    },
+    {
+      "id": "c-09",
+      "title": "스트라이프 셔츠 & 치노 팬츠",
+      "titleEn": "Striped Shirt & Chinos",
+      "when": "프레피 무드의 캐주얼 오피스 룩입니다. 셔츠와 치노만으로 구성되어 옷의 수가 적고, 그래서 비율과 배색이 그대로 드러납니다. 백투스쿨 기획이나 주말 출근복 안내에 쓰기 좋습니다.",
+      "body": "가는 스트라이프는 업스케일에서 물결처럼 흐트러지기 쉽고, 프레임 밖으로 갈수록 간격이 벌어지기도 합니다. 셔츠는 소매를 한 번 접어 팔 길이를 정하고, 앞자락은 반쯤만 넣어 허리선을 보이게 합니다. 완전히 넣으면 허리가 굵어 보이고, 다 빼면 다리가 짧아 보입니다.\n\n치노는 발목에서 한 번 끊고, 그 아래로 스니커즈의 흰색이 보이게 합니다. 벨트는 셔츠의 파란 줄과 보색에 가까운 갈색으로 두면 허리선이 한 줄로 정리됩니다.",
+      "chips": ["프레피", "스트라이프", "캐주얼 오피스"],
+      "spec": "정면 · 50mm · 옅은 회색 심리스 · 균일 확산광 · 줄 간격 유지",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit floating on an invisible body, blue and white fine striped cotton shirt with rolled sleeves half tucked into sand beige chino trousers with a cropped ankle, thin brown leather belt, white leather sneakers standing below the hem, the trousers more than one and a half times the height of the shirt, no head, no face, no neck, no arms, no hands, no skin, nothing inside the clothes, eight head tall proportions with a short torso and extremely long slim legs, high-key seamless studio backdrop in a very pale light gray, soft even light, no tag, no label, no text, 16:9 --ar 16:9",
+      "tips": [
+        { "model": "Midjourney", "note": "fine stripes는 멀어질수록 모아레가 생깁니다. even stripe width, no moire를 넣고 --style raw로 두면 줄이 비교적 고르게 나옵니다." },
+        { "model": "Magnific", "note": "스트라이프는 업스케일에서 가장 먼저 무너지는 패턴입니다. 업스케일 배율을 낮추고, 줄이 흐트러진 구간만 다시 생성하세요." },
+        { "model": "PixVerse", "note": "반쯤 넣은 셔츠 자락이 영상에서 풀려 내려옵니다. shirt stays half tucked, no movement으로 고정하세요." }
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-09.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "블루 스트라이프 셔츠를 반쯤 넣어 입고 샌드 베이지 치노 팬츠를 매치 — 갈색 벨트와 흰 스니커즈, 옅은 회색 배경"
+      },
+      "thumb": { "src": "/images/atlas/ghost-lookbook/c-09-thumb.webp", "width": 640, "height": 360 },
+      "toolIds": ["midjourney", "magnific", "pixverse"]
+    },
+    {
+      "id": "c-10",
+      "title": "샴페인 새틴 슬립 & 시어 볼레로",
+      "titleEn": "Satin Slip & Sheer Bolero",
+      "when": "이브닝 라인이나 연말 파티 기획의 마지막 장입니다. 광택이 강한 새틴과 비치는 시어를 한 화면에 두어 소재 대비를 가장 극적으로 보여줍니다. 같은 옷을 낮과 밤으로 나눠 소개할 때도 씁니다.",
+      "body": "시어 소재는 뒤에 무엇이 있는지가 그대로 보입니다. 고스트 마네킹에서는 뒤에 아무것도 없으므로, 망사 너머로는 배경만 보여야 합니다. 그런데 모델은 비치는 천을 그릴 때 뒤에 회색 몸체를 상상해 넣는 경우가 많아, 소매 안쪽에 정체불명의 회색 덩어리가 생깁니다. sheer mesh showing only the plain backdrop처럼 너머에 무엇이 보이는지를 문장으로 못 박아야 합니다.\n\n샴페인 새틴은 하이라이트가 흰색으로 날아가기 쉬워 노출을 반 단계 낮춥니다. 슬립의 얇은 끈은 목선에서 곧게 떨어지고, 소매의 부피가 실루엣의 위쪽을 채웁니다. 신발은 밑단 아래에서 힐만 보이게 두면 드레스의 길이가 그대로 남습니다.",
+      "chips": ["이브닝", "새틴 슬립", "시어 레이어"],
+      "spec": "정면 · 85mm · 옅은 회색 심리스 · 부드러운 사광 · 새틴 광 억제",
+      "prompt": "ghost mannequin lookbook photograph of one complete outfit floating on an invisible body, champagne satin slip midi dress with thin straps and a liquid drape falling just below the calf, a very sheer black tulle bolero over the shoulders whose fine mesh shows only the plain pale backdrop through it, black satin heeled mules standing below the hem, no head, no face, no neck, no arms, no hands, no skin, nothing inside the clothes, eight head tall proportions with a short torso and extremely long slim legs, high-key seamless studio backdrop in a very pale light gray, soft even light, no tag, no label, no text, 16:9 --ar 16:9",
+      "tips": [
+        { "model": "Midjourney", "note": "sheer를 넣으면 천이 불투명하게 나오거나 뒤에 사람이 생깁니다. transparent mesh, background visible through the fabric, nothing behind it을 함께 적으세요." },
+        { "model": "Kling", "note": "비치는 소매는 영상에서 깜빡임이 커집니다. sheer fabric keeps its density, no flicker를 넣고 조명 변화를 최소로 두세요." },
+        { "model": "Runway", "note": "새틴의 광이 프레임마다 흐르면 드레스가 젖은 것처럼 보입니다. matte satin sheen으로 광을 눌러 두세요." }
+      ],
+      "image": {
+        "src": "/images/atlas/ghost-lookbook/c-10.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "샴페인 새틴 슬립 미디 드레스와 검은 시어 볼레로 소매 — 검은 새틴 뮬, 옅은 회색 배경의 이브닝 룩북"
+      },
+      "thumb": { "src": "/images/atlas/ghost-lookbook/c-10-thumb.webp", "width": 640, "height": 360 },
+      "toolIds": ["midjourney", "kling", "runway"]
+    }
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "ktoolu",
+  "next": {
+    "title": "Vol.03 조명 — 시네마틱 라이팅",
+    "teaser": "피사체 윤곽만 남기는 림 라이트, 창살 그림자 고보, 네온 컬러 젤까지 분위기를 바꾸는 빛의 문장."
+  },
+  "toolIds": ["magnific", "midjourney", "runway", "kling", "pixverse"]
+}
