@@ -31,6 +31,13 @@ export const LIVE_WORKS: Work[] = [
     platform: "web",
   },
   {
+    id: "tier",
+    name: "축티어",
+    tagline: "X축·Y축으로 비교하는 2D 티어 메이커. 주제를 골라 항목을 끌어다 놓고, 완성한 티어표는 링크나 이미지로 공유해요",
+    url: "https://maker.ktoolu.com",
+    platform: "web",
+  },
+  {
     id: "simsns",
     name: "SNS 극락/나락 시뮬레이터",
     tagline: "글 한 줄로 시작해 스튜디오·사무실·빌딩까지 키우는 SNS 크리에이터 성장 게임. 내가 올린 글이 극락으로 갈지 나락으로 갈지 반응을 미리 체험해요",
@@ -77,7 +84,7 @@ export const LIVE_WORKS: Work[] = [
 ];
 
 export const MAKING_WORKS: MakingWork[] = [
-  { id: "tier", name: "축티어", tagline: "티어표를 그리는 2D 티어 메이커" },
   { id: "novel", name: "소설 작성 도우미", tagline: "AI와 함께 소설 쓰기를 돕는 도구" },
   // 스터디 루틴 메이트는 2026-12-06 Play 스토어에 '루티모'로 출시돼 LIVE_WORKS로 옮겼다.
+  // 축티어는 2026-12-08 maker.ktoolu.com 운영을 시작해 LIVE_WORKS로 옮겼다.
 ];
