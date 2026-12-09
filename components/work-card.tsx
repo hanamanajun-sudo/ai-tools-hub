@@ -23,24 +23,38 @@ export function WorkCard({ work, source }: { work: Work; source: string }) {
       href={work.url}
       eventName="made_card_click"
       eventParams={{ tool_id: work.id, tool_name: work.name, source }}
-      className="group flex h-full flex-col rounded-xl border border-border/50 bg-card p-5 transition-all hover:-translate-y-0.5 hover:border-border hover:shadow-md"
+      className="group flex h-full flex-col overflow-hidden rounded-xl border border-border/50 bg-card transition-all hover:-translate-y-0.5 hover:border-border hover:shadow-md"
     >
-      <div className="mb-3 flex items-center gap-2">
-        <span className="rounded-full border border-emerald-500/20 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-medium text-emerald-600 dark:text-emerald-400">
-          운영 중
-        </span>
-        <span className="rounded-full bg-secondary/60 px-2.5 py-0.5 text-xs font-medium text-muted-foreground">
-          {platformLabel(work)}
+      <div className="overflow-hidden border-b border-border/50 bg-muted/30" style={{ aspectRatio: "768 / 375" }}>
+        {/* /_next/image는 이 배포에서 404라 <img>를 직접 쓴다 */}
+        <img
+          src={work.image}
+          width={768}
+          height={375}
+          alt={`${work.name} 화면`}
+          loading="lazy"
+          decoding="async"
+          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+        />
+      </div>
+      <div className="flex flex-1 flex-col p-5">
+        <div className="mb-3 flex items-center gap-2">
+          <span className="rounded-full border border-emerald-500/20 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-medium text-emerald-600 dark:text-emerald-400">
+            운영 중
+          </span>
+          <span className="rounded-full bg-secondary/60 px-2.5 py-0.5 text-xs font-medium text-muted-foreground">
+            {platformLabel(work)}
+          </span>
+        </div>
+        <h3 className="mb-1.5 font-semibold text-foreground transition-colors group-hover:text-primary">{work.name}</h3>
+        <p className="mb-4 flex-1 text-sm leading-relaxed text-muted-foreground" style={{ wordBreak: "keep-all" }}>
+          {work.tagline}
+        </p>
+        <span className="inline-flex items-center gap-1 text-xs text-primary">
+          {hostLabel(work)}
+          <ExternalLink className="h-3 w-3 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
         </span>
       </div>
-      <h3 className="mb-1.5 font-semibold text-foreground transition-colors group-hover:text-primary">{work.name}</h3>
-      <p className="mb-4 flex-1 text-sm leading-relaxed text-muted-foreground" style={{ wordBreak: "keep-all" }}>
-        {work.tagline}
-      </p>
-      <span className="inline-flex items-center gap-1 text-xs text-primary">
-        {hostLabel(work)}
-        <ExternalLink className="h-3 w-3 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-      </span>
     </OutboundLink>
   );
 }
