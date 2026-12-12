@@ -3,10 +3,10 @@
   "slug": "cinematic-lighting",
   "category": "lighting",
   "volume": 3,
-  "title": "조명·빛 연출 7가지 — 같은 얼굴, 다른 공기",
-  "subtitle": "광원의 위치와 질만 바꿔도 사진은 다른 장르가 됩니다. 프롬프트에 그대로 넣는 빛 설계 일곱 가지.",
-  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 조명 7가지. 렘브란트 라이트, 골든아워 역광, 네온 림 라이트, 창살 그림자, 볼류메트릭 빛줄기, 하이키 소프트박스, 스플릿 라이트를 생성 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "조명은 장면을 바꾸는 데 가장 싼 재료입니다. 세트를 새로 짓고 옷을 갈아입히는 대신, 빛을 어디에 두느냐만 말해 주면 같은 인물이 다른 장르로 넘어갑니다. 이 볼륨의 이미지 일곱 장은 모두 AI로 생성한 것이고, 인물의 얼굴형과 머리 길이, 어깨선을 공통 조건으로 두고 조명만 바꿔 만들었습니다. 렘브란트처럼 한쪽 볼에 삼각형을 남기는 조명과 얼굴을 정확히 반으로 가르는 스플릿 라이트, 골든아워 역광, 네온 림, 블라인드 그림자, 창으로 들어오는 빛줄기, 그리고 그림자를 지운 하이키까지, 카메라 앞의 사람은 그대로인데 사진의 온도와 시간대, 심지어 장르까지 달라집니다. 각 카드에는 생성 결과 이미지, 언제 이 조명을 꺼내야 하는지, 복사해서 쓸 영어 프롬프트, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 조명은 모델과 버전에 따라 결과 차이가 큰 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 각자의 결과로 팁을 고쳐 쓰세요.",
+  "title": "조명·빛 연출 8가지 — 같은 얼굴, 다른 공기",
+  "subtitle": "광원의 위치와 질만 바꿔도 사진은 다른 장르가 됩니다. 프롬프트에 그대로 넣는 빛 설계 여덟 가지.",
+  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 조명 8가지. 렘브란트 라이트, 골든아워 역광, 네온 림 라이트, 창살 그림자, 볼류메트릭 빛줄기, 하이키 소프트박스, 스플릿 라이트, 프랙티컬 램프 글로우를 생성 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "조명은 장면을 바꾸는 데 가장 싼 재료입니다. 세트를 새로 짓고 옷을 갈아입히는 대신, 빛을 어디에 두느냐만 말해 주면 같은 인물이 다른 장르로 넘어갑니다. 이 볼륨의 이미지 여덟 장은 모두 AI로 생성한 것이고, 인물의 얼굴형과 머리 길이, 어깨선을 공통 조건으로 두고 조명만 바꿔 만들었습니다. 렘브란트처럼 한쪽 볼에 삼각형을 남기는 조명과 얼굴을 정확히 반으로 가르는 스플릿 라이트, 골든아워 역광, 네온 림, 블라인드 그림자, 창으로 들어오는 빛줄기, 그림자를 지운 하이키, 그리고 화면 안에 켜 둔 스탠드 램프가 한쪽 얼굴을 데우고 창밖 저녁빛이 반대편을 식히는 프랙티컬 램프 글로우까지, 카메라 앞의 사람은 그대로인데 사진의 온도와 시간대, 심지어 장르까지 달라집니다. 각 카드에는 생성 결과 이미지, 언제 이 조명을 꺼내야 하는지, 복사해서 쓸 영어 프롬프트, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 조명은 모델과 버전에 따라 결과 차이가 큰 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 각자의 결과로 팁을 고쳐 쓰세요.",
   "howToUse": [
     "조명은 한 문장에 하나씩 적습니다. 광원의 위치, 빛의 질(하드·소프트), 색온도, 매질(먼지·연기·반사) 중 지금 필요한 것만 골라 문장을 나누세요. 한 문장에 네 가지를 몰아넣으면 모델은 앞의 두 개만 반영합니다.",
     "조명 이름이 안 먹히면 상황을 서술하세요. \"rembrandt lighting\" 대신 \"one lamp at her side in a dark room, no other light\"처럼 빛이 놓인 자리를 그림처럼 설명하면 결과가 훨씬 가까워집니다.",
@@ -324,10 +324,59 @@
         "runway",
         "kling"
       ]
+    },
+    {
+      "id": "c-08",
+      "title": "프랙티컬 램프 글로우",
+      "titleEn": "Practical Lamp Glow",
+      "when": "화면 안에 켜 둔 스탠드 램프가 인물의 한쪽 얼굴을 따뜻하게 비추고, 반대쪽은 창밖 푸른 저녁빛에 잠기는 실내 조명입니다. 램프가 화면에 그대로 보이기 때문에 조명을 맞춰 놓은 사진이 아니라 그 방에서 실제로 일어난 저녁처럼 읽힙니다. 다큐멘터리 톤의 인터뷰, 브랜드 필름의 실내 컷, 늦은 밤 인물 사진에 씁니다.",
+      "body": "프랙티컬 라이트는 세트 밖에서 갖다 대는 조명이 아니라 화면 안에 실제로 놓인 등기구를 광원으로 쓰는 방식입니다. 스탠드 램프를 켠 채 인물 옆에 두고 그 빛을 그대로 쓰면, 보는 사람은 빛의 출처를 화면에서 확인하기 때문에 연출이 자연스럽게 납득됩니다. 갓이 있는 램프는 빛을 위아래로 나눠 퍼뜨립니다. 갓 아래로 새는 빛은 테이블과 손을 데우고, 갓 위로 새는 빛은 벽에 부드러운 무늬를 남깁니다. 이 두 갈래가 한 화면에 있으면 방의 깊이가 저절로 생깁니다.\n\n핵심은 색온도 차이입니다. 2700K 안팎의 램프는 피부에 주황빛을 얹고, 반대편 창밖의 블루아워는 6000K가 넘는 푸른 잔광으로 남습니다. 두 색을 한 화면에 두면 얼굴만 따뜻하고 배경이 차가워져 인물이 배경에서 떠 보입니다. 프롬프트에서는 두 광원을 각각 한 문장으로 나눠 적는 편이 안전합니다. \"a lit table lamp with a warm shade at 2700K on her right\", \"faint cool blue dusk light from the window behind her\". 한 문장에 두 색을 몰아넣으면 모델이 둘을 섞어 보라색 그림자를 만듭니다.\n\n실패는 대개 색이 섞이는 쪽에서 나옵니다. 피부 전체가 주황이나 보라로 물들면 램프 조명이 아니라 색 필터를 씌운 사진이 됩니다. \"skin tones stay natural, only the side near the lamp is warm\"처럼 범위를 정해 주세요. 램프가 프레임 밖으로 밀려나 빛의 출처가 사라지는 것도 흔합니다. \"the lamp and its glowing shade are visible in frame\"을 넣고, 갓이 하얗게 타 버리지 않게 \"the shade glows softly without blowing out\"를 붙입니다. 인물이 램프를 등지면 벽에 큰 그림자가 생기고, 정면으로 마주 보면 갓 그늘이 눈을 덮습니다. 램프 쪽을 살짝 바라보는 3/4 각도가 가장 안전합니다.",
+      "chips": [
+        "실내 저녁",
+        "웜·쿨 대비",
+        "다큐멘터리 톤"
+      ],
+      "spec": "실내 프랙티컬 램프 · 2700K 웜 · 창밖 블루아워 · 85mm f/2",
+      "prompt": "practical lamp glow, evening interior, a lit table lamp with a warm linen shade at 2700K standing on the right of frame, its amber light raking across the right side of her face, neck and shoulder, faint cool blue dusk light from a window behind her keeping the left side of her face and hair cool, medium close-up from the waist up of a woman in her early thirties with dark shoulder-length hair in a black long-sleeve top, seated at a wooden table turned slightly toward the lamp, calm neutral expression, dark quiet room in shadow, skin tones natural with only the lamp side warm, no readable text, no signage, no watermark, 85mm lens at f/2, shallow depth of field, subtle film grain, photorealistic, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "\"practical light\"라는 말은 잘 알아듣지 못해 램프를 프레임 밖에 두거나 빛만 남기는 경우가 있습니다. \"a lit table lamp visible in the right of the frame\"처럼 등기구를 직접 지정하세요. 온도 대비가 과해져 하늘이 청록으로 튀면 `--style raw`로 채도를 눌러 주고, 책등에 글자가 생기면 \"no text on book spines\"를 넣습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "따뜻한 빛과 푸른 배경이 섞여 피부가 회색이나 보라로 뜨는 결과가 흔합니다. \"warm skin, cool colour only in the background\"처럼 피부와 배경의 색을 나눠 적고, 램프를 \"the only warm source in the room\"으로 못 박으면 색이 한쪽으로 정리됩니다."
+        },
+        {
+          "model": "Kling",
+          "note": "영상에서는 램프의 밝기와 색온도가 프레임마다 흔들려 깜빡이는 등처럼 보일 수 있습니다. \"constant warm lamp, steady colour temperature, no flicker\"를 넣고, 카메라를 움직이기보다 인물의 작은 움직임에 기대세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "실내 배경의 책등이나 액자에 읽히는 글자가 생기기 쉽습니다. \"plain book spines, no text anywhere in the room\"를 넣으세요. 첫 프레임 이미지를 고정해 두면 영상이 진행되며 램프 위치가 미끄러지는 문제도 줄어듭니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/cinematic-lighting/c-08.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "화면 오른쪽 켜 둔 스탠드 램프가 얼굴 한쪽을 따뜻하게 비추고, 왼쪽 창밖 푸른 저녁빛이 반대편을 채우는 실내의 흑발 여성"
+      },
+      "thumb": {
+        "src": "/images/atlas/cinematic-lighting/c-08-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
     }
   ],
   "publishedAt": "2026-12-11",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/cinematic-lighting/og.jpg",
