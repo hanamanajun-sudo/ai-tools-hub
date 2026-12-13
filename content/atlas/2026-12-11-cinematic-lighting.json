@@ -3,10 +3,10 @@
   "slug": "cinematic-lighting",
   "category": "lighting",
   "volume": 3,
-  "title": "조명·빛 연출 8가지 — 같은 얼굴, 다른 공기",
-  "subtitle": "광원의 위치와 질만 바꿔도 사진은 다른 장르가 됩니다. 프롬프트에 그대로 넣는 빛 설계 여덟 가지.",
-  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 조명 8가지. 렘브란트 라이트, 골든아워 역광, 네온 림 라이트, 창살 그림자, 볼류메트릭 빛줄기, 하이키 소프트박스, 스플릿 라이트, 프랙티컬 램프 글로우를 생성 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "조명은 장면을 바꾸는 데 가장 싼 재료입니다. 세트를 새로 짓고 옷을 갈아입히는 대신, 빛을 어디에 두느냐만 말해 주면 같은 인물이 다른 장르로 넘어갑니다. 이 볼륨의 이미지 여덟 장은 모두 AI로 생성한 것이고, 인물의 얼굴형과 머리 길이, 어깨선을 공통 조건으로 두고 조명만 바꿔 만들었습니다. 렘브란트처럼 한쪽 볼에 삼각형을 남기는 조명과 얼굴을 정확히 반으로 가르는 스플릿 라이트, 골든아워 역광, 네온 림, 블라인드 그림자, 창으로 들어오는 빛줄기, 그림자를 지운 하이키, 그리고 화면 안에 켜 둔 스탠드 램프가 한쪽 얼굴을 데우고 창밖 저녁빛이 반대편을 식히는 프랙티컬 램프 글로우까지, 카메라 앞의 사람은 그대로인데 사진의 온도와 시간대, 심지어 장르까지 달라집니다. 각 카드에는 생성 결과 이미지, 언제 이 조명을 꺼내야 하는지, 복사해서 쓸 영어 프롬프트, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 조명은 모델과 버전에 따라 결과 차이가 큰 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 각자의 결과로 팁을 고쳐 쓰세요.",
+  "title": "조명·빛 연출 9가지 — 같은 얼굴, 다른 공기",
+  "subtitle": "광원의 위치와 질만 바꿔도 사진은 다른 장르가 됩니다. 프롬프트에 그대로 넣는 빛 설계 아홉 가지.",
+  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 조명 9가지. 렘브란트 라이트, 골든아워 역광, 네온 림 라이트, 창살 그림자, 볼류메트릭 빛줄기, 하이키 소프트박스, 스플릿 라이트, 프랙티컬 램프 글로우, 버터플라이 라이트를 생성 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "조명은 장면을 바꾸는 데 가장 싼 재료입니다. 세트를 새로 짓고 옷을 갈아입히는 대신, 빛을 어디에 두느냐만 말해 주면 같은 인물이 다른 장르로 넘어갑니다. 이 볼륨의 이미지 아홉 장은 모두 AI로 생성한 것이고, 인물의 얼굴형과 머리 길이, 어깨선을 공통 조건으로 두고 조명만 바꿔 만들었습니다. 렘브란트처럼 한쪽 볼에 삼각형을 남기는 조명과 얼굴을 정확히 반으로 가르는 스플릿 라이트, 골든아워 역광, 네온 림, 블라인드 그림자, 창으로 들어오는 빛줄기, 그림자를 지운 하이키, 정면 위에서 내려와 코 밑에 작은 나비 그림자를 남기는 버터플라이 라이트, 그리고 화면 안에 켜 둔 스탠드 램프가 한쪽 얼굴을 데우고 창밖 저녁빛이 반대편을 식히는 프랙티컬 램프 글로우까지, 카메라 앞의 사람은 그대로인데 사진의 온도와 시간대, 심지어 장르까지 달라집니다. 각 카드에는 생성 결과 이미지, 언제 이 조명을 꺼내야 하는지, 복사해서 쓸 영어 프롬프트, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 조명은 모델과 버전에 따라 결과 차이가 큰 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 각자의 결과로 팁을 고쳐 쓰세요.",
   "howToUse": [
     "조명은 한 문장에 하나씩 적습니다. 광원의 위치, 빛의 질(하드·소프트), 색온도, 매질(먼지·연기·반사) 중 지금 필요한 것만 골라 문장을 나누세요. 한 문장에 네 가지를 몰아넣으면 모델은 앞의 두 개만 반영합니다.",
     "조명 이름이 안 먹히면 상황을 서술하세요. \"rembrandt lighting\" 대신 \"one lamp at her side in a dark room, no other light\"처럼 빛이 놓인 자리를 그림처럼 설명하면 결과가 훨씬 가까워집니다.",
@@ -373,10 +373,59 @@
         "kling",
         "pixverse"
       ]
+    },
+    {
+      "id": "c-09",
+      "title": "버터플라이 라이트",
+      "titleEn": "Butterfly / Paramount Lighting",
+      "when": "카메라 바로 위 45도에서 내려오는 단일 소프트광으로 얼굴 양쪽을 똑같이 밝히는 클래식 뷰티 조명입니다. 광원이 얼굴 정면에 있으니 좌우 대비가 거의 없고, 대신 코 바로 아래에 나비 날개 모양의 작은 그림자가 생깁니다. 할리우드 전성기의 글래머 초상에서 정형화된 방식이라 파라마운트 라이트라고도 부릅니다. 뷰티·코스메틱 화보, 배우·아티스트 프로필, 얼굴을 정직하게 보여줘야 하는 헤드숏에 씁니다.",
+      "body": "핵심은 광원의 위치가 아니라 광원의 축입니다. 빛은 얼굴보다 위에서, 그러나 카메라와 같은 수직선 위에서 내려와야 합니다. 축을 벗어나 좌우로 밀리면 코 그림자가 한쪽 볼로 넘어가고, 그때부터는 45도 측광입니다. 프롬프트에는 \"a single beauty dish directly above the camera lens\", \"centred on the camera axis\", \"a small butterfly-shaped shadow directly under the nose\"처럼 위치와 결과를 함께 적는 편이 안전합니다.\n\n높낮이를 조금만 틀어도 결과가 달라집니다. 광원이 너무 높으면 코 밑 그림자가 입술까지 내려와 콧수염처럼 보이고 눈두덩이 그늘에 잠깁니다. 너무 낮으면 코 그림자가 사라져 그저 평평하게 밝은 사진이 됩니다. 그래서 이 조명에서는 턱을 살짝 드는 동작이 함께 갑니다. \"chin lifted slightly toward the light\"를 넣으면 얼굴은 정면을 향한 채 이마와 코끝이 빛을 받고, 턱 아래에만 부드러운 그늘이 남습니다. 턱 밑 그림자까지 지우려면 아래에 작은 반사판을 두는 클램셸로 가되, 반사판이 세지면 입체가 다시 사라집니다.\n\n실패는 세 갈래로 나옵니다. 첫째, \"butterfly\"를 글자 그대로 읽어 나비 소품이나 날개 무늬를 그려 넣는 경우입니다. 광원의 위치를 먼저 쓰고 조명 이름은 뒤에 붙이세요. 둘째, 정면을 요청했는데도 얼굴이 3/4로 돌아가 한쪽 볼에 긴 그림자가 지는 경우입니다. \"head square to the camera, both eyes level\"을 넣고 어깨까지 정면으로 맞춥니다. 셋째, 피부가 번지거나 반대로 플라스틱처럼 매끈해지는 경우입니다. 뷰티 조명은 결점을 가리지 않으므로 \"natural skin texture, visible pores, fine lines kept\"로 과한 보정을 막습니다. 캐치라이트는 두 눈 위쪽 같은 높이에 하나씩 있어야 정면광으로 읽히고, 한쪽에만 있으면 측광으로 보입니다.",
+      "chips": [
+        "뷰티·글래머",
+        "대칭 정면광",
+        "배우 프로필"
+      ],
+      "spec": "정면 상단 45도 · 뷰티디시 단일광 · 85mm f/2.8 · 웜 차콜 배경",
+      "prompt": "butterfly lighting, classic Hollywood beauty portrait, one large beauty dish on a boom directly above the camera lens, forty-five degrees above her face and centred on the camera axis, a small distinct butterfly-shaped shadow directly under her nose, a soft narrow highlight running down the centre of the nose bridge, identical symmetric highlights on both cheekbones and the forehead, a clear catchlight at the top of each eye, chin lifted slightly, head square to the camera with both eyes level, medium close-up from the collarbone up of a woman in her early thirties with dark shoulder-length hair in a black sleeveless top, calm serene expression, warm charcoal grey seamless studio backdrop with gentle falloff, natural skin texture with visible pores and fine lines kept, no text, no logo, no watermark, no distorted face or hands, 85mm lens at f/2.8, photorealistic editorial beauty photography, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "\"butterfly\"에 나비 날개나 무늬를 곁들이는 결과가 종종 나옵니다. 광원의 자리를 먼저 적고 조명 이름은 문장 끝에 두세요. 피부가 매끈하게 뭉개지면 `--style raw`로 보정을 줄입니다."
+        },
+        {
+          "model": "Runway",
+          "note": "프레임이 진행되며 림 라이트나 측광이 슬그머니 붙어 얼굴이 한쪽으로 기우는 경우가 있습니다. \"the light stays on the camera axis, no rim light, no side light\"를 넣고 카메라 움직임은 고정하세요."
+        },
+        {
+          "model": "Kling",
+          "note": "밝은 화면이라 클립 후반에 노출이 올라가 이마와 코끝 하이라이트가 날아가기 쉽습니다. \"steady exposure, highlights never clip, skin detail preserved\"를 넣고, 인물의 움직임은 고개를 조금 돌리는 정도로 제한하세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "정면 얼굴에서 표정과 눈매가 프레임마다 조금씩 달라지는 경향이 있습니다. \"same calm expression throughout\"를 넣고, 코 밑 그림자가 사라지지 않도록 \"the small shadow under the nose stays visible\"를 함께 적으면 조명이 유지됩니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/cinematic-lighting/c-09.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "정면 위 45도의 뷰티디시 빛을 받아 코 밑에 작은 나비 모양 그림자가 생기고 양쪽 광대뼈 하이라이트가 대칭인 흑발 여성의 뷰티 포트레이트"
+      },
+      "thumb": {
+        "src": "/images/atlas/cinematic-lighting/c-09-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
     }
   ],
   "publishedAt": "2026-12-11",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/cinematic-lighting/og.jpg",
