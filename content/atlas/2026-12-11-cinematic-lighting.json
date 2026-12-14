@@ -3,10 +3,10 @@
   "slug": "cinematic-lighting",
   "category": "lighting",
   "volume": 3,
-  "title": "조명·빛 연출 9가지 — 같은 얼굴, 다른 공기",
-  "subtitle": "광원의 위치와 질만 바꿔도 사진은 다른 장르가 됩니다. 프롬프트에 그대로 넣는 빛 설계 아홉 가지.",
-  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 조명 9가지. 렘브란트 라이트, 골든아워 역광, 네온 림 라이트, 창살 그림자, 볼류메트릭 빛줄기, 하이키 소프트박스, 스플릿 라이트, 프랙티컬 램프 글로우, 버터플라이 라이트를 생성 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "조명은 장면을 바꾸는 데 가장 싼 재료입니다. 세트를 새로 짓고 옷을 갈아입히는 대신, 빛을 어디에 두느냐만 말해 주면 같은 인물이 다른 장르로 넘어갑니다. 이 볼륨의 이미지 아홉 장은 모두 AI로 생성한 것이고, 인물의 얼굴형과 머리 길이, 어깨선을 공통 조건으로 두고 조명만 바꿔 만들었습니다. 렘브란트처럼 한쪽 볼에 삼각형을 남기는 조명과 얼굴을 정확히 반으로 가르는 스플릿 라이트, 골든아워 역광, 네온 림, 블라인드 그림자, 창으로 들어오는 빛줄기, 그림자를 지운 하이키, 정면 위에서 내려와 코 밑에 작은 나비 그림자를 남기는 버터플라이 라이트, 그리고 화면 안에 켜 둔 스탠드 램프가 한쪽 얼굴을 데우고 창밖 저녁빛이 반대편을 식히는 프랙티컬 램프 글로우까지, 카메라 앞의 사람은 그대로인데 사진의 온도와 시간대, 심지어 장르까지 달라집니다. 각 카드에는 생성 결과 이미지, 언제 이 조명을 꺼내야 하는지, 복사해서 쓸 영어 프롬프트, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 조명은 모델과 버전에 따라 결과 차이가 큰 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 각자의 결과로 팁을 고쳐 쓰세요.",
+  "title": "조명·빛 연출 10가지 — 같은 얼굴, 다른 공기",
+  "subtitle": "광원의 위치와 질만 바꿔도 사진은 다른 장르가 됩니다. 프롬프트에 그대로 넣는 빛 설계 열 가지.",
+  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 조명 열 가지. 렘브란트, 골든아워 역광, 네온 림, 창살 그림자, 볼류메트릭 빛줄기, 하이키, 스플릿, 프랙티컬 램프, 버터플라이, 창가 자연 확산광을 생성 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "조명은 장면을 바꾸는 데 가장 싼 재료입니다. 세트를 새로 짓고 옷을 갈아입히는 대신, 빛을 어디에 두느냐만 말해 주면 같은 인물이 다른 장르로 넘어갑니다. 이 볼륨의 이미지 열 장은 모두 AI로 생성한 것이고, 인물의 얼굴형과 머리 길이, 어깨선을 공통 조건으로 두고 조명만 바꿔 만들었습니다. 렘브란트처럼 한쪽 볼에 삼각형을 남기는 조명과 얼굴을 정확히 반으로 가르는 스플릿 라이트, 골든아워 역광, 네온 림, 블라인드 그림자, 창으로 들어오는 빛줄기, 그림자를 지운 하이키, 정면 위에서 내려와 코 밑에 작은 나비 그림자를 남기는 버터플라이 라이트, 화면 안에 켜 둔 스탠드 램프가 한쪽 얼굴을 데우고 창밖 저녁빛이 반대편을 식히는 프랙티컬 램프 글로우, 그리고 흐린 날 큰 창문 하나를 통과한 확산광이 얼굴과 어깨를 감싸고 반대편으로 완만하게 풀리는 창가 자연 확산광까지, 카메라 앞의 사람은 그대로인데 사진의 온도와 시간대, 심지어 장르까지 달라집니다. 각 카드에는 생성 결과 이미지, 언제 이 조명을 꺼내야 하는지, 복사해서 쓸 영어 프롬프트, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 조명은 모델과 버전에 따라 결과 차이가 큰 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 각자의 결과로 팁을 고쳐 쓰세요.",
   "howToUse": [
     "조명은 한 문장에 하나씩 적습니다. 광원의 위치, 빛의 질(하드·소프트), 색온도, 매질(먼지·연기·반사) 중 지금 필요한 것만 골라 문장을 나누세요. 한 문장에 네 가지를 몰아넣으면 모델은 앞의 두 개만 반영합니다.",
     "조명 이름이 안 먹히면 상황을 서술하세요. \"rembrandt lighting\" 대신 \"one lamp at her side in a dark room, no other light\"처럼 빛이 놓인 자리를 그림처럼 설명하면 결과가 훨씬 가까워집니다.",
@@ -422,10 +422,54 @@
         "kling",
         "pixverse"
       ]
+    },
+    {
+      "id": "c-10",
+      "title": "창가 자연 확산광",
+      "titleEn": "Soft Window Light",
+      "when": "흐린 날 큰 창문 하나만으로 얼굴과 어깨를 감싸는 부드러운 빛을 만드는 조명입니다. 광원은 창문이고, 빛을 내는 것은 태양이 아니라 창을 덮은 하늘 전체입니다. 그래서 그림자 경계가 거의 생기지 않고, 밝은 쪽에서 어두운 쪽으로 아주 완만하게 기울어집니다. 실내 인터뷰의 클로즈업, 차분한 브랜드 톤의 에디토리얼, 햇빛을 피해 흐린 날 실내에서 찍는 인물 사진에 씁니다.",
+      "body": "원리를 한 줄로 줄이면 창문이 얼마나 큰 소프트박스인가입니다. 광원의 크기가 피사체에 가까울수록 그림자 경계가 부드러워지는데, 창문은 사람 키만 한 소프트박스를 벽에 박아 둔 것과 같습니다. 그래서 이 조명에서는 밝기보다 거리와 각도가 결과를 정합니다. 인물이 창에 가까울수록 밝은 쪽과 어두운 쪽의 차이가 벌어지고, 방 안쪽으로 물러날수록 벽과 천장에 튕긴 빛이 채워져 전체가 평평해집니다. 얼굴을 창 쪽으로 45도쯤 돌리면 코 그림자가 반대쪽 볼 위로 짧게 떨어지고, 정면으로 마주 보면 코 밑에만 옅은 그늘이 남습니다. 이 카드의 이미지는 창을 화면 왼쪽에 두고 인물을 3/4로 세워, 빛이 이마와 코등, 광대를 훑고 뒤통수 쪽으로 풀리게 잡은 것입니다.\n\n프롬프트에서는 조명 이름보다 상황을 먼저 적는 편이 정확합니다. \\\"soft window light\\\"만 쓰면 모델은 대개 햇빛이 창으로 쏟아지는 장면을 그립니다. \\\"overcast daylight through one very large window on her left\\\", \\\"no direct sun, no sunbeams\\\"로 흐린 하늘을 먼저 못 박고, \\\"extremely soft diffused light wrapping her face and shoulder with a slow gentle falloff into shadow on the other side\\\"처럼 밝은 쪽과 어두운 쪽의 이동을 문장으로 그려 주세요. 빛의 색은 \\\"pale neutral grey daylight\\\", 색온도는 \\\"around 6000K\\\" 정도가 흐린 날의 인상과 맞습니다. 배경은 밝은 회벽과 우드 톤처럼 채도를 낮춰야 빛의 그라데이션이 읽히고, \\\"gentle contrast\\\"를 넣지 않으면 확산광 특유의 낮은 대비가 흐릿한 사진으로 끝나기 쉽습니다.\n\n실패는 네 갈래로 나옵니다. 첫째, 흐린 날을 요청했는데도 창밖에 해가 뜨고 바닥에 햇살 조각이 생기는 경우입니다. \\\"overcast\\\", \\\"no direct sun\\\", \\\"no patches of sunlight on the floor\\\"를 함께 적으세요. 둘째, 빛이 양쪽에서 들어와 얼굴이 납작해지는 경우입니다. \\\"a single window, the only light source in the room\\\"으로 광원을 하나로 묶고, 반대편은 \\\"the far side falls into soft shadow\\\"로 남겨 둡니다. 셋째, 창문이 하얀 사각형으로 타 버려 화면에서 가장 밝은 덩어리가 되는 경우입니다. \\\"frosted glass, the view outside softly blurred and dim\\\"을 넣고, 간판이나 건물 글자가 읽히지 않게 \\\"no readable text outside\\\"를 붙이세요. 넷째, 어두운 쪽에 노이즈가 끼거나 반대로 피부가 플라스틱처럼 뭉개지는 경우입니다. \\\"natural skin texture, visible pores, fine lines kept, clean shadows without colour noise\\\"가 양쪽을 동시에 잡아 줍니다.\n\n세로로 쓸 때는 창틀을 프레임에 넣지 않는 편이 깔끔합니다. 세로 화면에서는 창문이 위아래로 길게 잘려 빛의 방향이 읽히지 않으므로, 창은 화면 밖에 두고 \\\"light from the left edge of the frame\\\"처럼 방향만 남기세요. 빛을 받는 쪽 얼굴에 여백을 두고 어두운 쪽을 아래로 길게 빼면 인물이 방 안에 서 있는 느낌이 살아납니다. 영상으로 갈 때 가장 흔한 문제는 구름이 지나가며 밝기가 바뀌는 것입니다. \\\"constant soft daylight, the exposure does not change, no flicker\\\"를 넣고, 카메라가 창을 향해 돌지 않게 \\\"the camera does not turn toward the window\\\"로 제한하세요. 인물의 움직임이 클수록 노출이 흔들리므로, 서서 창밖을 보는 정적인 컷에 쓰는 편이 안정적입니다.",
+      "chips": [
+        "실내 낮",
+        "부드러운 확산광",
+        "차분한 에디토리얼"
+      ],
+      "spec": "흐린 하늘 · 큰 창 측광 · 확산광 · 85mm f/2",
+      "prompt": "soft window light portrait, overcast daylight coming through one very large window on her left, extremely soft diffused light wrapping her face and shoulder with a slow gentle falloff into shadow on the other side, no hard shadow edges, no direct sun, no sunbeams, pale neutral grey daylight at around 6000K, muted interior with an off-white plaster wall and warm oak wood, woman in her early thirties with dark shoulder-length hair in a charcoal fine-knit sweater, turned about forty-five degrees toward the window looking out of frame with a quiet thoughtful expression, natural skin texture with visible pores, gentle contrast, subtle film grain, 85mm lens at f/2, shallow depth of field, photorealistic editorial portrait, no text, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "\\\"soft light\\\" 같은 형용사는 잘 따르지만 흐린 날을 적어도 창밖에 해를 그려 넣고 바닥에 햇살을 흩뿌리는 경우가 있습니다. \\\"overcast\\\", \\\"no direct sun\\\"을 두 번 나눠 적고 `--style raw`로 과한 광채를 눌러 주세요. 배경 소품을 늘어놓는 경향이 있어 \\\"plain wall, minimal props\\\"를 넣으면 빛의 그라데이션이 살아납니다."
+        },
+        {
+          "model": "Runway",
+          "note": "광원의 방향은 대체로 잘 지키지만, 인물이 조금 움직여도 노출이 따라 올라가 어두운 쪽이 밝아지며 확산광의 완만한 기울기가 사라집니다. \\\"the far side stays in soft shadow\\\", \\\"constant soft light, no exposure change\\\"를 넣고 카메라 이동은 고정하세요."
+        },
+        {
+          "model": "Kling",
+          "note": "영상에서 창밖 하늘의 밝기가 프레임마다 달라져 창문이 깜빡이는 것처럼 보일 수 있습니다. \\\"the window brightness stays constant, overcast sky\\\"를 넣고, 클립이 길어지면 흐림의 정도가 변하므로 짧게 끊어 쓰는 편이 안전합니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/cinematic-lighting/c-10.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "큰 창가에 선 흑발의 여성, 흐린 날의 확산광이 얼굴과 어깨를 감싸고 오른쪽 벽과 나무 수납장 쪽으로 완만하게 어두워진다"
+      },
+      "thumb": {
+        "src": "/images/atlas/cinematic-lighting/c-10-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling"
+      ]
     }
   ],
   "publishedAt": "2026-12-11",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/cinematic-lighting/og.jpg",
