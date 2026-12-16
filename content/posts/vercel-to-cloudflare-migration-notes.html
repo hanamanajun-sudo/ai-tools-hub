@@ -1,6 +1,6 @@
 ---
 title: "Vercel에서 Cloudflare로 옮기며 겪은 일 — 약관, 하루 만에 전부 404, 그리고 잊고 있던 www"
-description: "애드센스를 붙인 Next.js 블로그들을 Vercel에서 Cloudflare Workers로 옮긴 기록. 옮긴 이유(Hobby 플랜 상업 사용 금지), 옮긴 뒤 12일간 몰랐던 자동 배포, 사이트 전체 글이 404가 된 날, 넉 달 뒤에야 발견한 www 404까지 정리했어요."
+description: "애드센스를 붙인 Next.js 블로그들을 Vercel에서 Cloudflare Workers로 옮긴 기록. 옮긴 이유(Hobby 플랜 상업 사용 금지), 옮긴 뒤 12일간 몰랐던 자동 배포, 사이트 전체 글이 404가 된 날, 석 달 뒤에야 발견한 www 404까지 정리했어요."
 category: "사이트 운영 기록"
 tags: ["Vercel", "Cloudflare Workers", "OpenNext", "Next.js", "호스팅 이전", "사이트 운영"]
 publishedAt: 2026-12-16
@@ -39,7 +39,7 @@ noIndex: false
 <p>교훈: "특정 주소만 즉시 404" 같은 설정을 넣기 전에 <strong>캐시가 실제로 채워졌는지부터</strong> 확인하세요. 배포 로그에 캐시를 채웠다는 메시지가 있는지, 라이브 응답 헤더에 <code>x-nextjs-cache: HIT</code>가 찍히는지 보면 돼요. 단, 배포 직후 몇 건이 MISS인 건 캐시가 데워지는 중이라 정상이에요.</p>
 <p>Cloudflare Workers의 캐시 설정과 관련해서는 이 사이트에서도 다른 장애가 있었어요. 그 이야기는 <a href="/posts/cloudflare-workers-error-1102-opennext">동시 접속 6명에 사이트가 멈춘 Error 1102 추적기</a>에 정리했어요.</p>
 
-<h2>함정 5: 넉 달 동안 몰랐던 www</h2>
+<h2>함정 5: 석 달 뒤에야 발견한 www</h2>
 <p>이 사이트(ktoolu.com)는 2026년 9월에 Vercel에서 Cloudflare로 도메인을 옮겼어요. 그때 <code>ktoolu.com</code>의 DNS는 Cloudflare Worker로 바꿨는데, <code>www.ktoolu.com</code>은 여전히 Vercel을 가리키고 있었어요. 당시에는 Vercel이 www를 본 주소로 넘겨 주고 있어서 문제가 없었고, "나중에 정리"로 미뤄 뒀어요.</p>
 <p>그리고 오늘(2026-12-16) 다른 정리 작업을 하다가 <code>www.ktoolu.com</code>으로 접속하면 <strong>404</strong>가 뜨는 걸 발견했어요. 응답 헤더에는 <code>X-Vercel-Error: DEPLOYMENT_NOT_FOUND</code>가 찍혀 있었어요. 그사이 Vercel 쪽 배포가 정리되면서, www로 들어오는 방문자는 아무것도 볼 수 없게 된 거예요. 언제부터 그랬는지는 정확히 모르겠어요. 본 주소(ktoolu.com)만 확인하는 습관 때문에 아무도 몰랐던 거죠.</p>
 <p>고친 방법은 이래요.</p>
@@ -48,7 +48,7 @@ noIndex: false
 <li><code>www</code> DNS 레코드의 대상을 Vercel 주소에서 <code>ktoolu.com</code>으로 바꾸고 Cloudflare 프록시를 켰어요. 프록시를 켜야 위의 규칙이 적용돼요.</li>
 <li>curl로 확인했어요. <code>www.ktoolu.com/posts?x=1</code>이 <code>ktoolu.com/posts?x=1</code>로 한 번에 넘어가고 200이 떠요.</li>
 </ol>
-<p>순서도 중요해요. 리디렉션 규칙을 먼저 만들고 DNS를 바꿔야, 바꾸는 순간 바로 올바르게 넘어가요.</p>
+<p>하나 덧붙이면, DNS가 프록시되지 않은 상태에서 규칙을 배포하려 하면 Cloudflare가 "이 규칙은 트래픽에 적용되지 않을 수 있다"고 경고해요. 저는 DNS를 먼저 바꾼 뒤 곧바로 규칙을 배포했어요.</p>
 
 <h2>이전 후 체크리스트</h2>
 <p>여러 번 옮기면서 굳어진 점검 순서예요. 전부 로컬이 아니라 <strong>라이브 주소</strong>에서 확인해요.</p>
