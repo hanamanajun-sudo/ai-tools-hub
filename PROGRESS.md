@@ -3,6 +3,38 @@
 > 2026-09-12부로 이 저장소가 **ktoolu.com 본체**가 되었다. 구 ktoolu.com 코드베이스
 > (`클로드cowork/ktoolu.com`, Vercel)는 더 이상 도메인을 서빙하지 않는다.
 
+## 2026-12-16 — 작품 순서·X 링크, AFTERLIST 폐기, www 정리, 글 5편
+
+> 새 세션은 "다음에 할 일"부터. 글에 넣을 주논 소감 목록은 메모리 `project_ktoolu_post_followups`.
+
+### 사이트 (PR #22, 배포·라이브 확인)
+- 작품 순서(주논 지정): 나 대신 세계일주 → SNS 극락/나락 → 루티모 → snsno → 찍고보카 → crop → 축티어. 순서는 `lib/works.ts`.
+- 나 대신 세계일주 카드 이미지를 비공개 저장소 `travel-idle`의 최신 스토어 그래픽으로 교체, 문구 "여행 일기를 보내와요".
+- 푸터에 X 링크(https://x.com/ktoolu_dev, `rel="me"`).
+- 같은 날 PR #23(세션 밖): "내 인생 연표"(year.ktoolu.com) 작품 카드 추가.
+
+### AFTERLIST 폐기 (중단 결정)
+- 삭제: Cloudflare Pages `afterlist`, D1 `afterlist-db`(등록 0건), DNS `afterlist.ktoolu.com`, 로컬 폴더(휴지통).
+- **남음(주논 직접):** GitHub 저장소 `hanamanajun-sudo/afterlist` 삭제(터미널에 삭제 권한 없음).
+
+### www.ktoolu.com 404 수정 (Cloudflare 대시보드, 저장소 밖 설정)
+- 원인: `www` CNAME이 배포가 없어진 Vercel을 계속 가리킴.
+- `www` CNAME → `ktoolu.com`(프록시 켬) + 리디렉션 규칙 `www → apex`(301, 경로·쿼리 유지). 라이브 확인.
+- 규칙을 먼저 배포하려 하면 "프록시 안 된 DNS" 경고가 뜬다. `_vercel` TXT 2개는 남겨 둠.
+
+### 글 (PR #24·#25, 배포·라이브 확인) — 애드센스 재신청 준비
+- 새 글 5편: `walkworld-making-story`(제작기), `soft-404-catch-all-search-drop`, `nextjs-adsense-hydration-half-ads`,
+  `cloudflare-workers-error-1102-opennext`, `vercel-to-cloudflare-migration-notes`. 글 13 → 18편, sitemap 33개.
+- 카테고리 "사이트 운영 기록" 추가(`lib/post-categories.ts`).
+- Vercel 이전 글에 주논 소감 추가(Vercel이 좋았던 점, 결국 돈, 어디서 시작할까).
+- **글 규칙:** 본인만 아는 감정·반응·경험은 지어 쓰지 말고 주논에게 받는다.
+
+### 다음에 할 일
+- [ ] 글 보충(메모리 목록) — 세션마다 1~2개씩 질문. 작품 제작기 6편(SNS 극락/나락, 루티모, snsno, 찍고보카, crop, 축티어)
+- [ ] Claude Code 글 4편 → 1편 합치기(10월 계획, 아직 안 함)
+- [ ] 얇은 페이지 보강: `/made`, `/about`, 도감 카테고리(`/atlas/c/*`)
+- [ ] 위 작업 뒤 2~4주 큰 변경 없이 대기 → 애드센스 "검토 요청"(사이트 삭제 후 재추가 금지)
+
 ## 2026-12-10 — 작품 카드에 대표 이미지 추가 (PR #11, 배포·라이브 확인)
 
 - 홈과 `/made`의 운영 중 작품 카드(8개) 위쪽에 가로 이미지를 넣음. 주논 확인: "지금도 괜찮아. 이대로".
