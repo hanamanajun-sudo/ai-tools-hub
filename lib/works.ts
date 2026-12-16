@@ -84,6 +84,14 @@ export const LIVE_WORKS: Work[] = [
     url: "https://maker.ktoolu.com",
     platform: "web",
   },
+  {
+    id: "year",
+    image: "/work-images/year.webp",
+    name: "내 인생 연표",
+    tagline: "태어난 해를 넣으면 입학·수능·졸업 연도와 그때의 뉴스·노래·짜장면값이 한 장의 연표로 나와요. 빠른년생도 계산돼요",
+    url: "https://year.ktoolu.com",
+    platform: "web",
+  },
 ];
 
 export const MAKING_WORKS: MakingWork[] = [
