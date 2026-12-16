@@ -1,0 +1,78 @@
+---
+title: "Next.js 사이트에서 애드센스 광고가 절반만 나오던 이유 — head의 async 스크립트와 하이드레이션"
+description: "에러도 없고 광고도 나오는데 수익만 이상하게 낮았던 Next.js 사이트. 원인은 head에 넣은 애드센스 async 스크립트와 React 하이드레이션의 경쟁이었어요. 증상, 원리, next/script로 고치는 법, 다시 생기지 않게 보는 지표를 정리했어요."
+category: "사이트 운영 기록"
+tags: ["애드센스", "Next.js", "React", "하이드레이션", "next/script", "사이트 운영"]
+publishedAt: 2026-12-16
+cover: ""
+noIndex: false
+---
+<p>광고가 아예 안 나오면 오히려 쉬워요. 바로 눈에 띄니까요. 제가 겪은 건 더 고약한 경우였어요. <strong>광고는 나오는데, 절반쯤만 나왔어요.</strong> 에러 메시지도 없고, 제가 열어 볼 때는 광고가 멀쩡히 보였어요. 그렇게 Next.js로 만든 블로그(lalalakorea.com)에서 약 3개월을 모르고 지냈어요. 이 글은 그 원인과 고친 방법이에요.</p>
+
+<h2>증상: 이상하게 낮은 수치들</h2>
+<p>처음 이상하다고 느낀 건 숫자였어요.</p>
+<ul>
+<li><strong>GA4 조회수에 비해 애드센스 페이지뷰가 너무 적었어요.</strong> 같은 계정의 다른 사이트들은 GA4 조회수의 70~85% 정도가 애드센스 페이지뷰로 잡혔는데, 이 사이트는 40%대였어요. 광고 요청 자체가 절반 가까이 빠지고 있다는 뜻이었어요.</li>
+<li><strong>페이지뷰당 광고 노출 수도 적었어요.</strong> 다른 사이트는 한 페이지에서 광고가 4~5개씩 노출되는데, 이 사이트는 1~2개였어요.</li>
+<li>그런데 <strong>조회가능률(광고가 실제로 화면에 보인 비율)은 87~95%로 높았어요.</strong> 그래서 처음에는 "광고는 잘 보이는데 글이 짧아서 광고 자리가 적은가 보다"라고 잘못 짐작했어요.</li>
+</ul>
+<p>나중에 알고 보니 조회가능률이 높은 것도 같은 원인이었어요. 이건 뒤에서 설명할게요.</p>
+
+<h2>원인: 두 스크립트의 달리기 시합</h2>
+<p>애드센스 안내대로 자동광고 코드를 넣으면 보통 이런 모양이 돼요.</p>
+<pre><code>&lt;head&gt;
+  &lt;script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-..." crossorigin="anonymous"&gt;&lt;/script&gt;
+&lt;/head&gt;</code></pre>
+<p>일반 HTML 사이트라면 아무 문제가 없어요. 문제는 React(Next.js 포함) 사이트예요. React 사이트는 서버가 만든 HTML을 먼저 보여 준 뒤, 브라우저에서 React가 그 HTML에 "생명"을 불어넣는 <strong>하이드레이션</strong> 과정을 거쳐요. 이때 React는 지금 화면의 HTML이 서버가 만든 것과 똑같다고 가정해요.</p>
+<p>head에 넣은 async 스크립트는 하이드레이션과 <strong>동시에 출발</strong>해요. 그래서 이런 일이 벌어져요.</p>
+<ol>
+<li>애드센스 스크립트가 먼저 도착하면, React가 하이드레이션을 끝내기 전에 광고 자리(<code>&lt;ins&gt;</code> 태그)를 페이지에 끼워 넣어요.</li>
+<li>React는 서버가 만든 HTML과 지금 화면이 다르다는 걸 발견해요(React 에러 #418).</li>
+<li>React는 안전하게 하려고 화면을 통째로 다시 그려요(React 에러 #423). 이때 애드센스가 넣어 둔 광고 자리가 같이 사라져요.</li>
+</ol>
+<p>핵심은 <strong>누가 먼저 도착하느냐가 방문자마다 다르다</strong>는 거예요. 회선 속도, 기기, 캐시 상태에 따라 어떤 사람에게는 애드센스가 늦게 와서 광고가 멀쩡하고, 어떤 사람에게는 먼저 와서 광고가 지워져요. 그래서 "광고가 안 나온다"가 아니라 <strong>"광고가 절반쯤 나온다"</strong>는 애매한 증상이 돼요. 제가 열어 볼 때 멀쩡했던 것도 이 때문이에요.</p>
+<p>조회가능률이 높았던 이유도 여기서 풀려요. 화면을 다시 그릴 때 본문 사이 광고는 사라지지만, 화면 아래에 늘 붙어 있는 <strong>앵커 광고는 살아남아요.</strong> 살아남은 광고가 항상 보이는 자리의 광고뿐이니, 개수는 적은데 조회가능률은 높게 나온 거예요.</p>
+
+<h2>해결: next/script + afterInteractive</h2>
+<p>Next.js에서는 <code>next/script</code>의 <code>afterInteractive</code> 전략으로 넣으면 돼요. 하이드레이션이 끝난 다음에 애드센스 스크립트를 실행하라는 뜻이에요.</p>
+<pre><code>// app/layout.tsx
+import Script from "next/script";
+
+export default function RootLayout({ children }) {
+  return (
+    &lt;html lang="ko"&gt;
+      &lt;body&gt;
+        {children}
+        &lt;Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-..."
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        /&gt;
+      &lt;/body&gt;
+    &lt;/html&gt;
+  );
+}</code></pre>
+<p>이렇게 바꾸면 head에는 미리 받아 두라는 <code>preload</code> 링크만 남아서 로딩 속도 손해도 거의 없어요. 같은 날 같은 원인을 가진 다른 사이트(dog.infoepic.com)도 함께 고쳤어요.</p>
+<p>참고로 Astro처럼 하이드레이션이 없는 정적 사이트는 head에 async로 넣어도 괜찮아요. 이 문제는 React 계열 사이트에만 해당해요.</p>
+
+<h2>고친 뒤 확인하는 법</h2>
+<h3>1. 라이브 HTML 확인</h3>
+<pre><code>curl -s https://내사이트.com/ | grep -o '&lt;[^&gt;]*adsbygoogle[^&gt;]*&gt;'</code></pre>
+<p>head 안에 즉시 실행되는 <code>&lt;script ... adsbygoogle&gt;</code>가 남아 있으면 안 돼요. <code>preload</code> 링크만 보이면 정상이에요.</p>
+<h3>2. 브라우저 콘솔 확인</h3>
+<p>시크릿 창(확장 프로그램이 오탐을 만들 수 있어서)에서 사이트를 열고 개발자 도구 콘솔에 React 에러 <strong>#418</strong>이나 <strong>#423</strong>이 뜨는지 봐요. 경쟁 조건이라 한 번에 안 보일 수 있으니 여러 번 새로고침해 보세요.</p>
+<h3>3. 정기적으로 보는 두 지표</h3>
+<ul>
+<li><strong>GA4 조회수 대비 애드센스 페이지뷰 비율</strong>: 제 사이트들 기준 정상은 70~85%였어요.</li>
+<li><strong>페이지뷰당 광고 노출 수</strong>(노출수 ÷ 페이지뷰): 같은 계정의 다른 사이트와 비교해요.</li>
+</ul>
+<p>이 기준값들은 2026년 8월 제 계정의 사이트들에서 본 숫자예요. 사이트 주제나 광고 설정에 따라 달라질 수 있으니, 절대 기준보다는 <strong>같은 계정의 형제 사이트와 비교</strong>하는 게 정확해요.</p>
+
+<h2>정리</h2>
+<ul>
+<li>React·Next.js 사이트에서 애드센스 스크립트를 head에 <code>&lt;script async&gt;</code>로 넣지 마세요. <code>next/script</code> + <code>strategy="afterInteractive"</code>로 넣으세요.</li>
+<li>증상은 "광고 없음"이 아니라 "광고 절반"이라 오래 숨어 있어요. 조회가능률이 높다고 안심하지 마세요.</li>
+<li>의심되면 GA4 대비 애드센스 페이지뷰 비율부터 보세요. 가장 빨리 드러나는 숫자예요.</li>
+</ul>
+<p>이 사이트(ktoolu.com)도 Next.js라서 처음부터 같은 방식으로 넣어 두었어요. 사이트 운영 중 겪은 다른 함정은 <a href="/posts/soft-404-catch-all-search-drop">없는 주소가 전부 홈으로 열렸던 일</a>에도 정리했어요.</p>

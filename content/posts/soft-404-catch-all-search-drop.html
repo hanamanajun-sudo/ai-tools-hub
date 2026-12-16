@@ -1,0 +1,65 @@
+---
+title: "없는 주소가 전부 홈으로 열렸다 — 검색 노출 99%가 사라진 사이트 점검기"
+description: "정적 사이트를 Cloudflare에 올렸더니 존재하지 않는 모든 URL이 홈페이지를 200으로 돌려주고 있었어요. 검색 노출이 3,274에서 46으로 줄어든 사이트에서 찾은 원인, curl로 1분 만에 확인하는 법, 스택별 고치는 법을 정리했어요."
+category: "사이트 운영 기록"
+tags: ["소프트 404", "Cloudflare Pages", "Search Console", "SEO", "사이트 운영"]
+publishedAt: 2026-12-16
+cover: ""
+noIndex: false
+---
+<p>제가 운영하는 정보 블로그 하나(year-info.com)의 Search Console을 열었다가 눈을 의심했어요. 4월에 3,274회였던 검색 노출이 5월에는 46회. <strong>한 달 만에 99%가 사라져</strong> 있었어요. 글을 지운 것도, 구글에서 경고 메일이 온 것도 아니었어요. 이 글은 그 원인을 찾은 과정과, 그 뒤로 사이트를 배포할 때마다 습관처럼 하게 된 점검에 대한 기록이에요.</p>
+
+<h2>증상: 아무 주소나 넣어도 홈페이지가 열린다</h2>
+<p>원인은 생각보다 단순했어요. 주소창에 <code>year-info.com/this-page-does-not-exist-xyz123</code>처럼 말도 안 되는 주소를 넣었는데, 에러 페이지 대신 <strong>홈페이지가 그대로 열렸어요.</strong> 화면만 그런 게 아니라 서버 응답 코드도 "정상(200)"이었어요.</p>
+<p>사람 눈에는 별문제가 없어 보여요. 오히려 친절해 보이기까지 하죠. 하지만 검색엔진 입장에서는 이야기가 달라요.</p>
+<ul>
+<li>존재하지 않는 수천, 수만 개의 주소가 전부 "있는 페이지"라고 대답해요.</li>
+<li>그 페이지들은 내용이 전부 똑같아요(홈페이지 복사본).</li>
+<li>구글은 이런 걸 <strong>소프트 404</strong>라고 불러요. "없다"고 말해야 할 페이지가 "있다"고 말하는 상태예요.</li>
+</ul>
+<p>제 해석은 이래요. 이 상태가 되면 구글은 이 사이트의 주소 체계 자체를 믿기 어려워져요. 진짜 글과 가짜 주소를 구분할 수 없으니, 크롤링 예산은 의미 없는 주소에 새고, 진짜 글의 평가도 같이 흔들려요. 노출이 무너진 시점과 이 결함이 생긴 시점이 맞물려 있었기 때문에 가장 유력한 원인으로 보고 고쳤어요. (검색 순위에는 다른 요인도 많아서, 이것 하나만으로 99%가 설명된다고 단정할 수는 없어요.)</p>
+
+<h2>왜 이런 일이 생기나</h2>
+<p>이 결함은 <strong>로컬 개발 서버나 빌드 로그에서는 전혀 보이지 않아요.</strong> 배포한 뒤 실제 주소를 두드려 봐야만 드러나요. 그래서 오래 방치되기 쉬워요.</p>
+<p>제 경우는 정적 사이트를 Cloudflare Pages에 올리면서 생겼어요. Cloudflare Pages는 사이트 맨 위에 <code>404.html</code> 파일이 없으면, 이 사이트를 "한 페이지짜리 앱(SPA)"으로 보고 모르는 주소를 전부 첫 페이지로 보내요. 앱이라면 편한 기본값이지만, 글이 많은 블로그에는 치명적이에요. 다른 호스팅이나 프레임워크에서도 "모르는 주소는 홈으로"라는 설정이 숨어 있는 경우가 흔해요.</p>
+
+<h2>같은 결함이 다른 사이트에도 있었다</h2>
+<p>원인을 알고 나서 제가 운영하는 다른 사이트들도 전부 점검했어요. 그랬더니 <strong>food.infoepic.com과 crop.ktoolu.com에서도 똑같은 패턴</strong>이 나왔어요. 하나를 발견했을 때 "설마 다른 데도?"라고 생각하고 다 확인해 본 게 다행이었어요. 같은 사람이 같은 방식으로 만든 사이트는 같은 실수를 공유하거든요.</p>
+
+<h2>1분 점검법: curl로 직접 확인하기</h2>
+<p>브라우저보다 터미널의 <code>curl</code>이 정확해요. 응답 코드와 파일 종류를 그대로 보여 주거든요. 아래 다섯 가지를 확인하면 돼요.</p>
+<h3>1. 무작위 주소가 404인가</h3>
+<pre><code>curl -s -o /dev/null -w "%{http_code} %{size_download}\n" https://내사이트.com/this-page-does-not-exist-xyz123
+curl -s -o /dev/null -w "%{http_code} %{size_download}\n" https://내사이트.com/</code></pre>
+<p>첫 줄이 <strong>404</strong>여야 정상이에요. 200이 나오고 바이트 수가 홈페이지와 똑같다면 캐치올(catch-all) 결함이에요.</p>
+<h3>2. robots.txt가 진짜 텍스트 파일인가</h3>
+<pre><code>curl -sI https://내사이트.com/robots.txt | grep -i content-type</code></pre>
+<p><code>text/plain</code>이어야 해요. <code>text/html</code>이 나오면 robots.txt 파일이 없고, 위의 캐치올이 홈페이지를 대신 돌려주고 있다는 뜻이에요. 이 경우 검색엔진은 robots 규칙도 사이트맵 위치도 읽지 못해요.</p>
+<h3>3. sitemap.xml이 XML로 응답하는가</h3>
+<pre><code>curl -sI https://내사이트.com/sitemap.xml | grep -i content-type</code></pre>
+<p><code>application/xml</code>(또는 <code>text/xml</code>)이어야 해요. robots.txt의 <code>Sitemap:</code> 줄이 다른 경로를 가리키면 그 경로로 확인해요.</p>
+<h3>4. 홈에 canonical 태그가 있는가</h3>
+<pre><code>curl -s https://내사이트.com/ | grep -o '&lt;link rel="canonical"[^&gt;]*&gt;'</code></pre>
+<h3>5. sitemap의 날짜가 전부 똑같지 않은가</h3>
+<p>사이트맵의 모든 주소에 <code>lastmod</code>가 오늘 날짜로, <code>changefreq</code>가 전부 <code>daily</code>로 박혀 있다면 의심해 보세요. 실제 수정 이력과 상관없이 하드코딩된 값은 검색엔진에 가짜 신선도 신호로 읽힐 수 있어요.</p>
+
+<h2>스택별로 고치는 법</h2>
+<p>원인이 스택마다 달라서 고치는 법도 달라요. 제가 실제로 고친 방식이에요.</p>
+<h3>순수 정적 사이트 (빌드 도구 없이 HTML만 올리는 경우)</h3>
+<p>사이트 맨 위에 <code>404.html</code>을 두고, <code>_redirects</code> 파일에 한 줄을 넣어요.</p>
+<pre><code>/*  /404.html  404</code></pre>
+<p>"모든 주소 중 실제 파일이 없는 것은 404.html을 보여 주되, 응답 코드는 404로"라는 뜻이에요.</p>
+<h3>Astro (정적 출력 + Cloudflare 어댑터)</h3>
+<p><code>src/pages/404.astro</code> 페이지를 하나 추가하는 것만으로 해결됐어요. 어댑터가 빌드할 때 <code>404.html</code>을 만들어 주고, 정적 파일에 없는 주소는 이 파일로 응답해요.</p>
+<h3>Next.js</h3>
+<p>기본으로 <code>not-found</code> 처리가 있어서 보통은 문제없어요. 다만 Vercel이 아닌 곳(Cloudflare Workers 등)에 올릴 때는 설정에 따라 결과가 달라질 수 있으니, 배포 후 위의 1번 점검을 꼭 해 보세요. 이 사이트(ktoolu.com)도 Next.js를 Cloudflare Workers에 올려 쓰고 있어서 배포할 때마다 확인해요.</p>
+
+<h2>고친 뒤에 한 일</h2>
+<ul>
+<li>세 사이트 모두 무작위 주소가 404를 돌려주는 걸 라이브 주소로 다시 확인했어요. 이 글을 쓰는 오늘(2026-12-16)도 셋 다 404와 <code>text/plain</code> robots.txt로 정상 응답해요.</li>
+<li>무엇보다 <strong>"배포 = 라이브 주소 점검까지"</strong>를 규칙으로 만들었어요. 새 사이트를 만들거나 다시 배포할 때마다 위 다섯 가지를 curl로 확인해요. AI 코딩 도구에도 이 점검을 지시문으로 넣어 두어서, 배포가 끝나면 자동으로 확인하게 했어요.</li>
+</ul>
+
+<h2>정리</h2>
+<p>이 결함이 무서운 이유는 <strong>사람 눈에는 아무 문제가 없어 보인다</strong>는 거예요. 사이트는 잘 열리고, 빌드는 성공하고, 방문자도 불편을 못 느껴요. 그 사이 검색 노출만 조용히 무너져요. 정적 사이트를 새로 올렸다면 지금 바로 무작위 주소 하나를 두드려 보세요. 1분이면 끝나요.</p>
+<p>같은 맥락에서, 호스팅을 옮기며 겪은 다른 함정들은 <a href="/posts/vercel-to-cloudflare-migration-notes">Vercel에서 Cloudflare로 옮기며 겪은 일</a>에 정리했어요.</p>

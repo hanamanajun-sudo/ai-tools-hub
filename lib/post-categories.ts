@@ -18,6 +18,7 @@ export const ALL_CATEGORIES = [
   "AI 개발 · 자동화",
   "글쓰기 & 소설",
   "게임 · 앱 만들기",
+  "사이트 운영 기록",
 ] as const;
 
 export type PostCategory = (typeof ALL_CATEGORIES)[number] | string;
@@ -42,6 +43,7 @@ export const CATEGORY_COLORS: Record<string, string> = {
   "AI 개발 · 자동화": "bg-amber-500/10 text-amber-600 border-amber-500/25 dark:text-amber-400",
   "글쓰기 & 소설": "bg-blue-500/10 text-blue-600 border-blue-500/25 dark:text-blue-400",
   "게임 · 앱 만들기": "bg-fuchsia-500/10 text-fuchsia-600 border-fuchsia-500/25 dark:text-fuchsia-400",
+  "사이트 운영 기록": "bg-sky-500/10 text-sky-600 border-sky-500/25 dark:text-sky-400",
 };
 
 export const CATEGORY_GRADIENTS: Record<string, string> = {
@@ -51,6 +53,7 @@ export const CATEGORY_GRADIENTS: Record<string, string> = {
   "AI 개발 · 자동화": "from-amber-500 via-orange-400 to-amber-500",
   "글쓰기 & 소설": "from-blue-500 via-indigo-500 to-blue-600",
   "게임 · 앱 만들기": "from-fuchsia-500 via-purple-400 to-fuchsia-600",
+  "사이트 운영 기록": "from-sky-500 via-cyan-400 to-sky-600",
 };
 
 export const DEFAULT_CATEGORY_COLOR = "bg-secondary/50 text-muted-foreground border-border";
