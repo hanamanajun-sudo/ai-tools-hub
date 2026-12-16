@@ -1,0 +1,62 @@
+---
+title: "Vercel에서 Cloudflare로 옮기며 겪은 일 — 약관, 하루 만에 전부 404, 그리고 잊고 있던 www"
+description: "애드센스를 붙인 Next.js 블로그들을 Vercel에서 Cloudflare Workers로 옮긴 기록. 옮긴 이유(Hobby 플랜 상업 사용 금지), 옮긴 뒤 12일간 몰랐던 자동 배포, 사이트 전체 글이 404가 된 날, 넉 달 뒤에야 발견한 www 404까지 정리했어요."
+category: "사이트 운영 기록"
+tags: ["Vercel", "Cloudflare Workers", "OpenNext", "Next.js", "호스팅 이전", "사이트 운영"]
+publishedAt: 2026-12-16
+cover: ""
+noIndex: false
+---
+<p>저는 Next.js로 만든 블로그 몇 개를 운영해요. 처음에는 전부 Vercel에 올렸어요. 연결만 하면 바로 배포되니까 정말 편했거든요. 그런데 2026년 8월부터 하나씩 Cloudflare로 옮겼어요. 이 글은 왜 옮겼는지, 그리고 옮기면서 겪은 함정들에 대한 기록이에요. 마지막 함정은 바로 오늘 발견했어요.</p>
+
+<h2>왜 옮겼나: Hobby 플랜은 상업 사용 금지</h2>
+<p>Vercel의 무료 플랜(Hobby)은 <strong>개인적이고 비상업적인 용도</strong>로만 쓸 수 있어요. 애드센스 광고를 붙인 블로그는 상업적 사용에 해당해요. 제 일본어 블로그(lalalakorea.com)와 그 하위 사이트는 이미 광고가 붙어 있어서, 엄밀히 말하면 약관 위반 상태였어요.</p>
+<p>유료 플랜으로 올리는 방법도 있지만, Cloudflare 무료 플랜에는 이런 제약이 없어요. 그래서 Cloudflare Workers로 옮기기로 했어요. Next.js는 <strong>OpenNext</strong>라는 도구로 변환하면 Workers에서 돌아가요.</p>
+
+<h2>함정 1: 런타임에 파일을 읽을 수 없다</h2>
+<p>제 블로그는 글을 마크다운 파일로 두고, 요청이 올 때마다 파일을 읽어서 보여 주는 구조였어요. 그런데 <strong>Workers는 실행 중에 파일시스템을 읽을 수 없어요.</strong> 그래서 글을 읽는 방식을 "빌드할 때 모든 글을 JSON으로 미리 만들어 두고, 실행 중에는 그 JSON만 쓰는" 방식으로 바꿨어요. 이 사이트(ktoolu.com)도 글을 저장소 파일로 두고 빌드 전에 데이터를 만들어 두는 같은 구조예요.</p>
+
+<h2>함정 2: Windows에서는 빌드가 안 된다</h2>
+<p>제 PC는 Windows인데, OpenNext Cloudflare 빌드가 Windows에서 바로는 잘 돌지 않았어요. 그래서 빌드와 배포는 리눅스 환경(WSL이나 Docker)에서 해요. 이 사이트도 변경 사항을 확인할 때 Docker 리눅스 컨테이너에서 빌드해 봐요.</p>
+
+<h2>함정 3: 옮긴 뒤에도 12일 동안 Vercel이 배포하고 있었다</h2>
+<p>Cloudflare로 옮기고 나서도 GitHub 저장소와 Vercel의 연결을 끊지 않았어요. 그 결과 <strong>코드를 올릴 때마다 Vercel도 자동으로 다시 배포</strong>하고 있었어요. 옮긴 이유가 약관 위반을 없애는 거였는데, 12일 동안 그 상태가 계속된 셈이에요.</p>
+<p>교훈: 이전이 끝나면 <strong>원래 호스팅의 자동 배포 연결을 반드시 끊으세요.</strong> 프로젝트 자체는 되돌릴 때를 대비해 잠시 남겨 둬도 돼요.</p>
+
+<h2>함정 4: 하루 만에 사이트 전체 글이 404가 됐다</h2>
+<p>가장 아찔했던 일이에요. 옮긴 뒤 한동안은 잘 돌았는데, 워드프레스 시절 주소를 노리는 스캐너 트래픽이 몰리면서 Worker의 CPU 사용 한도를 넘기기 시작했어요.</p>
+<p>알고 보니 캐시 설정이 없어서 <strong>모든 요청을 매번 처음부터 만들어 내고</strong> 있었어요. 겉으로는 정상이었지만 속으로는 비효율의 극치였던 거죠. 그런데 그때 저는 CPU를 줄이려고 "미리 만들어 둔 글 외의 주소는 바로 404로 보내라"는 설정(<code>dynamicParams = false</code>)을 일곱 개 라우트에 넣었어요.</p>
+<p>문제는 캐시가 비어 있었다는 거예요. 미리 만들어 둔 글을 캐시에서 못 찾으니 <strong>모든 글이 "없는 글"로 판정되어 404</strong>가 됐어요. 하루 만에 사이트 전체 글이 사라졌어요.</p>
+<p>고친 방법은 세 가지를 함께 하는 거였어요.</p>
+<ol>
+<li><code>dynamicParams = false</code>를 전부 뺐어요.</li>
+<li>캐시가 실제로 채워지도록 OpenNext 캐시 설정을 넣었어요. CPU 초과의 진짜 원인은 이거였어요.</li>
+<li>스캐너 차단은 라우팅보다 앞 단계(미들웨어)로 옮겼어요. 그래야 글 페이지에 영향을 주지 않아요.</li>
+</ol>
+<p>교훈: "특정 주소만 즉시 404" 같은 설정을 넣기 전에 <strong>캐시가 실제로 채워졌는지부터</strong> 확인하세요. 배포 로그에 캐시를 채웠다는 메시지가 있는지, 라이브 응답 헤더에 <code>x-nextjs-cache: HIT</code>가 찍히는지 보면 돼요. 단, 배포 직후 몇 건이 MISS인 건 캐시가 데워지는 중이라 정상이에요.</p>
+<p>Cloudflare Workers의 캐시 설정과 관련해서는 이 사이트에서도 다른 장애가 있었어요. 그 이야기는 <a href="/posts/cloudflare-workers-error-1102-opennext">동시 접속 6명에 사이트가 멈춘 Error 1102 추적기</a>에 정리했어요.</p>
+
+<h2>함정 5: 넉 달 동안 몰랐던 www</h2>
+<p>이 사이트(ktoolu.com)는 2026년 9월에 Vercel에서 Cloudflare로 도메인을 옮겼어요. 그때 <code>ktoolu.com</code>의 DNS는 Cloudflare Worker로 바꿨는데, <code>www.ktoolu.com</code>은 여전히 Vercel을 가리키고 있었어요. 당시에는 Vercel이 www를 본 주소로 넘겨 주고 있어서 문제가 없었고, "나중에 정리"로 미뤄 뒀어요.</p>
+<p>그리고 오늘(2026-12-16) 다른 정리 작업을 하다가 <code>www.ktoolu.com</code>으로 접속하면 <strong>404</strong>가 뜨는 걸 발견했어요. 응답 헤더에는 <code>X-Vercel-Error: DEPLOYMENT_NOT_FOUND</code>가 찍혀 있었어요. 그사이 Vercel 쪽 배포가 정리되면서, www로 들어오는 방문자는 아무것도 볼 수 없게 된 거예요. 언제부터 그랬는지는 정확히 모르겠어요. 본 주소(ktoolu.com)만 확인하는 습관 때문에 아무도 몰랐던 거죠.</p>
+<p>고친 방법은 이래요.</p>
+<ol>
+<li>Cloudflare에 <strong>리디렉션 규칙</strong>을 추가했어요. 호스트가 <code>www.ktoolu.com</code>이면 같은 경로·같은 쿼리를 유지한 채 <code>https://ktoolu.com</code>으로 301(영구 이동).</li>
+<li><code>www</code> DNS 레코드의 대상을 Vercel 주소에서 <code>ktoolu.com</code>으로 바꾸고 Cloudflare 프록시를 켰어요. 프록시를 켜야 위의 규칙이 적용돼요.</li>
+<li>curl로 확인했어요. <code>www.ktoolu.com/posts?x=1</code>이 <code>ktoolu.com/posts?x=1</code>로 한 번에 넘어가고 200이 떠요.</li>
+</ol>
+<p>순서도 중요해요. 리디렉션 규칙을 먼저 만들고 DNS를 바꿔야, 바꾸는 순간 바로 올바르게 넘어가요.</p>
+
+<h2>이전 후 체크리스트</h2>
+<p>여러 번 옮기면서 굳어진 점검 순서예요. 전부 로컬이 아니라 <strong>라이브 주소</strong>에서 확인해요.</p>
+<ul>
+<li>무작위 주소가 404를 돌려주는지 (<a href="/posts/soft-404-catch-all-search-drop">없는 주소가 전부 홈으로 열렸던 일</a> 참고)</li>
+<li><code>robots.txt</code>는 <code>text/plain</code>, <code>sitemap.xml</code>은 <code>application/xml</code>인지</li>
+<li>대표 글 몇 개가 200인지, 이미지가 제대로 뜨는지</li>
+<li>Next.js라면 글 페이지 응답 헤더가 <code>x-nextjs-cache: HIT</code>인지</li>
+<li>원래 호스팅의 자동 배포 연결을 끊었는지</li>
+<li><strong>www와 본 주소 둘 다</strong> 열어 봤는지, 서브도메인 DNS가 아직 옛 호스팅을 가리키고 있지 않은지</li>
+</ul>
+
+<h2>정리</h2>
+<p>호스팅 이전은 "배포 성공"에서 끝나지 않아요. 제가 겪은 함정은 전부 <strong>빌드는 성공했고 화면도 열리는데 어딘가가 조용히 잘못된</strong> 종류였어요. 그래서 이제는 옮긴 뒤에 라이브 주소를 직접 두드려 보는 걸 이전 작업의 마지막 단계로 꼭 넣어요.</p>
