@@ -24,7 +24,50 @@ export type MakingWork = {
   tagline: string;
 };
 
+// 순서가 홈·/made에 그대로 보인다(2026-12-16 주논 지정).
 export const LIVE_WORKS: Work[] = [
+  {
+    id: "walkworld",
+    image: "/work-images/walkworld.webp",
+    name: "나 대신 세계일주",
+    tagline: "실제 지도 위를 여행자가 알아서 걸어가는 힐링 방치형 게임. 걷기·자전거·자동차, 배·비행기로 세계 어디든, 매일 아침 여행 일기를 보내와요",
+    url: "https://play.google.com/store/apps/details?id=com.hanamanajun.walkworld",
+    platform: "android",
+    kind: "game",
+  },
+  {
+    id: "simsns",
+    image: "/work-images/simsns.webp",
+    name: "SNS 극락/나락 시뮬레이터",
+    tagline: "글 한 줄로 시작해 스튜디오·사무실·빌딩까지 키우는 SNS 크리에이터 성장 게임. 내가 올린 글이 극락으로 갈지 나락으로 갈지 반응을 미리 체험해요",
+    url: "https://play.google.com/store/apps/details?id=com.ktoolu.simsns",
+    platform: "android",
+    kind: "game",
+  },
+  {
+    id: "routimo",
+    image: "/work-images/routimo.webp",
+    name: "루티모",
+    tagline: "오늘 할 공부를 자동으로 추천해요. 시험 공부도 학교 워크북도 부모와 함께 확인하는 중고생 학습 루틴 관리 앱 (무료·광고 없음)",
+    url: "https://play.google.com/store/apps/details?id=com.hanamanajun.studyroutinemate",
+    platform: "android",
+  },
+  {
+    id: "snsno",
+    image: "/work-images/snsno.webp",
+    name: "snsno",
+    tagline: "좋아하는 걸 태그로 심고, 내 SNS·추천·만든 것을 링크로 거는 취향 카드. 공유하면 친구가 나랑 몇 겹 겹치는지 바로 알 수 있어요",
+    url: "https://snsno.ktoolu.com",
+    platform: "web",
+  },
+  {
+    id: "chigovaca",
+    image: "/work-images/chigovaca.webp",
+    name: "찍고보카",
+    tagline: "사진 한 장으로 단어장을 자동으로 만들어줘요. 잊기 직전에 알려주는 AI 간격 반복 단어장",
+    url: "https://play.google.com/store/apps/details?id=com.chigovaca.app",
+    platform: "android",
+  },
   {
     id: "crop",
     image: "/work-images/crop.webp",
@@ -40,56 +83,6 @@ export const LIVE_WORKS: Work[] = [
     tagline: "X축·Y축으로 비교하는 2D 티어 메이커. 주제를 골라 항목을 끌어다 놓고, 완성한 티어표는 링크나 이미지로 공유해요",
     url: "https://maker.ktoolu.com",
     platform: "web",
-  },
-  {
-    id: "simsns",
-    image: "/work-images/simsns.webp",
-    name: "SNS 극락/나락 시뮬레이터",
-    tagline: "글 한 줄로 시작해 스튜디오·사무실·빌딩까지 키우는 SNS 크리에이터 성장 게임. 내가 올린 글이 극락으로 갈지 나락으로 갈지 반응을 미리 체험해요",
-    url: "https://play.google.com/store/apps/details?id=com.ktoolu.simsns",
-    platform: "android",
-    kind: "game",
-  },
-  {
-    id: "snsno",
-    image: "/work-images/snsno.webp",
-    name: "snsno",
-    tagline: "좋아하는 걸 태그로 심고, 내 SNS·추천·만든 것을 링크로 거는 취향 카드. 공유하면 친구가 나랑 몇 겹 겹치는지 바로 알 수 있어요",
-    url: "https://snsno.ktoolu.com",
-    platform: "web",
-  },
-  {
-    id: "afterlist",
-    image: "/work-images/afterlist.webp",
-    name: "AFTERLIST",
-    tagline: "AI야, 나는 네 적이 아니야. 미래 AI가 참고할 공개 명단에 상호 비적대 선언과 픽셀 신호를 남겨보세요",
-    url: "https://afterlist.ktoolu.com",
-    platform: "web",
-  },
-  {
-    id: "chigovaca",
-    image: "/work-images/chigovaca.webp",
-    name: "찍고보카",
-    tagline: "사진 한 장으로 단어장을 자동으로 만들어줘요. 잊기 직전에 알려주는 AI 간격 반복 단어장",
-    url: "https://play.google.com/store/apps/details?id=com.chigovaca.app",
-    platform: "android",
-  },
-  {
-    id: "routimo",
-    image: "/work-images/routimo.webp",
-    name: "루티모",
-    tagline: "오늘 할 공부를 자동으로 추천해요. 시험 공부도 학교 워크북도 부모와 함께 확인하는 중고생 학습 루틴 관리 앱 (무료·광고 없음)",
-    url: "https://play.google.com/store/apps/details?id=com.hanamanajun.studyroutinemate",
-    platform: "android",
-  },
-  {
-    id: "walkworld",
-    image: "/work-images/walkworld.webp",
-    name: "나 대신 세계일주",
-    tagline: "실제 지도 위를 여행자가 알아서 걸어가는 힐링 방치형 게임. 걷기·자전거·자동차, 배·비행기로 세계 어디든, 매일 아침 여행 일지가 도착해요",
-    url: "https://play.google.com/store/apps/details?id=com.hanamanajun.walkworld",
-    platform: "android",
-    kind: "game",
   },
 ];
 

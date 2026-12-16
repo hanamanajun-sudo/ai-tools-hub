@@ -27,6 +27,14 @@ export function SiteFooter() {
             <p className="mt-1.5 text-sm text-muted-foreground">
               직접 만든 도구와, 만들면서 써본 기록
             </p>
+            <a
+              href="https://x.com/ktoolu_dev"
+              target="_blank"
+              rel="me noopener noreferrer"
+              className="mt-2 inline-block text-sm text-muted-foreground transition-colors hover:text-foreground"
+            >
+              X (트위터) @ktoolu_dev
+            </a>
           </div>
 
           <nav aria-label="사이트 링크" className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm">
