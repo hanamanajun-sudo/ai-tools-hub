@@ -3,10 +3,10 @@
   "slug": "color-grading",
   "category": "look",
   "volume": 4,
-  "title": "색온도·색보정 7가지 — 색을 바꾸면 감정이 바뀐다",
-  "subtitle": "같은 인물, 같은 표정인데 색만 갈아 끼워도 사진의 장르가 달라집니다. 프롬프트에 그대로 넣는 색보정 일곱 가지.",
-  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 색보정 일곱 가지. 틸 앤 오렌지, 코닥 포트라 400, 블리치 바이패스, 파스텔 시네마, 네오 누아르 콜드 블루, 70년대 웜 앰버, 네온 사이버펑크 마젠타·시안을 생성 이미지와 영어 프롬프트, 색을 말하는 순서로 정리했습니다.",
-  "lede": "색보정은 장면을 다 만든 뒤에 덧씌우는 마지막 손질이 아니라, 보는 사람이 그 장면을 어떤 감정으로 받아들일지 정하는 층입니다. 같은 얼굴, 같은 조명, 같은 표정이라도 피부가 살구빛으로 남고 그림자가 청록으로 가라앉으면 그 사람은 영화의 주인공이 되고, 색이 회색으로 씻겨 나가면 같은 구도가 사건 현장의 기록처럼 읽힙니다. 이 볼륨의 이미지 일곱 장은 모두 AI로 생성한 것이고, 인물의 얼굴형과 머리 길이, 어깨선을 공통 조건으로 두되 장소와 옷, 광원의 색을 카드마다 바꿔 만들었습니다. 틸 앤 오렌지, 코닥 포트라 400, 블리치 바이패스, 파스텔 시네마, 네오 누아르 콜드 블루, 70년대 웜 앰버, 네온 사이버펑크 마젠타·시안까지 일곱 이름은 낯설어 보이지만, 뜯어 보면 결국 세 가지 질문으로 돌아갑니다. 피부를 어느 색에 붙여 둘 것인가, 그림자를 어느 색으로 밀 것인가, 그리고 하이라이트를 태울 것인가 눌러 둘 것인가. 이 세 가지에 답을 정하면 나머지는 색의 세기와 범위를 조절하는 일이 됩니다. 각 카드에는 생성 결과 이미지, 언제 이 색을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 색은 특히 모델과 버전에 따라 결과 차이가 큰 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 문장을 고쳐 쓰는 편이 낫습니다.",
+  "title": "색온도·색보정 8가지 — 색을 바꾸면 감정이 바뀐다",
+  "subtitle": "같은 인물, 같은 표정인데 색만 갈아 끼워도 사진의 장르가 달라집니다. 프롬프트에 그대로 넣는 색보정 여덟 가지.",
+  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 색보정 여덟 가지. 틸 앤 오렌지, 코닥 포트라 400, 블리치 바이패스, 파스텔 시네마, 네오 누아르 콜드 블루, 70년대 웜 앰버, 네온 사이버펑크 마젠타·시안, 하이 콘트라스트 은염 모노크롬을 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "색보정은 장면을 다 만든 뒤에 덧씌우는 마지막 손질이 아니라, 보는 사람이 그 장면을 어떤 감정으로 받아들일지 정하는 층입니다. 같은 얼굴, 같은 조명, 같은 표정이라도 피부가 살구빛으로 남고 그림자가 청록으로 가라앉으면 그 사람은 영화의 주인공이 되고, 색이 회색으로 씻겨 나가면 같은 구도가 사건 현장의 기록처럼 읽힙니다. 이 볼륨의 이미지 여덟 장은 모두 AI로 생성한 것이고, 인물의 얼굴형과 머리 길이, 어깨선을 공통 조건으로 두되 장소와 옷, 광원의 색을 카드마다 바꿔 만들었습니다. 틸 앤 오렌지, 코닥 포트라 400, 블리치 바이패스, 파스텔 시네마, 네오 누아르 콜드 블루, 70년대 웜 앰버, 네온 사이버펑크 마젠타·시안, 하이 콘트라스트 은염 모노크롬까지 여덟 이름은 낯설어 보이지만, 뜯어 보면 결국 세 가지 질문으로 돌아갑니다. 피부를 어느 색에 붙여 둘 것인가, 그림자를 어느 색으로 밀 것인가, 그리고 하이라이트를 태울 것인가 눌러 둘 것인가. 이 세 가지에 답을 정하면 나머지는 색의 세기와 범위를 조절하는 일이 됩니다. 마지막 카드는 그중 두 질문을 아예 지워 버리는 흑백이라, 색을 다 뺐을 때 무엇이 남는지 보여 줍니다. 각 카드에는 생성 결과 이미지, 언제 이 색을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 색은 특히 모델과 버전에 따라 결과 차이가 큰 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 문장을 고쳐 쓰는 편이 낫습니다.",
   "howToUse": [
     "색은 이름보다 방향과 세기로 적습니다. 필름이나 영화의 이름을 먼저 쓰고, 그다음 어느 영역에 그 색을 둘지(“teal only in the shadows”, “warm skin, cool background”)와 세기(“subtle”, “strong”)를 붙이면 모델이 훨씬 덜 과장합니다.",
     "피부 보호 문장을 앞쪽에 넣습니다. 색 이름만 적으면 모델은 얼굴까지 물들입니다. “skin tones stay natural”이나 “natural warm skin tones”를 프롬프트 앞부분에 두고, 색은 배경·그림자·하이라이트 가운데 한 곳으로 제한하세요.",
@@ -335,10 +335,59 @@
         "kling",
         "pixverse"
       ]
+    },
+    {
+      "id": "c-08",
+      "title": "하이 콘트라스트 은염 모노크롬",
+      "titleEn": "High-Contrast Silver Halide Monochrome",
+      "when": "색을 전부 버리고 밝기와 대비만 남겨, 얼굴의 결로 말하는 흑백 톤입니다. 피부색도 배경색도 없으니 관객이 볼 것은 빛이 지나간 자리와 그림자가 앉은 자리뿐이고, 그래서 표정과 피부결이 컬러보다 훨씬 크게 읽힙니다. 채도를 씻어 내되 색을 조금 남기는 블리치 바이패스와 달리 여기서는 색이 0이 되므로, 대비를 어디까지 밀고 입자를 얼마나 올릴지가 전부가 됩니다. 인물 화보, 작가 초상, 다큐멘터리 표지, 오래된 기록 사진을 흉내 낼 때 씁니다.",
+      "body": "이 톤의 첫 단계는 색을 지우는 일이고, 그다음부터는 밝기만 남습니다. 컬러에서 피부를 어느 색에 붙여 둘지, 그림자를 어느 색으로 밀지 정하던 두 가지 질문이 사라지고, 하이라이트를 태울지 눌러 둘지, 그림자를 어디서 끊을지, 입자를 얼마나 올릴지 세 가지가 그 자리를 차지합니다. 은염 필름은 밝은 곳이 한계까지 밀려 흰 종이처럼 날아가고 어두운 곳은 검게 막혀 중간톤이 좁아지는 성질이 있어서, 얼굴이 회색 덩어리로 남지 않고 빛을 받은 면과 받지 않은 면으로 갈라집니다. 컬러 원본을 흑백으로 바꿀 때는 어느 채널을 얼마나 섞을지도 결과를 바꿉니다. 빨강 쪽을 올리면 피부가 밝고 매끈해지며 주근깨가 옅어지고, 파랑 쪽을 올리면 피부 결이 살아나고 대신 하늘과 파란 옷이 어둡게 가라앉습니다. 프롬프트에서는 이 차이를 “fair skin with visible freckles”나 “dark dramatic sky, pale skin”처럼 결과 문장으로 적어 주면 됩니다.\n\n빛은 하나로 줄이고 단단하게 씁니다. 창가 확산광이나 소프트박스처럼 부드러운 빛은 흑백에서 명암 경계를 뭉개 중간 회색만 넓히므로, 직사광이나 하드 라이트를 45도 옆에서 들이대고 반대쪽은 반사판 없이 두는 편이 그림이 섭니다. 노출은 밝은 쪽에 맞춰 피부 일부가 흰색으로 날아가게 두고, 그 대신 그림자는 검게 죽여 두세요. 프롬프트에는 “hard direct sunlight from camera right at 45 degrees”, “blown white highlights on the cheekbone”, “crushed black shadows”, “pure black and white, no colour, no tint”를 함께 적고, 배경은 어두운 실내나 콘크리트 벽처럼 밝기 차가 큰 면으로 잡으면 대비가 저절로 생깁니다.\n\n실패는 대개 회색으로 뭉개지는 쪽에서 옵니다. 첫째, 전체가 중간 회색으로 덮여 안개 낀 사진처럼 되는 경우 — “deep blacks, bright blown highlights, strong contrast”로 양 끝을 밀어야 합니다. 둘째, 피부가 플라스틱처럼 매끈하게 나와 흑백의 장점이 사라지는 경우 — “visible skin texture, fine pores, natural skin”을 넣고 “airbrushed, smooth skin”은 빼세요. 셋째, 색을 지웠는데도 세피아나 청록 틴트가 얇게 남는 경우 — “no sepia, no tint, no colour cast, grey only”를 붙입니다. 넷째, 입자가 디지털 노이즈처럼 지저분하게 흩어지는 경우 — “fine even silver grain, uniform film grain”으로 바꾸고 “digital noise”는 피하세요. 영상에서는 프레임마다 대비가 흔들려 깜빡이는 일이 있으니 “constant contrast, no flicker, stable exposure”를 넣고, 흑백 변환을 후반으로 미룰 수 있으면 컬러로 만든 뒤 한 번에 바꾸는 편이 안정적입니다.",
+      "chips": [
+        "인물 화보",
+        "흑백",
+        "하이 콘트라스트"
+      ],
+      "spec": "하드 키 45도 · 하이라이트 날림 · 은염 입자 · 85mm f/1.4",
+      "prompt": "high-contrast black and white silver halide portrait, a woman in her early thirties with dark shoulder-length hair facing the camera in the open doorway of an old building, hard direct afternoon sunlight from camera right at 45 degrees lighting one side of her face and leaving the other side in deep shadow, pure black and white with no colour, no tint, no sepia, blown white highlights on her cheekbone and shoulder, crushed black shadows behind her, visible skin texture and fine pores, fine even silver grain, strong contrast, calm expression looking straight into the lens, 85mm lens at f/1.4, shallow depth of field, photorealistic analogue black and white film photography, no text, no lettering, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“black and white”만 적으면 세피아나 옅은 갈색 톤이 섞이고 대비가 밋밋하게 나오는 경향이 있습니다. “pure black and white, no sepia, no tint, crushed blacks, blown highlights”를 붙이고, `--style raw`와 낮은 `--stylize` 값이 회색 안개를 줄입니다. 피부가 너무 매끈하면 “visible skin texture, fine pores”를 더하세요."
+        },
+        {
+          "model": "Runway",
+          "note": "흑백을 요청해도 노출을 올려 화면이 회색으로 뜨는 경우가 있고, 영상으로 넘어가면 프레임마다 밝기가 흔들립니다. “low key, deep blacks, stable exposure, constant contrast, no flicker”를 넣고 카메라를 고정한 짧은 클립으로 쓰세요. 컬러로 만든 뒤 흑백으로 바꾸는 쪽이 결과가 고르다고 알려져 있습니다."
+        },
+        {
+          "model": "Kling",
+          "note": "인물이 움직이기 시작하면 대비가 약해지고 피부가 매끈해지는 쪽으로 기우는 경우가 있습니다. “high contrast black and white throughout, visible skin texture”를 넣고 첫 프레임을 고정한 이미지로 시작하는 편이 안정적입니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "어두운 영역에 회색 반점이 생기고 입자가 뭉쳐 블록처럼 보이기 쉬우며, 밝은 창이나 벽이 통째로 날아가 디테일이 사라집니다. “clean shadows, fine grain, no blocky artefacts, highlights keep some detail”를 넣으세요."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/color-grading/c-08.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "낡은 건물 문틀 안에서 정면을 보는 여성, 한쪽에서 든 하드한 햇빛이 얼굴 한 면을 밝히고 다른 면과 실내는 검게 가라앉은 흑백 사진"
+      },
+      "thumb": {
+        "src": "/images/atlas/color-grading/c-08-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
     }
   ],
   "publishedAt": "2026-12-16",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/color-grading/og.jpg",
