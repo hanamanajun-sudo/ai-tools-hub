@@ -3,17 +3,17 @@
   "slug": "camera-movement",
   "category": "move",
   "volume": 5,
-  "title": "카메라 무빙 6가지 — 같은 장면, 카메라가 움직이면 다른 장르",
-  "subtitle": "카메라를 어디로, 얼마나 빠르게 움직이느냐에 따라 같은 거리가 추격전이 되고 고백이 됩니다. 프롬프트에 그대로 넣는 카메라 무빙 여섯 가지.",
-  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 카메라 무빙 여섯 가지. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷을 움직임이 보이는 생성 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "구도가 카메라를 어디에 세울지 정하는 일이라면, 카메라 무빙은 그 카메라를 어디로, 얼마나 빠르게 움직일지 정하는 일입니다. 같은 거리, 같은 인물, 같은 표정이라도 카메라가 옆에서 따라가면 추격전이 되고 천천히 밀고 들어가면 고백이 되며, 인물 주위를 한 바퀴 돌면 그 순간이 무대 위 장면처럼 무게를 얻습니다. 움직임은 원래 시간의 언어지만, 정지 이미지에서도 카메라가 어디로 지나갔는지 보이게 만들 수 있습니다. 배경만 번지고 인물은 또렷하게 남는 모션 블러, 한 점으로 모이는 원근선, 흔들린 수평선, 화면 가장자리로 빨려 나가는 빛줄기가 그것입니다. 이 볼륨의 이미지 여섯 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리에 크림색 코트를 입은 같은 인물을 공통으로 두되 카메라의 움직임과 장소를 카드마다 바꿔 만들었습니다. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷 여섯 가지는 영상 프롬프트에서 가장 자주 쓰이는 기본 동작이고, 각각 장면에 서로 다른 감정을 싣습니다. 각 카드에는 움직임이 읽히는 생성 이미지, 언제 이 무빙을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 카메라 무빙은 모델과 버전에 따라 안정성이 크게 갈리는 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 문장을 고쳐 쓰는 편이 낫습니다.",
+  "title": "카메라 무빙 7가지 — 같은 장면, 카메라가 움직이면 다른 장르",
+  "subtitle": "카메라를 어디로, 얼마나 빠르게 움직이느냐에 따라 같은 거리가 추격전이 되고 고백이 됩니다. 프롬프트에 그대로 넣는 카메라 무빙 일곱 가지.",
+  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 카메라 무빙 일곱 가지. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷을 움직임이 보이는 생성 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "구도가 카메라를 어디에 세울지 정하는 일이라면, 카메라 무빙은 그 카메라를 어디로, 얼마나 빠르게 움직일지 정하는 일입니다. 같은 거리, 같은 인물, 같은 표정이라도 카메라가 옆에서 따라가면 추격전이 되고 천천히 밀고 들어가면 고백이 되며, 인물 주위를 한 바퀴 돌면 그 순간이 무대 위 장면처럼 무게를 얻습니다. 움직임은 원래 시간의 언어지만, 정지 이미지에서도 카메라가 어디로 지나갔는지 보이게 만들 수 있습니다. 배경만 번지고 인물은 또렷하게 남는 모션 블러, 한 점으로 모이는 원근선, 흔들린 수평선, 화면 가장자리로 빨려 나가는 빛줄기가 그것입니다. 이 볼륨의 이미지 일곱 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리에 크림색 코트를 입은 같은 인물을 공통으로 두되 카메라의 움직임과 장소를 카드마다 바꿔 만들었습니다. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷 일곱 가지는 영상 프롬프트에서 가장 자주 쓰이는 기본 동작이고, 각각 장면에 서로 다른 감정을 싣습니다. 각 카드에는 움직임이 읽히는 생성 이미지, 언제 이 무빙을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 카메라 무빙은 모델과 버전에 따라 안정성이 크게 갈리는 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 문장을 고쳐 쓰는 편이 낫습니다.",
   "howToUse": [
     "카메라 무빙은 동사와 방향, 속도 세 조각으로 씁니다. “camera slowly pushes in”, “camera tracks alongside her at walking pace”처럼 무엇을 어느 쪽으로 얼마나 빠르게 움직이는지 한 문장에 적고, 피사체가 무엇을 하는지는 그다음 문장에 따로 적으세요. 한 문장에 움직임을 여러 개 섞으면 모델은 그중 하나만 고릅니다.",
     "정지 이미지에서는 움직임을 흔적으로 그립니다. 배경의 모션 블러, 번진 불빛, 원근선이 모이는 소실점, 살짝 기운 수평선이 카메라가 어디로 어떻게 움직였는지 대신 말해 줍니다. “motion blur streaks in the background, subject in sharp focus”처럼 초점이 남는 곳과 번지는 곳을 나눠 적으세요.",
     "영상 모델에는 한 클립에 무빙 하나만 넣습니다. 돌리 인과 오르빗을 한 문장에 같이 쓰면 카메라가 제자리를 맴돌며 어느 쪽도 완성되지 않는 경우가 많습니다. 속도는 slowly, gently, fast 가운데 하나로 정하고, “no sudden cut”처럼 컷 전환을 막는 문장을 함께 붙이면 좋습니다."
   ],
   "publishedAt": "2026-12-19",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/camera-movement/og.jpg",
@@ -312,6 +312,55 @@
         "height": 360
       },
       "toolIds": [
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-07",
+      "title": "핸드헬드 샷",
+      "titleEn": "Handheld Shot",
+      "when": "카메라를 손에 들고 인물 바로 뒤옆에서 호흡하듯 따라가며, 살짝 기운 화면과 흔들림으로 현장감을 살리는 무빙입니다. 삼각대나 짐벌 없이 누군가 내 옆에서 같이 걷거나 쫓아가고 있다는 느낌이 필요할 때 씁니다. 드라마·다큐멘터리의 밀착 장면, 거리 스냅, 브이로그, 음악방송의 긴박한 추격, 인터뷰로 들어가는 클로즈업처럼 완벽하게 정돈되지 않은 순간에 잘 맞습니다. 삼각대와 짐벌로 다듬은 움직임이 ‘관객이 지켜보는 시선’이라면, 핸드헬드는 ‘관객이 함께 걷는 몸’에 가깝습니다.",
+      "body": "핸드헬드는 카메라를 삼각대나 레일에 올리지 않고 촬영자의 어깨나 손에 얹은 채 따라가는 샷입니다. 카메라가 완벽하게 고정되지 않으니 화면은 촬영자의 호흡과 걸음에 맞춰 아주 조금씩 흔들리고, 수평선은 살짝 기울며, 구도는 인물을 놓치지 않으려고 작은 보정을 반복합니다. 바로 그 불완전함이 핸드헬드의 재료입니다. 같은 거리를 짐벌로 매끄럽게 따라가면 관찰자처럼 느껴지지만, 핸드헬드로 한 박자 늦게 따라가면 화면 속에 누군가의 몸이 함께 있는 것처럼 보입니다. 트래킹 샷이 속도를 정확히 맞춰 인물과 나란히 달리는 것이라면, 핸드헬드는 조금 흔들리고 조금 늦는 사람의 동행에 가깝습니다. FPV 샷이 드론처럼 공간을 뚫고 지나가는 속도감이라면, 핸드헬드는 걸어서 쫓아가는 몸의 속도감입니다.\n\n정지 이미지 한 장에서 핸드헬드를 보여 주는 방법은 세 겹입니다. 첫째로 화면을 살짝 기울입니다. 수평선과 건물 기둥이 1~3도쯤 기울고, 보행자와 차량의 진행선이 한쪽으로 비스듬하면 카메라를 손으로 들고 서둘러 잡은 듯한 인상이 생깁니다. 둘째로 전경에 걸림을 둡니다. “blurred passerby shoulder in the foreground edge”처럼 화면 한쪽 가장자리에 행인의 어깨나 우산이 크게 번져 들어오고, 그 너머로 인물이 또렷하게 보이면 관객은 인파를 뚫고 바짝 붙어 따라가는 시점이 됩니다. 셋째로 거리감을 좁힙니다. “close over-the-shoulder distance”처럼 인물의 바로 뒤옆에서 어깨 너머로 보는 구도로, 배경은 얕은 아웃포커스와 약한 모션 블러로 풀어 줍니다. 여기에 “handheld shot, camera held by hand without tripod, natural breathing camera shake, slight dutch tilt, candid documentary energy”를 얹으면 완성됩니다. 젖은 아스팔트에 반사되는 가로등과 신호등 불빛은 흔들림과 조명을 한꺼번에 살려 주는 재료입니다. 스마트폰이나 35mm 렌즈로 찍은 듯한 약간 거친 질감과 필름 그레인을 조금 더하면 현장감이 배가 됩니다.\n\n같은 핸드헬드라도 속도와 거리에 따라 세 가지로 나뉩니다. 첫째, 다큐 밀착입니다. 인물의 반 걸음 뒤에서 어깨 높이로 따라가며 호흡하듯 천천히 흔들리는 형태로, 거리 풍경과 사람들 사이를 걷는 일상적인 순간에 잘 어울립니다. 둘째, 긴박한 추격입니다. 흔들림과 기울기가 커지고 “urgent handheld chase, stronger shake, stronger tilt, people rushing past”처럼 사람과 차가 화면 가장자리를 스치며 빠져나가, 뉴스 현장이나 스릴러의 추격전 같은 긴장을 만듭니다. 셋째, 감정 클로즈업입니다. 인물 얼굴 가까이에 카메라를 두고 아주 느린 호흡 흔들림만 남긴 채 눈과 입을 따라가는 형태로, 인터뷰나 고백 장면에서 관객이 바로 앞에서 듣는 듯한 밀착감을 줍니다. 이때는 “subtle gentle handheld sway, slow breathing motion, eye level, shallow depth of field”처럼 흔들림을 약하게 조절하는 편이 좋습니다.\n\n실패는 보통 너무 반듯하거나 너무 어지러운 두 극단에서 생깁니다. 첫째, “handheld”를 넣었는데도 삼각대에 고정한 듯 반듯한 사진이 나오는 경우 — “slightly tilted horizon, imperfect framing, subtle camera shake, off-center subject”를 함께 적어 손으로 잡은 듯한 불완전함을 명시하세요. 둘째, 흔들림이 과해 인물 얼굴까지 번지고 멀미 나는 화면이 되는 경우 — “subject sharp and in focus, only the background blurred, mild controlled shake, slight tilt only”로 강도를 낮춥니다. 셋째, 전경의 행인이 화면을 너무 많이 가려 인물이 안 보이거나, 잘린 어깨가 오류처럼 보이는 경우 — “blurred shoulder at the frame edge only, subject fully visible, shallow depth of field foreground”처럼 걸침의 위치와 크기를 정해 줍니다. 넷째, 거리가 너무 멀어 그냥 거리 사진처럼 보이는 경우 — “close behind and beside the subject, over-the-shoulder framing, medium close-up”로 카메라와 인물 사이 간격을 좁히세요. 영상에서는 “camera follows closely behind her, handheld, breathing motion, one continuous take, no cut”처럼 한 호흡으로 따라가는 문장을 넣고, “steady walking pace, keep her in frame”으로 인물이 화면 밖으로 밀려나지 않게 잡아 주면 좋습니다.",
+      "chips": [
+        "현장감·다큐",
+        "감정 밀착",
+        "긴장감"
+      ],
+      "spec": "어깨 높이 핸드헬드 · 35mm · 살짝 기운 수평선 · 전경 행인 걸침",
+      "prompt": "handheld shot, camera held by hand without tripod following closely just behind the shoulder of a woman in her early thirties with shoulder-length dark hair and a cream trench coat walking across a busy Seoul crosswalk at night, slightly tilted horizon, close over-the-shoulder distance, wet asphalt reflecting city lights and red traffic signals, a blurred passerby in a dark coat crossing the foreground at the edge of the frame, shallow depth of field with unreadable glowing shop windows and street lamps melting into soft neon bokeh, natural breathing handheld camera shake, subtle motion trails of city lights, candid documentary energy, 35mm lens, cinematic photorealistic film still, no text, no lettering, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“handheld shot”만 적으면 결과가 반듯하게 정리된 짐벌 사진처럼 나오기 쉬워, “slightly tilted horizon, imperfect framing, subtle camera shake, blurred passerby in the foreground”처럼 손으로 잡은 흔적을 결과로 풀어 적는 편이 잘 통합니다. 배경 간판 글자가 또렷하게 생기지 않도록 “unreadable glowing signs, out-of-focus city lights”를 넣고, `--style raw`와 `--ar 16:9`를 함께 씁니다. 같은 구도로 여러 장을 뽑을 때는 `--seed`를 고정하는 편이 좋습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "“handheld camera follows behind her at shoulder height, breathing motion, slight natural shake, one continuous take”가 기본형입니다. 모델이 기본적으로 매끄러운 짐벌 움직임 쪽으로 기울기 쉬우니 “no gimbal, handheld shake, imperfect framing”을 넣고, 반대로 흔들림이 지나치면 “subtle controlled shake, keep the subject sharp and centered”로 낮추세요. “no cut”으로 한 호흡을 유지하고 클립은 5~8초가 무난합니다."
+        },
+        {
+          "model": "Kling",
+          "note": "인물을 등 뒤에서 따라가는 장면에서 얼굴이 조금씩 바뀌거나 걸음이 느려지는 경향이 있어 “follow closely behind and beside her, keep the same face and coat, steady walking pace, handheld breathing motion”을 넣고 첫 프레임을 고정 이미지로 두는 편이 안정적입니다. 전경의 행인이 중간에 다른 모양으로 변하거나 화면을 가로지르면 “background pedestrians stay out of focus, foreground blur stays at the frame edge”로 정리하고, 클립은 4~8초로 짧게 쓰는 편이 안전합니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "흔들림이 과해 화면이 잘게 떨리거나 인물 얼굴·배경 간판이 물결처럼 일그러질 수 있습니다. “mild handheld shake, slight tilt, subject stays sharp, natural walking motion”으로 강도를 낮추고, 전경 행인이 덩어리처럼 화면을 가로지르면 “blurred passerby stays at the edge only”를 더하세요. 짧은 3~5초 클립에서 가장 안정적으로 보이는 경향이 있습니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/camera-movement/c-07.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "밤의 서울 횡단보도에서 크림색 트렌치코트를 입은 여성이 뒤옆에서 바짝 따라온 핸드헬드 시점으로 걸어가고, 화면 왼쪽 가장자리에 어두운 옷 행인의 어깨가 크게 번져 들어오며 젖은 아스팔트에 신호등 불빛이 번지는 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/camera-movement/c-07-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
         "runway",
         "kling",
         "pixverse"
