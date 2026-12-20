@@ -3,17 +3,17 @@
   "slug": "camera-movement",
   "category": "move",
   "volume": 5,
-  "title": "카메라 무빙 7가지 — 같은 장면, 카메라가 움직이면 다른 장르",
-  "subtitle": "카메라를 어디로, 얼마나 빠르게 움직이느냐에 따라 같은 거리가 추격전이 되고 고백이 됩니다. 프롬프트에 그대로 넣는 카메라 무빙 일곱 가지.",
-  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 카메라 무빙 일곱 가지. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷을 움직임이 보이는 생성 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "구도가 카메라를 어디에 세울지 정하는 일이라면, 카메라 무빙은 그 카메라를 어디로, 얼마나 빠르게 움직일지 정하는 일입니다. 같은 거리, 같은 인물, 같은 표정이라도 카메라가 옆에서 따라가면 추격전이 되고 천천히 밀고 들어가면 고백이 되며, 인물 주위를 한 바퀴 돌면 그 순간이 무대 위 장면처럼 무게를 얻습니다. 움직임은 원래 시간의 언어지만, 정지 이미지에서도 카메라가 어디로 지나갔는지 보이게 만들 수 있습니다. 배경만 번지고 인물은 또렷하게 남는 모션 블러, 한 점으로 모이는 원근선, 흔들린 수평선, 화면 가장자리로 빨려 나가는 빛줄기가 그것입니다. 이 볼륨의 이미지 일곱 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리에 크림색 코트를 입은 같은 인물을 공통으로 두되 카메라의 움직임과 장소를 카드마다 바꿔 만들었습니다. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷 일곱 가지는 영상 프롬프트에서 가장 자주 쓰이는 기본 동작이고, 각각 장면에 서로 다른 감정을 싣습니다. 각 카드에는 움직임이 읽히는 생성 이미지, 언제 이 무빙을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 카메라 무빙은 모델과 버전에 따라 안정성이 크게 갈리는 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 문장을 고쳐 쓰는 편이 낫습니다.",
+  "title": "카메라 무빙 8가지 — 같은 장면, 카메라가 움직이면 다른 장르",
+  "subtitle": "카메라를 어디로, 얼마나 빠르게 움직이느냐에 따라 같은 거리가 추격전이 되고 고백이 됩니다. 프롬프트에 그대로 넣는 카메라 무빙 여덟 가지.",
+  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 카메라 무빙 여덟 가지. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷, 휩 팬을 움직임이 보이는 생성 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "구도가 카메라를 어디에 세울지 정하는 일이라면, 카메라 무빙은 그 카메라를 어디로, 얼마나 빠르게 움직일지 정하는 일입니다. 같은 거리, 같은 인물, 같은 표정이라도 카메라가 옆에서 따라가면 추격전이 되고 천천히 밀고 들어가면 고백이 되며, 인물 주위를 한 바퀴 돌면 그 순간이 무대 위 장면처럼 무게를 얻습니다. 움직임은 원래 시간의 언어지만, 정지 이미지에서도 카메라가 어디로 지나갔는지 보이게 만들 수 있습니다. 배경만 번지고 인물은 또렷하게 남는 모션 블러, 한 점으로 모이는 원근선, 흔들린 수평선, 화면 가장자리로 빨려 나가는 빛줄기가 그것입니다. 이 볼륨의 이미지 여덟 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리에 크림색 코트를 입은 같은 인물을 공통으로 두되 카메라의 움직임과 장소를 카드마다 바꿔 만들었습니다. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷, 휩 팬 여덟 가지는 영상 프롬프트에서 가장 자주 쓰이는 기본 동작이고, 각각 장면에 서로 다른 감정을 싣습니다. 각 카드에는 움직임이 읽히는 생성 이미지, 언제 이 무빙을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 카메라 무빙은 모델과 버전에 따라 안정성이 크게 갈리는 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 문장을 고쳐 쓰는 편이 낫습니다.",
   "howToUse": [
     "카메라 무빙은 동사와 방향, 속도 세 조각으로 씁니다. “camera slowly pushes in”, “camera tracks alongside her at walking pace”처럼 무엇을 어느 쪽으로 얼마나 빠르게 움직이는지 한 문장에 적고, 피사체가 무엇을 하는지는 그다음 문장에 따로 적으세요. 한 문장에 움직임을 여러 개 섞으면 모델은 그중 하나만 고릅니다.",
     "정지 이미지에서는 움직임을 흔적으로 그립니다. 배경의 모션 블러, 번진 불빛, 원근선이 모이는 소실점, 살짝 기운 수평선이 카메라가 어디로 어떻게 움직였는지 대신 말해 줍니다. “motion blur streaks in the background, subject in sharp focus”처럼 초점이 남는 곳과 번지는 곳을 나눠 적으세요.",
     "영상 모델에는 한 클립에 무빙 하나만 넣습니다. 돌리 인과 오르빗을 한 문장에 같이 쓰면 카메라가 제자리를 맴돌며 어느 쪽도 완성되지 않는 경우가 많습니다. 속도는 slowly, gently, fast 가운데 하나로 정하고, “no sudden cut”처럼 컷 전환을 막는 문장을 함께 붙이면 좋습니다."
   ],
   "publishedAt": "2026-12-19",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/camera-movement/og.jpg",
@@ -356,6 +356,55 @@
       },
       "thumb": {
         "src": "/images/atlas/camera-movement/c-07-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-08",
+      "title": "휩 팬",
+      "titleEn": "Whip Pan / Swish Pan",
+      "when": "카메라가 제자리에서 좌우로 순식간에 휙 돌며, 배경을 수평 모션 블러로 쓸어 버리고 다음 장면으로 시선을 넘기는 무빙입니다. 삼각대나 짐벌 축에 카메라를 고정한 채 회전 속도만 비정상적으로 끌어올려, 화면 대부분이 알아볼 수 없게 번지는 동안에도 관객은 그 휩쓸림 자체로 장소와 시간이 바뀌었음을 느낍니다. 광고와 뮤직비디오의 리듬 전환, 한 인물의 시선을 다른 인물에게 휙 넘겨주는 대화 장면, 코미디의 위트 있는 컷, 발견과 놀람의 순간에 씁니다. 트래킹 샷이 카메라가 인물과 같은 속도로 나란히 이동하는 것이라면, 휩 팬은 카메라가 제자리에서 회전하며 시선과 공간을 찢듯 넘기는 에너지입니다.",
+      "body": "휩 팬은 카메라가 제자리에서 좌우로 회전하는 팬(pan) 가운데 회전 속도를 극단적으로 올린 샷입니다. 보통의 팬이 배경을 훑어 보여 주는 데 쓰인다면, 휩 팬은 초당 90~180도 이상을 순식간에 돌아 화면에 눈으로 읽을 수 있는 프레임을 거의 남기지 않습니다. 시작 프레임과 끝 프레임만 또렷하고 그 사이의 수 프레임은 배경과 인물이 가로로 길게 끌려 사람이 무엇인지 알아볼 수 없게 됩니다. 편집에서는 이 쓸려 나가는 구간을 잘라 앞 장면과 뒤 장면을 맞붙이는 ‘휩 전환(whip transition)’으로 쓰고, 같은 원리로 화면을 수평으로 닦아 내듯 넘기는 기법을 스위시 팬(swish pan)이라고도 부릅니다. 그래서 휩 팬은 한 컷을 길게 보여 주는 무빙이라기보다 두 공간, 두 시간, 두 시선 사이를 한 호흡에 건너뛰는 다리 같은 역할을 합니다.\n\n정지 이미지 한 장에서는 회전의 시작과 끝 사이, 모든 것이 가로로 끌려 나가는 바로 그 순간을 붙잡습니다. 핵심은 초점의 두 층입니다. 인물은 “subject sharp and recognizable, face in focus”처럼 얼굴과 코트가 또렷하게 남기고, 배경은 “violent horizontal motion blur streaks across the entire background, ceiling lights stretched into long racing bands of light”처럼 가로로 길게 쓸리게 적습니다. 여기에 “whip pan, camera snapping horizontally on a tripod axis, sudden swish pan”을 붙이면 회전의 방향과 속도가 전달됩니다. 두 번째 재료는 잔상입니다. “ghosted motion trail of her cream coat dragging behind the pan”처럼 같은 코트의 번진 잔상이 화면 한쪽 끝에 끌려가게 두면, 카메라가 어느 쪽에서 어느 쪽으로 얼마나 빠르게 휩쓸었는지가 한눈에 읽힙니다. 세 번째는 반복 구조입니다. 지하철 플랫폼의 타일 벽과 기둥, 천장 형광등, 난간처럼 가로로 반복되는 선이 많을수록 스트릭이 길고 촘촘해지고, 젖은 듯 반짝이는 바닥이 그 빛을 한 번 더 길게 늘려 줍니다.\n\n휩 팬의 방향은 다음 장면의 방향을 예고합니다. 왼쪽에서 오른쪽으로 휘두르면 시선이 앞으로 넘어가고 다음 컷이 오른쪽에서 받아 주는 느낌이 납니다. 오른쪽에서 왼쪽으로 돌면 되돌아오거나 멈추는 느낌이고, 위아래로 휙 넘기는 틸트 휩(tilt whip)은 공간을 수직으로 넘길 때 씁니다. 속도에 따라 감정도 갈립니다. 빠른 휩 팬은 코미디·광고·뮤직비디오처럼 리듬을 끊고 웃음이나 반전을 만드는 자리에, 느릿하게 흔들리는 휩은 꿈이나 기억, 취한 시선처럼 현실이 미끄러지는 장면에 어울립니다. 한 인물의 시선이 끝나는 방향으로 카메라를 휙 돌려 다른 인물에게 닿게 하면, 두 사람 사이의 긴장을 대사 없이 전달하는 시선 넘기기 휩 팬이 됩니다.\n\n실패는 대개 블러의 방향과 강도에서 갈립니다. 첫째, “whip pan”이라고만 적어 그냥 살짝 흔들린 배경의 평범한 스냅처럼 나오는 경우 — “extreme horizontal motion blur streaks, lights stretched into long horizontal bands, strong directional blur”로 강도를 올리세요. 둘째, 반대로 인물까지 함께 번져 누구인지 알아볼 수 없는 경우 — “subject sharp and recognizable, only the background and the outer edges smeared”로 초점이 남는 곳을 못 박습니다. 셋째, 배경이 방사형이나 원형으로 번지거나 방향이 제각각인 경우 — “purely horizontal directional blur, straight horizontal streaks, no radial blur”로 방향을 하나로 고정하세요. 넷째, 배경 간판이 번진 채로도 글자처럼 보이는 경우 — “plain tiled walls, no signs, no lettering, unreadable lights only”처럼 간판 자체를 지우거나 불빛으로 바꾸는 편이 깔끔합니다. 영상에서는 “fast whip pan to the right, sudden swish pan with heavy motion blur, ends on the woman standing by the window”처럼 출발과 도착을 함께 적고 1~2초의 짧은 클립으로 쓰는 편이 안정적입니다.",
+      "chips": [
+        "컷 전환·리듬",
+        "시선 넘기기",
+        "속도·위트"
+      ],
+      "spec": "삼각대 축 수평 휩 · 35mm · 배경 가로 스트릭 · 오른쪽 잔상",
+      "prompt": "whip pan, camera snapping horizontally on a tripod axis inside a quiet underground subway platform at night, extreme horizontal motion blur streaks across the entire background, rows of fluorescent ceiling lights and tiled columns stretched into long racing bands of light, a woman in her early thirties with shoulder-length dark hair and a cream trench coat caught mid-turn near the center-left, her face sharp and recognizable while her hair and coat hem whip sideways, a single ghosted motion trail of her cream coat dragging and smearing across the right side of the frame, polished platform edge and rails smeared into straight horizontal lines, purely horizontal directional blur, sudden swish pan energy, 35mm lens, cinematic photorealistic film still, no text, no lettering, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“whip pan”이나 “swish pan”만 적으면 흐릿한 배경의 평범한 인물 사진이 나오기 쉬워, “extreme horizontal motion blur streaks, ceiling lights stretched into long racing bands, subject sharp near one side, ghosted coat trail at the frame edge”처럼 결과를 문장으로 풀어 적는 편이 잘 읽힙니다. 번진 간판이 글자처럼 남지 않게 “plain tiled walls, no signs, no lettering”을 넣고, `--style raw`와 `--ar 16:9`를 함께 씁니다. 같은 구도로 여러 장을 뽑을 때는 `--seed`를 고정하는 편이 좋습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "“fast whip pan to the right, sudden swish pan, heavy horizontal motion blur, one quick snap”처럼 회전 방향과 빠르기를 함께 적고, “starts on the woman, ends on ...”로 시작과 끝 대상을 정해 주세요. “one continuous fast pan, no cut”을 붙이면 중간에 멈추는 경우가 줄고, 반대로 화면이 너무 어지러우면 “smooth swish pan, moderate blur”로 낮춥니다. 클립은 1~2초로 짧게 쓰는 편이 좋습니다."
+        },
+        {
+          "model": "Kling",
+          "note": "빠른 회전에서 인물의 얼굴이 다른 사람처럼 바뀌거나 배경 기둥이 무너지는 경우가 있어 “keep the same face and cream coat, consistent subway platform, fast horizontal camera whip”를 넣고 첫 프레임을 고정 이미지로 두는 편이 안정적입니다. 회전각이 크면 “180-degree warp-speed pan”처럼 미는 대신 “half turn to the right”로 구간을 줄이고, “slight motion blur on the subject, heavy blur on the background”로 초점을 나눠 주세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "빠른 휩에서 배경이 고리 모양으로 뭉개지거나 인물이 화면 밖으로 밀려날 수 있습니다. “horizontal whip pan, straight motion streaks, subject stays in frame, moderate fast”로 속도를 조금 낮추고, 잔상이 여러 겹으로 겹쳐 보이면 “single ghosted trail only”를 더하세요. 3~5초보다 짧은 1~3초 클립에서 가장 안정적으로 보이는 경향이 있습니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/camera-movement/c-08.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "밤의 지하철 승강장에서 크림색 트렌치코트를 입은 여성이 몸을 돌려 오른쪽을 바라보며 머리카락과 옷자락이 옆으로 휘날리고, 뒤편 타일 기둥과 천장 형광등, 승강장 끝이 가로로 길게 번지며 오른쪽에 같은 코트의 번진 잔상이 끌려가는 휩 팬 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/camera-movement/c-08-thumb.webp",
         "width": 640,
         "height": 360
       },
