@@ -3,17 +3,17 @@
   "slug": "camera-movement",
   "category": "move",
   "volume": 5,
-  "title": "카메라 무빙 8가지 — 같은 장면, 카메라가 움직이면 다른 장르",
-  "subtitle": "카메라를 어디로, 얼마나 빠르게 움직이느냐에 따라 같은 거리가 추격전이 되고 고백이 됩니다. 프롬프트에 그대로 넣는 카메라 무빙 여덟 가지.",
-  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 카메라 무빙 여덟 가지. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷, 휩 팬을 움직임이 보이는 생성 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "구도가 카메라를 어디에 세울지 정하는 일이라면, 카메라 무빙은 그 카메라를 어디로, 얼마나 빠르게 움직일지 정하는 일입니다. 같은 거리, 같은 인물, 같은 표정이라도 카메라가 옆에서 따라가면 추격전이 되고 천천히 밀고 들어가면 고백이 되며, 인물 주위를 한 바퀴 돌면 그 순간이 무대 위 장면처럼 무게를 얻습니다. 움직임은 원래 시간의 언어지만, 정지 이미지에서도 카메라가 어디로 지나갔는지 보이게 만들 수 있습니다. 배경만 번지고 인물은 또렷하게 남는 모션 블러, 한 점으로 모이는 원근선, 흔들린 수평선, 화면 가장자리로 빨려 나가는 빛줄기가 그것입니다. 이 볼륨의 이미지 여덟 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리에 크림색 코트를 입은 같은 인물을 공통으로 두되 카메라의 움직임과 장소를 카드마다 바꿔 만들었습니다. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷, 휩 팬 여덟 가지는 영상 프롬프트에서 가장 자주 쓰이는 기본 동작이고, 각각 장면에 서로 다른 감정을 싣습니다. 각 카드에는 움직임이 읽히는 생성 이미지, 언제 이 무빙을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 카메라 무빙은 모델과 버전에 따라 안정성이 크게 갈리는 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 문장을 고쳐 쓰는 편이 낫습니다.",
+  "title": "카메라 무빙 9가지 — 같은 장면, 카메라가 움직이면 다른 장르",
+  "subtitle": "카메라를 어디로, 얼마나 빠르게 움직이느냐에 따라 같은 거리가 추격전이 되고 고백이 됩니다. 프롬프트에 그대로 넣는 카메라 무빙 아홉 가지.",
+  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 카메라 무빙 아홉 가지. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷, 휩 팬, 슬로모션을 움직임이 보이는 생성 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "구도가 카메라를 어디에 세울지 정하는 일이라면, 카메라 무빙은 그 카메라를 어디로, 얼마나 빠르게 움직일지 정하는 일입니다. 같은 거리, 같은 인물, 같은 표정이라도 카메라가 옆에서 따라가면 추격전이 되고 천천히 밀고 들어가면 고백이 되며, 인물 주위를 한 바퀴 돌면 그 순간이 무대 위 장면처럼 무게를 얻습니다. 움직임은 원래 시간의 언어지만, 정지 이미지에서도 카메라가 어디로 지나갔는지 보이게 만들 수 있습니다. 배경만 번지고 인물은 또렷하게 남는 모션 블러, 한 점으로 모이는 원근선, 흔들린 수평선, 화면 가장자리로 빨려 나가는 빛줄기가 그것입니다. 이 볼륨의 이미지 아홉 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리에 크림색 코트를 입은 같은 인물을 공통으로 두되 카메라의 움직임과 장소를 카드마다 바꿔 만들었습니다. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷, 휩 팬, 슬로모션 아홉 가지는 영상 프롬프트에서 가장 자주 쓰이는 기본 동작이고, 각각 장면에 서로 다른 감정을 싣습니다. 각 카드에는 움직임이 읽히는 생성 이미지, 언제 이 무빙을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 카메라 무빙은 모델과 버전에 따라 안정성이 크게 갈리는 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 문장을 고쳐 쓰는 편이 낫습니다.",
   "howToUse": [
     "카메라 무빙은 동사와 방향, 속도 세 조각으로 씁니다. “camera slowly pushes in”, “camera tracks alongside her at walking pace”처럼 무엇을 어느 쪽으로 얼마나 빠르게 움직이는지 한 문장에 적고, 피사체가 무엇을 하는지는 그다음 문장에 따로 적으세요. 한 문장에 움직임을 여러 개 섞으면 모델은 그중 하나만 고릅니다.",
     "정지 이미지에서는 움직임을 흔적으로 그립니다. 배경의 모션 블러, 번진 불빛, 원근선이 모이는 소실점, 살짝 기운 수평선이 카메라가 어디로 어떻게 움직였는지 대신 말해 줍니다. “motion blur streaks in the background, subject in sharp focus”처럼 초점이 남는 곳과 번지는 곳을 나눠 적으세요.",
     "영상 모델에는 한 클립에 무빙 하나만 넣습니다. 돌리 인과 오르빗을 한 문장에 같이 쓰면 카메라가 제자리를 맴돌며 어느 쪽도 완성되지 않는 경우가 많습니다. 속도는 slowly, gently, fast 가운데 하나로 정하고, “no sudden cut”처럼 컷 전환을 막는 문장을 함께 붙이면 좋습니다."
   ],
   "publishedAt": "2026-12-19",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/camera-movement/og.jpg",
@@ -405,6 +405,55 @@
       },
       "thumb": {
         "src": "/images/atlas/camera-movement/c-08-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-09",
+      "title": "슬로모션 · 하이 스피드 샷",
+      "titleEn": "Slow Motion / High-Speed Shot",
+      "when": "고속 촬영으로 1초의 순간을 몇 초로 늘려, 빗방울과 물보라, 흩날리는 머리카락과 옷자락을 공중에 멈춰 세우는 무빙입니다. 120~240fps처럼 촬영 속도를 올린 뒤 정상 속도로 되돌려 재생하면, 눈으로는 놓치는 동작과 동작 사이가 천천히 펼쳐지며 시간이 멈춘 듯한 느낌을 줍니다. 회전하는 몸, 발이 물웅덩이를 차는 순간, 머리카락이 부챗살처럼 퍼지는 한 박자처럼 짧고 격렬한 동작을 충분히 보여 줄 때 씁니다. 카메라가 제자리에서 빠르게 돌며 배경을 날려 버리는 휩 팬이나 배경만 번지는 트래킹 샷과 달리, 슬로모션은 피사체와 그 주변의 작은 움직임 하나하나를 또박또박 보여 주는 방식입니다.",
+      "body": "슬로모션은 카메라가 어디로 가는지가 아니라 시간을 어떻게 흘려보내는지 정하는 무빙입니다. 초당 120~240프레임처럼 실제 재생 속도(24~30fps)보다 훨씬 많은 프레임을 찍어 두었다가 보통 속도로 재생하면, 1초짜리 동작이 4~8초로 늘어나 천천히 흐릅니다. 프레임을 많이 찍을수록 화면이 매끄럽고 느려지지만 그만큼 빛이 더 필요해, 하이 스피드 촬영은 대낮이나 강한 조명 아래에서 이뤄지는 경우가 많습니다. 셔터도 1/1000~1/8000초처럼 아주 짧게 열려서 움직이는 물방울과 머리카락에 흔적(motion blur)이 거의 남지 않습니다. 정지 이미지에서 슬로모션처럼 보이게 하는 열쇠도 바로 그 점입니다. 흔적을 길게 늘리는 대신 눈으로 볼 수 없던 순간을 얼려서 보여 주는 것이지요.\n\n정지 이미지에서 슬로모션을 보여 주는 첫째 재료는 공중에 멈춘 물입니다. “hundreds of individual raindrops suspended in mid-air, a splash frozen in a crown of droplets, each droplet sharply defined”처럼 빗방울과 물보라가 선이나 번짐 없이 또렷한 알갱이로 떠 있어야 합니다. 둘째는 흩날림의 정점을 잡는 것입니다. 회전하거나 뛰어오르는 동작의 중간 순간에 “her hair fanning out in a wide arc, every strand frozen in mid-air, coat hem flaring outward in a crisp frozen ripple”처럼 머리카락이 부챗살처럼 퍼지고 코트 자락이 굳은 파도처럼 벌어진 상태를 적습니다. 셋째는 초점 대비입니다. 피사체와 물방울은 칼같이 선명하게, 배경은 “shallow depth of field, soft bokeh street lamps”처럼 부드럽게 번지게 두어야 멈춘 물방울이 도드라집니다. 여기에 “high-speed photography, 1/8000s freeze frame, motion frozen, no motion blur”를 붙이면 슬로모션이 얼어붙은 한 장이 됩니다.\n\n빛은 물방울에 걸어 주는 것이 좋습니다. 역광이나 가로등의 따뜻한 불빛이 물방울 뒤에 놓이면 “backlit water droplets glittering like glass beads, warm golden rim light”처럼 알갱이 하나하나가 유리구슬처럼 반짝여서, 어두운 거리에서도 슬로모션의 순간이 또렷하게 보입니다. 프레임레이트를 올릴수록 시간은 더 느려집니다. 120fps는 걸음이나 머리카락이 흩날리는 정도를 자연스럽게 늦추고, 240fps는 물보라와 점프의 정점을 놓치지 않으며, 1000fps를 넘는 초고속 촬영은 유리잔이 깨지거나 물방울이 서로 부딪히는 순간을 공중에 세웁니다. 정지 이미지에서는 이 차이가 물방울의 밀도와 모양으로 드러납니다. 촘촘하고 작은 물방울이 화면 가득 박혀 있으면 아주 빠른 셔터, 굵고 큰 물보라가 천천히 퍼져 있으면 조금 느린 셔터의 인상입니다.\n\n언제 꺼내면 좋을까요. 비 오는 날의 회전, 물웅덩이를 밟는 발끝, 뛰어내리는 순간, 머리를 젖히며 웃는 한 박자처럼 원래는 눈으로 다 담기 어려운 동작을 충분히 보여 주고 싶을 때입니다. 광고에서는 물·향수·음료가 튀는 컷을, 뮤직비디오에서는 회전하는 인물의 드레스와 머리카락을, 스포츠에서는 공이 손끝을 떠나는 결정적 순간을 이 방식으로 붙잡습니다. 감정이 고조되는 순간을 늘여 놓으면 관객은 그 한 박자를 함께 버티며 설렘이나 여운을 느낍니다. 반대로 일상의 빠른 흐름 속에서 멈춰 선 기억을 소환할 때도 잘 어울립니다.\n\n실패는 대개 얼린 느낌이 빠질 때 생깁니다. 첫째, “slow motion”이라고만 적어 그냥 흐린 날 인물 사진처럼 나오는 경우 — “frozen droplets suspended in mid-air, high-speed freeze frame, sharp water splash”로 멈춘 재료를 분명히 적으세요. 둘째, 물방울과 머리카락에 길게 번지는 모션 블러가 남아 슬로모션이 아니라 움직임이 흐릿한 사진처럼 보이는 경우 — “no motion blur, every droplet crisp and sharp, frozen in mid-air”를 넣습니다. 셋째, 배경까지 선명해 물방울이 묻히는 경우 — “shallow depth of field, soft blurred background, bokeh city lights”를 붙입니다. 넷째, 머리카락이 뭉치거나 팔다리가 뒤틀려 얼어붙은 자세가 부자연스러운 경우 — “natural believable pose, clean anatomy, hair strands clearly defined”로 다듬으세요. 영상에서는 “slow motion, high-speed camera, 240fps, time stretched, smooth continuous motion, no frame skipping”처럼 속도와 매끄러움을 함께 적고, 2~5초의 짧은 클립으로 쓰는 편이 안정적입니다.",
+      "chips": [
+        "순간 정지",
+        "물보라·머리결",
+        "설렘·회상"
+      ],
+      "spec": "하이 스피드 240fps · 85mm · 1/8000s 프로즌 · 빗방울·물보라",
+      "prompt": "slow motion high-speed photograph, a woman in her early thirties with shoulder-length dark hair and a cream trench coat caught mid-spin on a rain-soaked city street at dusk, her hair fanning out in a wide arc with every strand frozen in mid-air, the coat hem flaring outward in a crisp frozen ripple, hundreds of raindrops and water droplets suspended motionless in the air around her, a puddle splash frozen in a crown of tiny droplets in the foreground catching the warm golden streetlight, every droplet sharply defined and glittering, ultra-fast shutter freeze frame, tack-sharp subject and water droplets, shallow depth of field with warm glowing bokeh street lamps and wet blurred city lights in the background, 85mm lens, cinematic photorealistic film still, no text, no lettering, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“slow motion”만 적으면 정지 사진에서는 평범한 인물 사진이 나오기 쉬워, “high-speed photography, frozen in mid-air, individual water droplets suspended, no motion blur”처럼 멈춘 결과를 문장으로 적는 편이 잘 읽힙니다. “1/8000s freeze frame” 같은 셔터 표현이 도움이 되고, 배경이 너무 선명하면 “shallow depth of field, soft bokeh background”를 더하세요. `--style raw`와 `--ar 16:9`를 함께 쓰고, 같은 구도로 여러 장을 뽑을 때는 `--seed`를 고정하는 편이 좋습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "“slow motion, 240fps, high-speed camera, time stretched”가 기본형입니다. 물보라와 머리카락이 또렷하게 유지되도록 “sharp droplets, frozen splash, crisp details”를 붙이고, “smooth slow motion, no frame jumps”로 끊김을 막으세요. 너무 느리면 동작이 멈춘 듯 굳거나 인물이 흐트러질 수 있어 “half-speed”나 “moderate slow motion”으로 조절하고, 클립은 2~5초가 무난합니다."
+        },
+        {
+          "model": "Kling",
+          "note": "회전이나 점프처럼 몸이 크게 움직이는 장면에서 얼굴이 조금씩 바뀌거나 머리카락이 뭉개지는 경우가 있어 “slow motion, keep the same face, natural body proportions, smooth hair movement”를 넣고 첫 프레임을 고정 이미지로 두는 편이 안정적입니다. 물방울이 뭉쳐 덩어리처럼 보이면 “fine individual droplets, crisp splash”를 덧붙이세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "슬로모션에서 배경이 고스란히 멈춰 버리거나 물보라가 노이즈처럼 뭉개질 수 있습니다. “slow motion, 120fps, gentle smooth movement, clear water droplets”로 속도를 낮추고, “keep the subject sharp, soft blurred background”로 초점을 정리하세요. 3~5초의 짧은 클립에서 가장 안정적으로 보이는 경향이 있습니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/camera-movement/c-09.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "비 내리는 황혼의 도시 거리 한가운데에서 크림색 트렌치코트를 입은 여성이 몸을 돌리며 웃고, 어깨 길이의 어두운 머리카락과 코트 자락이 부챗살처럼 퍼진 채 공중에 멈춰 있으며, 발밑 물웅덩이의 물보라와 수많은 빗방울이 또렷한 알갱이로 공중에 얼어붙은 슬로모션 하이 스피드 샷 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/camera-movement/c-09-thumb.webp",
         "width": 640,
         "height": 360
       },
