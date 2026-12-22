@@ -3,17 +3,17 @@
   "slug": "camera-movement",
   "category": "move",
   "volume": 5,
-  "title": "카메라 무빙 9가지 — 같은 장면, 카메라가 움직이면 다른 장르",
-  "subtitle": "카메라를 어디로, 얼마나 빠르게 움직이느냐에 따라 같은 거리가 추격전이 되고 고백이 됩니다. 프롬프트에 그대로 넣는 카메라 무빙 아홉 가지.",
-  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 카메라 무빙 아홉 가지. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷, 휩 팬, 슬로모션을 움직임이 보이는 생성 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "구도가 카메라를 어디에 세울지 정하는 일이라면, 카메라 무빙은 그 카메라를 어디로, 얼마나 빠르게 움직일지 정하는 일입니다. 같은 거리, 같은 인물, 같은 표정이라도 카메라가 옆에서 따라가면 추격전이 되고 천천히 밀고 들어가면 고백이 되며, 인물 주위를 한 바퀴 돌면 그 순간이 무대 위 장면처럼 무게를 얻습니다. 움직임은 원래 시간의 언어지만, 정지 이미지에서도 카메라가 어디로 지나갔는지 보이게 만들 수 있습니다. 배경만 번지고 인물은 또렷하게 남는 모션 블러, 한 점으로 모이는 원근선, 흔들린 수평선, 화면 가장자리로 빨려 나가는 빛줄기가 그것입니다. 이 볼륨의 이미지 아홉 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리에 크림색 코트를 입은 같은 인물을 공통으로 두되 카메라의 움직임과 장소를 카드마다 바꿔 만들었습니다. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷, 휩 팬, 슬로모션 아홉 가지는 영상 프롬프트에서 가장 자주 쓰이는 기본 동작이고, 각각 장면에 서로 다른 감정을 싣습니다. 각 카드에는 움직임이 읽히는 생성 이미지, 언제 이 무빙을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 카메라 무빙은 모델과 버전에 따라 안정성이 크게 갈리는 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 문장을 고쳐 쓰는 편이 낫습니다.",
+  "title": "카메라 무빙 10가지 — 같은 장면, 카메라가 움직이면 다른 장르",
+  "subtitle": "카메라를 어디로, 얼마나 빠르게 움직이느냐에 따라 같은 거리가 추격전이 되고 고백이 됩니다. 프롬프트에 그대로 넣는 카메라 무빙 열 가지.",
+  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 카메라 무빙 열 가지. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷, 휩 팬, 슬로모션, 랙 포커스를 움직임이 보이는 생성 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "구도가 카메라를 어디에 세울지 정하는 일이라면, 카메라 무빙은 그 카메라를 어디로, 얼마나 빠르게 움직일지 정하는 일입니다. 같은 거리, 같은 인물, 같은 표정이라도 카메라가 옆에서 따라가면 추격전이 되고 천천히 밀고 들어가면 고백이 되며, 인물 주위를 한 바퀴 돌면 그 순간이 무대 위 장면처럼 무게를 얻습니다. 움직임은 원래 시간의 언어지만, 정지 이미지에서도 카메라가 어디로 지나갔는지 보이게 만들 수 있습니다. 배경만 번지고 인물은 또렷하게 남는 모션 블러, 한 점으로 모이는 원근선, 흔들린 수평선, 화면 가장자리로 빨려 나가는 빛줄기가 그것입니다. 이 볼륨의 이미지 열 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리에 크림색 코트를 입은 같은 인물을 공통으로 두되 카메라의 움직임과 장소를 카드마다 바꿔 만들었습니다. 트래킹 샷, 돌리 인, 돌리 줌(버티고), 오르빗 샷, 크레인 업 리빌, 1인칭 FPV 샷, 핸드헬드 샷, 휩 팬, 슬로모션, 랙 포커스 열 가지는 영상 프롬프트에서 가장 자주 쓰이는 기본 동작이고, 각각 장면에 서로 다른 감정을 싣습니다. 마지막 카드의 랙 포커스는 카메라가 제자리에 멈춘 채 초점면만 앞뒤로 옮겨, 카메라의 이동 없이 시선을 넘기는 유일한 무빙입니다. 각 카드에는 움직임이 읽히는 생성 이미지, 언제 이 무빙을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 카메라 무빙은 모델과 버전에 따라 안정성이 크게 갈리는 영역이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 문장을 고쳐 쓰는 편이 낫습니다.",
   "howToUse": [
     "카메라 무빙은 동사와 방향, 속도 세 조각으로 씁니다. “camera slowly pushes in”, “camera tracks alongside her at walking pace”처럼 무엇을 어느 쪽으로 얼마나 빠르게 움직이는지 한 문장에 적고, 피사체가 무엇을 하는지는 그다음 문장에 따로 적으세요. 한 문장에 움직임을 여러 개 섞으면 모델은 그중 하나만 고릅니다.",
     "정지 이미지에서는 움직임을 흔적으로 그립니다. 배경의 모션 블러, 번진 불빛, 원근선이 모이는 소실점, 살짝 기운 수평선이 카메라가 어디로 어떻게 움직였는지 대신 말해 줍니다. “motion blur streaks in the background, subject in sharp focus”처럼 초점이 남는 곳과 번지는 곳을 나눠 적으세요.",
     "영상 모델에는 한 클립에 무빙 하나만 넣습니다. 돌리 인과 오르빗을 한 문장에 같이 쓰면 카메라가 제자리를 맴돌며 어느 쪽도 완성되지 않는 경우가 많습니다. 속도는 slowly, gently, fast 가운데 하나로 정하고, “no sudden cut”처럼 컷 전환을 막는 문장을 함께 붙이면 좋습니다."
   ],
   "publishedAt": "2026-12-19",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/camera-movement/og.jpg",
@@ -454,6 +454,55 @@
       },
       "thumb": {
         "src": "/images/atlas/camera-movement/c-09-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-10",
+      "title": "랙 포커스 · 시선 전환",
+      "titleEn": "Rack Focus / Pull Focus",
+      "when": "카메라를 한 치도 움직이지 않고 초점면만 앞쪽 물체에서 뒤쪽 인물로, 또는 그 반대로 옮겨 시선을 넘기는 무빙입니다. 렌즈의 초점 고리를 돌려 초점면(핀)을 한 대상에서 다른 대상으로 부드럽게 이동시키기 때문에, 화면 속 카메라는 꿈쩍도 하지 않는데 관객의 시선만 한 층에서 다른 층으로 건너갑니다. 흐릿하던 앞쪽 물컵에 초점이 맞아 들어오거나, 선명하던 인물의 얼굴이 번지며 뒤쪽 창밖 풍경이 또렷해지는 그 순간이 바로 랙 포커스입니다. 앞뒤 두 대상 사이의 관계와 감정이 바뀌는 지점, 말로 설명하기보다 시선만 옮겨 보여 주고 싶은 장면에 씁니다. 카메라가 실제로 움직이는 다른 무빙과 달리, 초점만으로 시선을 옮기는 방식입니다.",
+      "body": "랙 포커스(rack focus) 또는 풀 포커스(pull focus)는 카메라를 한 치도 움직이지 않고 초점면만 앞뒤로 옮기는 무빙입니다. 영화 촬영에서는 렌즈의 초점 고리를 돌리는 일을 랙(rack)이라고 하고, 초점을 대신 맞춰 주는 스태프를 포커스 풀러라고 부릅니다. 이름부터가 ‘초점을 뽑아 옮긴다’는 뜻입니다. 조리개를 활짝 연 렌즈(85mm f/1.4나 50mm f/1.4처럼 F 값이 작은 렌즈)로 찍으면 선명하게 보이는 초점면이 손끝 두께만큼 얇아집니다. 이 얇은 면을 앞쪽 유리잔이나 컵에 맞춰 두었다가 초점 고리를 1~2초 동안 부드럽게 돌리면, 초점면이 앞뒤로 미끄러지며 뒤쪽 인물의 눈에 도착합니다. 카메라는 삼각대 위에 고정되어 있으니 구도는 그대로인데, 관객의 시선만 한 층에서 다른 층으로 건너뜁니다. 그래서 랙 포커스는 카메라가 아니라 초점이 움직이는 무빙입니다.\n\n정지 이미지에서 랙 포커스를 보여 주는 핵심은 거리 차이입니다. 화면 안에 앞·중간·뒤 세 겹의 깊이를 만들고, 오직 한 겹에만 초점을 앉혀야 합니다. 가장 앞에는 초점이 완전히 빠진 물체를 가까이 두고, 중간이나 뒤에는 칼같이 선명한 인물을 둡니다. 이 카드의 이미지처럼 화면 앞쪽 물컵이 “translucent creamy bokeh, completely out of focus, no crisp edges”처럼 부드러운 색덩어리로 풀려 있고, 창가의 여성은 “tack-sharp eyes, razor-thin focus plane on her face”처럼 눈동자까지 또렷해야 합니다. 이렇게 초점이 어디에 앉았는지를 문장으로 못 박는 것이 정지 이미지에서 랙 포커스를 읽히게 하는 방법입니다. “rack focus”라는 단어만 넣으면 옮겨 가는 과정이 없으므로, 모델은 그냥 흐릿한 사진이나 평범한 인물 사진을 내놓기 쉽습니다. “shallow depth of field, shot on 85mm f/1.4 wide open, foreground heavily blurred into soft bokeh”를 함께 적고, 앞쪽 물체는 무엇인지 알아볼 수 있되 흐릿하게 남겨 두세요.\n\n랙 포커스가 가장 빛나는 순간은 두 대상 사이의 감정이 바뀔 때입니다. 테이블 위 반지에서 아내의 얼굴로 초점이 옮겨가면 침묵이 말이 되고, 앞쪽 잔을 쥔 손에서 창밖으로 초점이 건너가면 그리움이 드러납니다. 대화 장면에서는 듣는 사람에서 말하는 사람으로 초점을 넘겨 누가 이 장면의 주인공인지 알려 주고, 스릴러에서는 앞쪽 어깨에 핀을 둔 채 뒤쪽 문이 열리는 것을 보여 주며 긴장을 쌓습니다. 광고에서는 제품에서 모델의 표정으로, 뮤직비디오에서는 소품에서 눈빛으로 초점이 건너가며 한 컷 안에서 이야기를 접습니다. 속도는 보통 1~2초가 가장 자연스럽습니다. 0.5초보다 짧으면 관객이 시선을 미처 옮기지 못하고, 3초를 넘기면 초점이 어디로 가는지 기다리게 됩니다. 시작과 끝에는 각각 반 박자만 초점을 머물러 주세요.\n\n렌즈에 따라 느낌도 달라집니다. 50mm f/1.4는 테이블 건너 인물을 가까이 담아 배경이 적당히 남고, 85mm f/1.4는 앞뒤 두 층만 남기며, 100mm 이상의 망원은 앞뒤 분리가 더 날카로워집니다. 피사체와 렌즈가 가까울수록 초점면이 얇아지니, 앞쪽 물체를 화면 가까이 바짝 붙이고 뒤쪽 인물을 한 발짝 이상 떨어뜨려 두세요. 영상 모델에는 한 클립에 초점 이동을 한 번만 넣습니다. 앞에서 뒤로 갔다가 되돌아오는 왕복을 요청하면 중간에 초점이 헌팅하거나 인물이 흐트러지기 쉽습니다.\n\n실패는 대개 초점이 어디에 앉아야 할지 모델이 헷갈릴 때 생깁니다. 첫째, 초점 헌팅(왕복 탐색)입니다. 초점이 목표를 지나쳤다가 되돌아오며 앞뒤로 왔다 갔다 하거나, 중간에서 두 대상이 모두 흐릿한 채 멈춥니다. “one single smooth focus pull, moves directly from the glass to her eyes, no focus hunting”처럼 방향이 하나뿐인 이동과 끝의 정지를 적으세요. 둘째, 두 면이 모두 선명하게 나오는 경우입니다. 심도가 깊으면 랙 포커스가 아니라 그냥 풍경 사진이 됩니다. “shallow depth of field, 85mm f/1.4 wide open, only the woman’s eyes in focus”로 초점면 하나만 남기세요. 셋째, 초점이 옮겨가는 동안 얼굴이나 손이 녹아내리듯 뒤틀리는 경우입니다. “keep the same face, consistent identity, stable anatomy, no morphing”을 넣고, 영상에서는 첫 프레임을 고정 이미지로 두며 클립을 2~4초로 짧게 가져가세요. 넷째, 엉뚱한 피사체에 초점이 먼저 뽑히는 경우입니다. 시작과 도착 대상을 정확한 이름으로 적고(“focus starts on the water glass, then pulls to her eyes”), “camera does not move, no zoom, no pan”으로 카메라가 대신 움직이는 것도 막아 주세요.",
+      "chips": [
+        "초점 이동",
+        "앞뒤 초점 대비",
+        "감정 전환"
+      ],
+      "spec": "고정 카메라 · 85mm f/1.4 · 1~2초 초점 풀 · 앞뒤 초점 분리",
+      "prompt": "rack focus photograph, camera locked on a tripod across a wooden cafe table, a tall glass of water in the extreme foreground lower-left corner thrown far out of focus into soft translucent bokeh with one round golden highlight and no crisp edges, the focal plane rests precisely on a woman in her early thirties with shoulder-length dark hair and a cream trench coat seated by a rain-streaked window at dusk, her expressive eyes and face tack-sharp, a quiet thoughtful gaze toward the rain, raindrops glistening on the window glass beside her, warm blurred cafe lamps and dark interior falling into soft bokeh behind her, dramatic natural window side-light on her cheek, three clear depth layers, shallow depth of field, 85mm f/1.4 lens wide open, photorealistic cinematic film still, no text, no lettering, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“rack focus”만으로는 정지 이미지에 초점 이동이 그려지지 않아, “tack-sharp eyes, razor-thin focus plane on her face, foreground glass heavily out of focus, creamy bokeh”처럼 초점이 앉은 곳을 적는 편이 잘 읽힙니다. “shot on 85mm f/1.4 wide open, extremely shallow depth of field, blurred foreground”로 거리 차이를 살리고 `--style raw`, `--ar 16:9`를 함께 쓰세요. 여러 장을 뽑을 때는 `--seed`를 고정하는 편이 좋습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "“rack focus from the glass of water in the foreground to the woman’s face in the background, slow smooth focus pull, static camera, locked-off tripod shot, no camera movement”가 기본형입니다. “one continuous focus pull over two seconds, holds focus at the end, no focus hunting”으로 방향과 끝의 정지를 못 박고, 카메라가 움직이면 “camera stays completely still, no zoom, no dolly”를 더하세요. 2~4초가 무난합니다."
+        },
+        {
+          "model": "Kling",
+          "note": "초점이 옮겨가는 동안 얼굴이 다른 사람처럼 바뀌거나 카메라가 흔들리는 경우가 있어 “focus pull, keep the same face and cream coat, stable anatomy, locked camera, no morphing”을 넣고 첫 프레임을 고정 이미지로 두는 편이 안정적입니다. “first the glass is sharp, then her eyes become sharp”처럼 시작과 도착 상태를 함께 적으면 덜 헷갈립니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "중간 프레임에서 초점이 앞뒤로 헌팅하거나 두 대상이 모두 흐려지는 경우가 있습니다. “rack focus, single smooth focus pull, static camera, sharp subject, shallow depth of field, hold focus at the end”로 단순하게 적고, 화면 안에 초점 대상은 두 개만 두세요. 3~5초 클립에서 가장 안정적으로 보이는 경향이 있습니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/camera-movement/c-10.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "비 내리는 황혼의 카페 창가 테이블, 화면 앞쪽 아래 모서리의 물컵은 부드러운 보케로 크게 번져 있고 그 뒤 창가에 앉은 크림색 트렌치코트 여성의 얼굴과 눈동자에만 초점이 또렷하게 맞은 랙 포커스 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/camera-movement/c-10-thumb.webp",
         "width": 640,
         "height": 360
       },
