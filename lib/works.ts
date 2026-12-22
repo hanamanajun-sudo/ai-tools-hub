@@ -53,6 +53,14 @@ export const LIVE_WORKS: Work[] = [
     platform: "android",
   },
   {
+    id: "narani",
+    image: "/work-images/narani.webp",
+    name: "나라니",
+    tagline: "커피숍·도서관·공유오피스에 함께 앉아 각자 집중해요. 같이 공부하고 일하는 방",
+    url: "https://play.google.com/store/apps/details?id=com.yupzari.app",
+    platform: "android",
+  },
+  {
     id: "snsno",
     image: "/work-images/snsno.webp",
     name: "snsno",
