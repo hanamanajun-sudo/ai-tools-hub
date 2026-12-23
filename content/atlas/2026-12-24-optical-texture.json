@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "slug": "optical-texture",
+  "category": "look",
+  "volume": 6,
+  "title": "실사 질감 6가지 — 화질이 아니라 촬영한 흔적이 실사를 만든다",
+  "subtitle": "8K도 시네마틱도 실사를 만들지 못합니다. 프롬프트에 그대로 넣는 촬영의 흔적 여섯 가지.",
+  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 실사 질감 여섯 가지. 자연 피부 결과 솜털, 35mm 필름 그레인, 하이라이트 롤오프와 할레이션, 180도 셔터의 자연 모션 블러, 실내 자연광 폴오프, 물체의 무게감과 후속 동작을 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "AI가 만든 그림이 실사 사진과 갈라지는 지점은 해상도가 아닙니다. 피부는 너무 매끈하고, 하이라이트는 종이처럼 하얗게 날아가고, 먼지는 공중에 떠 있지 않으며, 옷자락은 몸과 같은 순간에 멈춥니다. 실제 카메라로 찍은 사진에는 렌즈를 통과한 빛과 필름에 남은 입자, 셔터가 열려 있던 짧은 시간, 그리고 중력에 따라 조금 늦게 따라오는 물체의 흔적이 함께 담겨 있습니다. 8K니 시네마틱이니 하는 화질 단어로는 이 흔적을 채울 수 없습니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙을 다뤘다면, 이 볼륨은 그 위에 얹히는 재질과 광학의 미세한 결을 다룹니다. 이 볼륨의 이미지 여섯 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었습니다. 자연 피부 결, 35mm 필름 그레인, 하이라이트 롤오프와 할레이션, 180도 셔터의 자연 모션 블러, 실내 자연광 폴오프, 물체의 무게감과 후속 동작까지 여섯 가지는 각각 피부, 표면, 빛, 시간, 공간, 몸이라는 서로 다른 층에서 “카메라로 촬영한 흔적”을 만듭니다. 하나하나는 눈에 잘 띄지 않을 만큼 작지만, 이 작은 결이 쌓여야 화면이 생성된 그림이 아니라 누군가 그 순간에 카메라를 들고 찍은 사진처럼 읽힙니다. 각 카드에는 질감이 보이는 생성 이미지, 언제 이 질감을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 질감은 모델과 버전에 따라 결과가 크게 달라지니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 세기를 고쳐 쓰는 편이 낫습니다.",
+  "howToUse": [
+    "화질을 올리는 단어 대신 질감을 만드는 단어를 씁니다. “8K”, “ultra detailed”, “hyperrealistic”은 과한 샤프니스와 플라스틱 피부를 부르기 쉽습니다. 대신 “visible pores”, “fine film grain”, “soft highlight roll-off”, “restrained sharpness”처럼 무엇이 어떻게 보여야 하는지 적으세요.",
+    "카메라의 조건을 함께 적습니다. 렌즈 화각과 조리개(85mm f/2.8, 35mm f/2), 피사체와의 거리, 셔터 속도(1/50 second, 180-degree shutter)를 적어 두면 모델이 그 조건에서 나올 법한 흔적을 고릅니다. 끝에 “no skin smoothing, no over-sharpening, no HDR look” 같은 금지 문장을 붙이면 과보정이 줄어듭니다.",
+    "흔적은 한 장면에 두세 개까지만 넣습니다. 그레인·할레이션·모션 블러를 한꺼번에 강하게 요구하면 결과가 뿌옇거나 지저분해집니다. 카드마다 적어 둔 질감 하나를 중심에 두고, 나머지는 “subtle”, “natural”로 세기를 낮춰 곁들이세요. 카드의 팁은 직접 돌려 확인한 기록이 아니라 알려진 경향을 정리한 것입니다."
+  ],
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "author": "ktoolu",
+  "ogImage": {
+    "src": "/images/atlas/optical-texture/og.jpg",
+    "width": 1200,
+    "height": 630,
+    "alt": "ktoolu 프롬프트 도감 Vol.06 실사 질감 — 노을 지는 창가에 앉아 따뜻한 역광을 받는 여성의 머리카락과 창틀에 붉은 주황 할레이션이 번지는 장면"
+  },
+  "toolIds": [
+    "midjourney",
+    "runway",
+    "kling",
+    "pixverse"
+  ],
+  "cards": [
+    {
+      "id": "c-01",
+      "title": "자연 피부 결 · 모공과 솜털",
+      "titleEn": "Natural Skin Texture & Peach Fuzz",
+      "when": "미세한 모공과 가는 솜털, 자연스러운 톤 얼룩을 남겨 피부가 플라스틱처럼 보이지 않게 하는 질감입니다. 인물 클로즈업, 뷰티·화보, 다큐멘터리 인터뷰처럼 얼굴이 화면의 중심에 오는 장면에서 씁니다. AI 이미지는 피부를 매끈하게 지우는 쪽으로 기울기 때문에, 과보정을 막는 문장을 먼저 넣어야 얼굴에 사람이 남습니다. 광고처럼 결점을 강조할 필요는 없고, 보정을 절제한 자연스러운 인상이 필요할 때 꺼냅니다.",
+      "body": "실사 사진의 피부는 매끈한 도자기가 아니라 작은 요철의 지도입니다. 빛이 닿는 볼과 콧등에는 미세한 모공이 점처럼 보이고, 창가 역광이 닿는 턱선과 볼 가장자리에는 가는 솜털이 실처럼 빛을 받습니다. 눈가와 입가에는 표정이 지나간 자리인 가는 주름이 있고, 광대에는 살짝 다른 밝기의 톤 얼룩과 작은 점이 흩어져 있습니다. 피지는 번들번들하지 않고 광대뼈와 콧방울에만 절제된 광택으로 남습니다. 이 요소들이 하나씩 지워져 피부가 한 가지 색으로 채워지면, 해상도가 아무리 높아도 화면 속 얼굴은 사람이 아니라 플라스틱 인형처럼 읽힙니다. 그래서 이 카드의 핵심은 “더 선명하게”가 아니라 “덜 보정되게”입니다.\n\n프롬프트에서는 먼저 조명을 부드럽게 정하고, 피부의 재질을 그다음에 적습니다. 예를 들어 “soft diffused window light from the left, bare natural skin with visible fine pores, delicate peach fuzz catching the light along the cheek and jawline, subtle uneven skin tone, a few faint freckles, fine expression lines around the eyes, restrained natural sebum sheen on the cheekbones, minimal natural makeup”처럼 쓰면 모델이 얼굴을 지우지 않고 살아 있는 표면으로 그립니다. 솜털은 역광이나 측광이 있어야 보이므로, 빛이 머리카락과 턱선을 스치는 각도를 골라 주세요. 렌즈는 85mm 부근에 조리개 f/2.8 정도가 좋습니다. 너무 좁은 심도(f/1.2)는 한쪽 눈만 선명하게 남기고 피부 결을 뭉개며, 너무 강한 직사광은 모공 대신 그림자만 키웁니다. 배경은 흐린 중성 회색 벽이나 커튼처럼 조용한 색이어야 시선이 피부에 머뭅니다.\n\n실패는 네 갈래입니다. 첫째, 모공과 주름을 너무 강하게 요구해 피부가 거칠고 지친 얼굴처럼 보이는 경우 — “fine pores, healthy skin, subtle natural texture”처럼 세기를 낮추고 “weathered”나 “deep wrinkles” 같은 말은 넣지 마세요. 둘째, 문장을 넣었는데도 여전히 매끈한 경우 — 피부 지시를 프롬프트 앞쪽으로 옮기고 끝에 “no skin smoothing, no airbrushing, no plastic skin, no beauty filter”를 붙입니다. 셋째, 톤 얼룩이 여드름이나 반점처럼 지저분하게 나오는 경우 — “clean healthy skin with subtle natural variation, a few faint freckles only”로 범위를 잡아 주세요. 넷째, 영상에서 피부가 흐물거리거나 프레임마다 결이 달라지는 경우 — “consistent skin texture, steady soft lighting, no flicker”를 넣고 인물의 움직임을 작게 가져가는 편이 안전합니다.",
+      "chips": [
+        "인물 클로즈업",
+        "뷰티·화보",
+        "보정 절제"
+      ],
+      "spec": "85mm f/2.8 · 창가 확산광 · 모공·솜털 유지 · 보정 없는 피부",
+      "prompt": "natural skin texture close-up portrait, a woman in her early thirties with shoulder-length dark hair turned three-quarters toward soft diffused window light from the left, bare natural skin with visible fine pores, delicate peach fuzz catching the light along her cheek and jawline, subtle uneven skin tone, a few faint freckles and tiny moles, fine expression lines around the eyes, restrained natural sebum sheen on the cheekbones and nose bridge, minimal natural makeup, calm relaxed expression, softly blurred neutral warm-gray interior background, 85mm lens at f/2.8, natural shallow depth of field, soft highlight roll-off, fine film grain, restrained sharpness, photorealistic candid documentary photograph, no skin smoothing, no airbrushing, no plastic skin, no text, no lettering, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“skin texture”만 적으면 결을 살짝 남긴 화보풍 피부로 정리하기 쉽습니다. “raw skin texture, visible fine pores, peach fuzz, no retouching”처럼 구체적으로 쓰고 `--style raw`로 미화를 줄이세요. “peach fuzz”는 역광을 함께 적으면 효과가 잘 보이고, `--no smooth skin, airbrushed, plastic skin`으로 보정을 막을 수 있습니다. `--stylize`를 낮추면 얼굴이 덜 예뻐지는 대신 피부가 사실적으로 남습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "움직이는 인물에서는 프레임이 지날수록 피부가 매끈해지는 경향이 있어 “natural skin texture, visible pores, minimal makeup, consistent lighting, no beauty filter”를 넣는 편이 좋습니다. “flawless skin”이나 “glowing skin”은 반대로 과보정을 부르므로 피하고, 클로즈업에서는 인물의 움직임을 작게 두어 표정과 피부가 같이 흔들리지 않게 하세요."
+        },
+        {
+          "model": "Kling",
+          "note": "얼굴이 가까이 잡히면 피부가 뭉개지거나 모공이 사라지는 경우가 있습니다. “keep facial detail, natural skin texture, steady soft light, consistent skin”을 붙이고 첫 프레임을 고정 이미지로 주는 편이 안정적입니다. 고개를 크게 돌리거나 빠르게 말하는 동작은 피부 결이 흐려지니 작은 고개 끄덕임 정도로 제한해 보세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "선명도를 올리며 피부를 매끈하게 정리하거나, 반대로 과하게 날카롭게 만드는 경향이 있습니다. “gentle natural skin texture, soft light, no over-smoothing, no over-sharpening”처럼 양쪽을 함께 막고, 클립은 3~4초로 짧게 가져가세요."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/optical-texture/c-01.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "부드러운 창가 빛을 받은 어깨 길이 어두운 머리의 여성 클로즈업, 볼과 콧등에 미세한 모공과 잔털, 자연스러운 피부 톤 얼룩과 절제된 광택이 보이는 자연 피부 결 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/optical-texture/c-01-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-02",
+      "title": "35mm 필름 그레인 · 광학 입자",
+      "titleEn": "35mm Film Grain & Organic Texture",
+      "when": "디지털 노이즈가 아닌 은염 필름의 유기적 입자와 절제된 샤프니스를 더해 촬영한 사진 같은 결을 만드는 질감입니다. 장면이 너무 매끄럽고 깨끗해 CG처럼 보일 때, 시네마틱 필름 스틸이나 다큐멘터리 스냅처럼 손에 잡히는 아날로그 질감이 필요할 때 씁니다. 필름 톤이 색을 바꾸는 일이라면, 이 카드는 입자와 선예도, 즉 사진의 표면을 바꾸는 일입니다.",
+      "body": "필름 그레인은 은염 입자가 빛을 받아 만들어진 아날로그 입자입니다. 입자는 밝은 하이라이트에서는 거의 보이지 않고 중간톤과 그림자에서 뚜렷해지며, 하나하나가 딱 떨어지는 점이 아니라 살짝 뭉친 알갱이처럼 보입니다. 반면 디지털 센서의 노이즈는 어두운 곳에서 RGB 색점이 자글자글 끼는 형태라, 같은 “노이즈”라도 인상이 전혀 다릅니다. 필름에는 입자 말고도 가장자리의 절제된 선예도, 미세한 비네팅, 가끔 프레임 끝에 스치는 빛샘이 함께 있습니다. ISO 400 필름이면 입자가 은은하게 보이고, ISO 800이나 푸시 현상이면 훨씬 거칠게 드러납니다. 그래서 프롬프트에는 “film grain”만 쓰지 말고 필름 이름과 감도까지 붙이는 편이 훨씬 정확합니다.\n\n예를 들어 “shot on Kodak Portra 400 35mm film, organic silver-halide film grain clearly visible across the frame, gentle muted warm colors, slightly soft edges with restrained sharpness, subtle vignetting, natural light leak at the frame edge, analog grain structure not digital noise”처럼 적습니다. 필름 입자는 한 가지 색이 부드럽게 이어지는 면에서 가장 잘 보이므로, 흙벽·회벽·아스팔트처럼 넓은 면이 있는 장소를 고르고 간판 글자나 복잡한 무늬는 피하세요. 렌즈는 35mm, 눈높이에서 살짝 옆으로 비켜 선 구도가 어울립니다. 빛은 오후의 낮은 햇살이나 흐린 날 확산광이 좋습니다. 한 문장에 “8K, hyperdetailed, ultra sharp”를 같이 넣으면 모델은 필름 입자를 지우고 디지털 사진처럼 선명하게 그리므로, 필름 카드에서는 화질을 올리는 단어를 빼는 것이 규칙입니다.\n\n실패는 네 갈래입니다. 첫째, 입자가 자글자글한 디지털 노이즈로 나오는 경우 — “organic film grain, luminance grain, no digital noise, no chroma noise, no high-ISO noise”를 넣고 “grainy” 같은 거친 단어는 “fine grain”으로 낮추세요. 둘째, 필름을 말했는데 화면이 너무 매끈한 경우 — “Kodak Portra 400”, “35mm film”을 문장 맨 앞에 두고 “visible film grain in the midtones”를 추가합니다. 셋째, 입자가 얼굴 위에서 지저분하게 끼는 경우 — “clean skin, fine grain only, grain mostly in the background and shadows”로 범위를 조정합니다. 넷째, 영상에서 프레임마다 입자가 춤을 추거나 사라지는 경우 — “consistent fine film grain, stable texture across frames, no flicker”를 넣고, 가능하면 후반 작업에서 그레인을 한 겹 얹는 쪽이 안정적입니다.",
+      "chips": [
+        "필름 스틸",
+        "다큐 스냅",
+        "아날로그 결"
+      ],
+      "spec": "35mm · ISO 400 · 유기적 입자 · 절제된 샤프니스",
+      "prompt": "35mm film photograph, a woman in her early thirties with shoulder-length dark hair wearing a cream trench coat walking along a quiet narrow old-town lane at golden hour, shot on Kodak Portra 400, organic silver-halide film grain clearly visible across the frame, gentle muted warm colors, slightly soft edges with restrained sharpness, subtle lens vignetting, faint natural light leak at the frame edge, warm low sun raking across weathered plain stucco walls, an old bicycle leaning against the wall, unmarked blank walls with no shop signs, candid mid-step moment, eye-level, 35mm lens, natural perspective, analog grain structure not digital noise, photorealistic, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“Kodak Portra 400”과 “35mm film”을 잘 알아듣지만, 입자를 거칠게 키우거나 빈티지 필터를 세게 얹는 경향이 있습니다. “fine film grain, subtle, natural analog texture”로 세기를 낮추고 `--style raw`를 함께 쓰세요. `--no digital noise, over-sharpening, heavy vintage filter`로 노이즈와 과장을 막고, 필름 이름만 바꿔 같은 구도에서 여러 결을 비교해 보는 방법도 좋습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "영상은 압축되며 입자가 뭉개지기 쉬워 “fine film grain overlay, organic analog texture, consistent across frames, no flicker”처럼 지속성을 강조하는 편이 좋습니다. 모델이 그레인을 흉내 내지 못하면 지원하는 그레인 효과를 후반에 얹는 쪽이 더 깔끔합니다. “grainy”만 단독으로 쓰면 화면 전체가 흐릿하게 나오기 쉬우니 “subtle”을 꼭 붙이세요."
+        },
+        {
+          "model": "Kling",
+          "note": "장면이 부드럽게 움직이는 동안 입자가 중간에 사라지거나 반대로 군데군데 끼는 경우가 있습니다. “consistent fine film grain, organic texture, no digital sharpening, steady exposure”를 넣고, 첫 프레임을 필름 사진으로 고정해 두면 결이 유지되는 편입니다. 움직임이 클수록 입자가 뭉개지므로 느린 걸음이나 바람에 흔들리는 옷 정도가 잘 맞습니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "필름 그레인을 과하게 해 화질이 나쁜 저해상도 영상처럼 만들기 쉽습니다. “subtle film grain, clean image, moderate grain, no digital noise”로 세기를 낮추고, 인물 얼굴에는 “clean skin”을 따로 적어 주세요. 클립은 3~5초로 짧게 쓰는 편이 낫습니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/optical-texture/c-02.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "황금빛 오후 햇살이 비치는 낡은 돌담 골목길을 크림색 트렌치코트를 입고 걷는 여성, 벽에 기댄 자전거와 함께 은염 필름의 유기적 입자가 살짝 얹힌 35mm 필름 스냅 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/optical-texture/c-02-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-03",
+      "title": "하이라이트 롤오프 · 할레이션",
+      "titleEn": "Soft Highlight Roll-Off & Halation",
+      "when": "가장 밝은 빛이 종이처럼 날아가지 않고 부드럽게 꺾이며, 밝은 가장자리로 붉은 빛이 번지는 필름 광학 특성입니다. 역광이나 창가, 노을, 밤의 가로등처럼 화면에 밝은 광원이 들어오는 장면에서 씁니다. 디지털 센서는 밝은 곳을 순백으로 잘라 버리지만, 필름은 밝은 빛을 부드러운 계조로 눌러 담고 그 경계에 붉은 주황 빛을 남깁니다. 그 한 겹이 화면에 공기와 온도를 더합니다.",
+      "body": "하이라이트 롤오프는 필름의 특성 곡선이 밝은 쪽에서 어깨처럼 완만하게 꺾이는 현상입니다. 빛이 세게 들어와도 흰색으로 뚝 끊기지 않고 밝은 회색에서 옅은 노랑, 연한 주황으로 단계를 거치며 내려옵니다. 할레이션은 밝은 빛이 유제층을 통과해 필름 베이스와 뒤쪽에서 한 번 더 반사되며, 원래의 밝은 가장자리 주변에 붉은 주황빛 번짐을 만드는 현상입니다. 그래서 할레이션은 렌즈 앞에 안개를 낀 듯 화면 전체가 뿌옇게 되는 확산(bloom)과 다릅니다. 그림자는 맑게 남고, 가장 밝은 곳의 테두리에만 온기가 번집니다. 노을에 반투명하게 물든 머리카락 끝, 창틀의 금속 모서리, 가로등 갓 주변에서 가장 잘 보입니다.\n\n프롬프트에서는 먼저 밝은 광원을 인물 뒤에 두고, 하이라이트의 태도와 번짐의 위치를 함께 적습니다. 예를 들어 “strong warm backlight from behind her, bright highlights on her hair and shoulder rolling off softly instead of clipping, warm red-orange halation glowing around the rim-lit hair strands and the window frame, light bleeding into the shadows, diffusion filter, fine film grain”처럼 씁니다. 여기에 “face exposed correctly, natural skin tones preserved”를 꼭 붙여야 얼굴까지 하얗게 날아가는 것을 막을 수 있습니다. 렌즈는 빈티지 50mm f/1.8에 확산 필터를 끼운 느낌이 어울리고, 배경은 어두운 실내처럼 밝은 빛과 어두운 면이 맞닿는 구조여야 번짐이 눈에 보입니다. 해 질 무렵이나 해가 막 비스듬히 드는 시간이 가장 자연스럽습니다.\n\n실패는 네 갈래입니다. 첫째, 화면 전체에 뿌연 안개가 낀 것처럼 나오는 경우 — “clear shadows, halation only around the brightest highlights”로 번짐의 범위를 좁히고 “foggy”, “hazy” 같은 단어는 빼세요. 둘째, 얼굴의 하이라이트가 종이처럼 날아가 코와 이마가 사라지는 경우 — “correctly exposed face, skin tones retained, soft roll-off on the hair and window only”를 추가합니다. 셋째, 할레이션이 네온사인처럼 강해서 사이버펑크 조명이 되는 경우 — “subtle warm halation, filmic, organic, not neon”으로 세기를 낮추세요. 넷째, 영상에서 빛이 깜빡이거나 번짐이 프레임마다 커졌다 작아지는 경우 — “steady backlight, consistent exposure, stable halation”을 붙이고 카메라를 고정하는 편이 안전합니다.",
+      "chips": [
+        "역광·창가",
+        "노을·새벽",
+        "필름 광학"
+      ],
+      "spec": "역광 · 50mm f/1.8 · 확산 필터 · 붉은 주황 할레이션",
+      "prompt": "cinematic film still, a woman in her early thirties with shoulder-length dark hair in a dark knit sweater sitting beside a large cafe window at sunset, strong warm backlight from behind her, bright highlights on her hair and shoulder rolling off softly instead of clipping, luminous red-orange halation glowing and bleeding around the rim-lit hair strands and the window frame, gentle glow around the brightest window highlights, light scattering across the lens, soft natural skin tones, correctly exposed face, slightly hazy warm atmosphere, plain wooden table with a plain ceramic cup, clear glass, shot on a vintage 50mm lens at f/1.8 with a diffusion filter, fine film grain, photorealistic, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“halation”을 알아듣고 빛 번짐을 잘 만들지만, 세게 받으면 네온사인처럼 퍼지거나 화면 전체가 뿌옇게 되기 쉽습니다. “subtle warm halation, soft highlight roll-off, clear shadows”로 범위를 잡고 `--style raw`를 함께 쓰세요. “lens flare”는 없는 빛줄기를 크게 그리니 피하고, `--no blown out highlights, neon glow, foggy`로 과장을 막는 편이 좋습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "역광이 들어오면 번짐이 프레임마다 커졌다 작아지며 깜빡이는 경우가 있어 “steady backlight, consistent exposure, gentle halation, stable glow”를 넣는 편이 좋습니다. “lens flare”보다 “soft glow around bright highlights”가 안정적이고, 카메라를 고정한 짧은 클립에서 가장 잘 나옵니다."
+        },
+        {
+          "model": "Kling",
+          "note": "장면이 진행되며 하이라이트가 점점 날아가 얼굴이 하얗게 뜨는 경우가 있습니다. “preserve highlight detail, soft highlight roll-off, stable exposure, keep natural skin tones”를 붙이고 첫 프레임을 고정해 두세요. 창밖으로 지나가는 차나 사람 같은 움직임을 줄이면 노출이 덜 흔들립니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "기본적으로 장면을 밝게 끌어올리는 경향이 있어 역광 장면이 과노출로 가기 쉽습니다. “correctly exposed subject, soft glow around the highlights only, no overexposure, no HDR glow”로 범위를 좁히고, 클립을 짧게 가져가세요."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/optical-texture/c-03.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "노을 지는 큰 창가 테이블에 앉은 여성의 뒤로 따뜻한 역광이 들어와 머리카락과 어깨 하이라이트가 부드럽게 번지고, 창틀과 머리카락 가장자리에 붉은 주황 할레이션이 번지는 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/optical-texture/c-03-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-04",
+      "title": "자연 모션 블러 · 180° 셔터",
+      "titleEn": "Natural Motion Blur & 180° Shutter",
+      "when": "실제 영화 카메라의 셔터 각도처럼 짧은 노출에서 생기는 자연스러운 잔상과 운동감을 남기는 질감입니다. 걷는 사람, 돌아보는 동작, 달리는 자전거처럼 화면 안에서 무언가 움직이는 순간을 쨍하게 얼려 버리지 않고 싶을 때 씁니다. 모든 것이 선명하게 멈춰 있으면 인물이 광고판 조각처럼 보이고, 셔터가 열려 있던 시간만큼의 번짐이 있으면 그 순간이 시간 위에 놓입니다.",
+      "body": "영화 카메라는 보통 180도 셔터를 씁니다. 1초에 24장을 찍는다면 셔터가 절반인 1/48초 동안 열려 다음 장까지 이어지고, 실제로는 1/50초 안팎으로 다룹니다. 그 짧은 시간 동안 움직인 만큼 손끝과 머리카락 끝이 살짝 번지고, 그것이 화면에 속도와 무게를 만듭니다. 1/1000초처럼 아주 짧게 찍으면 모든 것이 칼처럼 서고, 반대로 1/25초나 그보다 느리면 야경의 가로등이 긴 빛줄기로 끌립니다. 카메라 무빙 볼륨에서 다룬 트래킹 샷이 카메라가 피사체와 함께 움직이는 일이라면, 이 카드는 카메라가 멈춰 선 채로 피사체의 움직임과 노출 시간이 만드는 번짐입니다. 둘은 자주 함께 쓰이지만, 정지 이미지에서는 셔터 속도를 적어 주는 쪽이 훨씬 분명하게 먹힙니다.\n\n프롬프트에서는 셔터 속도, 선명하게 남겨야 하는 곳, 번지게 둘 곳을 나눠 적습니다. 예를 들어 “captured with a 180-degree shutter at 1/50 second, natural motion blur trailing her swinging hand, hair and coat hem, subtle ghosting, the moving crowd and a passing bicycle smeared horizontally with motion blur, her face still recognizable and in sharp focus, camera steady”처럼 씁니다. 흔들리는 요소와 고정된 요소를 한 화면에 두는 것이 포인트입니다. 횡단보도의 흰 줄과 정지한 차, 빠르게 지나가는 자전거처럼 움직이는 것과 멈춰 있는 것이 나란히 있어야 블러가 속도로 읽힙니다. 렌즈는 35mm, 눈높이, 흐린 날의 부드러운 빛이 알맞습니다. 쨍한 midday 햇살에서는 셔터가 짧아져 번짐이 줄어듭니다.\n\n실패는 네 갈래입니다. 첫째, 카메라까지 흔들려 화면 전체가 무너진 경우 — “camera is steady, only moving subjects are blurred, static background stays sharp”를 맨 앞에 두고 “shaky”, “handheld shake”는 빼세요. 둘째, 얼굴까지 번져 눈과 입이 뭉개지는 경우 — “face and eyes in sharp focus, only hair tips and the swinging hand are blurred”로 범위를 한정합니다. 셋째, 블러가 방향 없이 뭉개진 경우 — “horizontal streaks in the direction of movement”처럼 방향을 적어 주세요. 넷째, 영상에서 잔상이 두 겹으로 겹치거나 불이 깜빡이는 경우 — “single exposure, natural smooth motion blur, no double image, no strobing”을 붙이고, 클립을 짧게 가져가는 편이 안정적입니다.",
+      "chips": [
+        "거리 스냅",
+        "동작·걸음",
+        "시네마 셔터"
+      ],
+      "spec": "1/50초 · 180° 셔터 · 피사체는 선명 · 배경은 번짐",
+      "prompt": "cinematic film still, a woman in her early thirties with shoulder-length dark hair and a cream trench coat walking briskly across a busy city crosswalk, captured with a 180-degree shutter at 1/50 second, natural motion blur trailing her swinging hand, hair and coat hem, subtle ghosting on the moving crowd and a passing bicycle, background pedestrians and traffic smeared horizontally with motion blur, her face still recognizable and in sharp focus at the center, camera steady, overcast soft daylight, 35mm lens, eye-level, cinematic photorealistic documentary street photography, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“motion blur”만 적으면 인물까지 함께 번져 얼굴이 사라지기 쉽습니다. “background motion blur, subject in sharp focus, only the moving edges blurred, 1/50 second shutter”처럼 나눠 쓰고 `--style raw`로 과장을 줄이세요. 배경에 횡단보도 줄이나 차량처럼 반복되는 구조를 두면 번짐이 속도로 읽힙니다. `--no blurry face, full frame blur`를 함께 쓰면 편합니다."
+        },
+        {
+          "model": "Runway",
+          "note": "움직이는 장면에서는 블러가 자연스럽게 생기므로 “natural shutter motion blur, 180-degree shutter, steady camera, sharp face”를 넣고 “shake”, “handheld” 같은 단어는 피하세요. 배경 사람들의 움직임이 너무 어지러우면 “moderate motion blur”로 세기를 낮추고, 클립을 짧게 끊어 쓰는 편이 좋습니다."
+        },
+        {
+          "model": "Kling",
+          "note": "빠른 동작에서 잔상이 두 겹으로 겹치거나 얼굴이 흐려지는 경우가 있습니다. “clean single-exposure motion blur, no double image, steady camera, face stays sharp”를 붙이고, 첫 프레임을 고정 이미지로 주면 블러의 시작점이 잡힙니다. 걷기보다 살짝 빠른 보행 정도가 안정적입니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "모션 블러를 강하게 요구하면 화면이 뭉개지거나 반대로 깜빡이는 듯한 스트로브가 생길 수 있습니다. “moderate natural motion blur, sharp face, smooth, no strobing”으로 세기를 맞추고, 피사체가 화면 중앙을 크게 벗어나지 않는 구도가 잘 맞습니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/optical-texture/c-04.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "신호등 앞 횡단보도를 크림색 트렌치코트를 입고 성큼 건너는 여성, 얼굴은 또렷한데 흔들리는 손과 자전거, 행인과 차량이 자연스럽게 옆으로 번진 1/50초 모션 블러 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/optical-texture/c-04-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-05",
+      "title": "실내 자연광 폴오프 · 거리의 그림자",
+      "titleEn": "Natural Light Fall-Off & Inverse-Square Shadow",
+      "when": "광원에서 멀어질수록 빛이 급격히 약해지는 감쇠와 벽·바닥에 튕긴 반사광을 그려 내는 질감입니다. 창가나 문가처럼 한쪽에서만 자연광이 들어오는 실내를 찍을 때 씁니다. 모든 면이 고르게 밝은 사진은 조명을 세게 켠 전시장처럼 보이고, 창에서 멀어질수록 어둠이 짙어지고 구석에 바닥 반사광이 남아 있는 사진은 공간의 크기와 시간을 함께 느끼게 합니다.",
+      "body": "빛의 세기는 거리의 제곱에 반비례해 줄어듭니다. 창에서 1미터 떨어진 곳보다 2미터 떨어진 곳은 빛이 4분의 1로 줄고, 3미터면 9분의 1이 됩니다. 그래서 창가 실내는 창 바로 옆이 가장 밝고 벽 모서리와 방 안쪽으로 갈수록 빠르게 어두워집니다. 하지만 현실의 실내는 칠흑이 아닙니다. 창가의 밝은 빛이 반대편 흰 벽과 나무 바닥에 튕겨 나와 그림자 속을 부드럽게 채우는데, 이 반사광은 바닥이 나무면 따뜻하게, 벽이 회색이면 차갑게 번집니다. 여기에 창틀의 그림자가 바닥에 비스듬히 떨어지고, 빛줄기 안에는 먼지가 떠다닙니다. 이런 감쇠의 기울기와 반사광의 색이 공간의 재질과 깊이를 말해 줍니다.\n\n프롬프트에서는 창의 위치, 빛이 떨어지는 방향, 어두워지는 쪽, 반사광의 출처를 차례로 적습니다. 예를 들어 “soft natural daylight from a tall window on the left, light falls off rapidly into deep shadow toward the back of the room, clear inverse-square fall-off gradient across the wall and wooden floor, gentle bounced light from the pale wall and floorboards filling the shadows, visible dust motes in the light beam, soft window-frame shadow on the floor, deep but detailed shadows”처럼 씁니다. 인물은 창가 가까이, 밝은 면과 어두운 면이 함께 닿는 자리에 앉히고, 방 안쪽에는 책장이나 식물처럼 어둠 속에서도 형태가 읽히는 물건을 두면 깊이가 살아납니다. 렌즈는 35mm, 조리개 f/2.8, 눈높이. 해가 맑게 드는 오전이나 오후 이른 시간이 가장 선명한 감쇠를 만듭니다.\n\n실패는 네 갈래입니다. 첫째, 방 전체가 고르게 밝게 나와 스튜디오 조명처럼 보이는 경우 — “strong light fall-off, dark shadowed back wall, bright only near the window, single window light source”를 앞쪽에 두고 “evenly lit”, “bright airy”, “softbox”는 빼세요. 둘째, 그림자가 까맣게 뭉개져 아무것도 안 보이는 경우 — “deep shadows with retained detail, soft bounced fill light from the floor”를 붙입니다. 셋째, 창밖이 하얗게 날아가 유리만 하얀 사각형이 되는 경우 — “window exterior visible, soft highlight roll-off”를 더하고, 노출은 방 안 인물 기준으로 잡습니다. 넷째, 영상에서 밝기가 물결처럼 들쭉날쭉하거나 카메라가 움직일 때 방이 갑자기 환해지는 경우 — “steady natural light, consistent exposure, fixed window light, no auto exposure shift”를 넣는 편이 좋습니다.",
+      "chips": [
+        "창가 실내",
+        "빛의 감쇠",
+        "반사광"
+      ],
+      "spec": "왼쪽 창 자연광 · 35mm f/2.8 · 급격한 감쇠 · 바닥 반사광",
+      "prompt": "interior photograph of a quiet living room, a woman in her early thirties with shoulder-length dark hair in a cream knit sweater sitting in a wooden chair reading a plain-covered book near a tall window on the left, soft natural daylight from the window falling off rapidly into deep shadow toward the back of the room, clear inverse-square light fall-off gradient across the wall and wooden floor, gentle bounced light from the pale wall and floorboards filling the shadows, visible dust motes floating in the light beam, soft window-frame shadow on the floor, deep but detailed shadows, 35mm lens at f/2.8, eye-level, cinematic photorealistic film still, fine film grain, no text, no lettering, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "기본 설정이 밝고 고른 실내를 그리는 쪽이라 “bright room, airy, well lit”을 적으면 감쇠가 사라집니다. “single window light source, dramatic light fall-off, dark shadowed back wall, deep but detailed shadows”를 넣고 `--style raw`로 명암을 살리세요. 어두운 쪽에 어떤 물건이 있는지 함께 적어야 그림자 속이 검은 덩어리로 남지 않습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "카메라가 움직이거나 인물이 지나가면 노출이 자동으로 따라가 듯 밝아졌다 어두워졌다 하는 경향이 있습니다. “steady natural window light, consistent exposure, no auto brightness shift, fixed shadows”를 넣고 카메라를 고정한 짧은 클립으로 가세요. “HDR”이나 “well-lit”은 피하는 편이 좋습니다."
+        },
+        {
+          "model": "Kling",
+          "note": "시간이 지나며 그림자 속이 점점 밝아져 감쇠가 사라지는 경우가 있습니다. “stable lighting, deep shadows remain dark, exposure locked, single light source from the window”를 붙이고 첫 프레임을 고정해 두세요. 창밖을 지나가는 차나 사람은 노출을 흔들 수 있으니 조용한 배경이 잘 맞습니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "장면을 환하게 정리하려는 경향이 있어 반사광이 과해지고 입체감이 납작해지기 쉽습니다. “natural light fall-off, deep shadows, no fill light, no HDR, single window light”로 제한하고, 먼지와 창틀 그림자 같은 작은 디테일을 곁들이면 공간이 다시 깊어집니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/optical-texture/c-05.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "왼쪽 큰 창에서 들어온 자연광이 방 안쪽으로 갈수록 급격히 어두워지는 거실에서, 크림색 니트를 입은 여성이 나무 의자에 앉아 책을 읽고 창틀 그림자와 바닥 반사광이 남은 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/optical-texture/c-05-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-06",
+      "title": "물체의 무게감 · 지연되는 움직임",
+      "titleEn": "Physical Weight & Follow-Through",
+      "when": "걸음의 무게 중심 이동과 한 박자 늦게 따라오는 머리카락·옷자락을 그려 물리적 설득력을 주는 질감입니다. 인물이 걷거나 돌아서고 바람이 부는 장면에서 몸과 옷, 머리카락이 같은 순간에 멈추지 않게 만들 때 씁니다. 중심이 앞으로 실리고 뒤꿈치가 들리며, 긴 코트 자락과 스카프 끝, 머리카락 끝이 살짝 늦게 따라오는 디테일이 쌓이면 화면 속 사람이 무게를 가진 몸으로 읽힙니다.",
+      "body": "사람이 걸을 때 몸은 하나의 덩어리로 평평하게 움직이지 않습니다. 앞발로 중심이 옮겨 가며 체중이 그쪽에 실리고, 뒷발의 뒤꿈치가 들리며 발끝으로 밀어 냅니다. 동시에 긴 코트 자락과 스카프 끝, 머리카락 끝은 몸이 이미 간 방향을 한 박자 늦게 따라옵니다. 애니메이션에서는 이를 후속 동작(follow-through)과 겹치는 동작(overlapping action)이라고 부릅니다. 관성 때문입니다. 바람이 불면 가벼운 머리카락이 먼저 들리고 무거운 코트 자락은 조금 늦게 손목이나 어깨를 축으로 휘며, 멈추는 순간에는 다시 한 번 살짝 돌아옵니다. 사진에서 이 디테일은 1/125초 정도의 짧은 노출로 몸통은 멈춰 세우되 끝부분에만 약한 번짐을 남길 때 가장 설득력 있습니다. 무게는 화면 속 물체가 중력과 관성에 복종한다는 신호이고, 그 신호가 없으면 사람은 배경 위에 붙인 그림처럼 보입니다.\n\n프롬프트에서는 자세, 무게가 어디에 실려 있는지, 무엇이 늦게 따라오는지를 나눠 적습니다. 예를 들어 “caught mid-stride, weight shifting over the front foot, the heel of the back foot lifting, long coat hem, scarf tails and the ends of her hair trailing a beat behind her movement, fabric swinging in follow-through, slight motion blur on the trailing edges, frozen at 1/125 second”처럼 씁니다. 시선은 옆모습이 가장 읽기 좋고, 배경은 콘크리트 벽처럼 단순하고 무늬 없는 면이 좋습니다. 50mm 렌즈에 얕은 심도, 부드러운 오후 빛이면 자락의 움직임과 천의 주름이 함께 살아납니다. 정면 걸음보다 옆모습이나 살짝 비스듬한 각도가 무게 중심의 이동을 보여 주기에 유리합니다.\n\n실패는 네 갈래입니다. 첫째, 걸으라는 말을 넣었는데 미끄러지듯 서 있는 자세로 나오는 경우 — “mid-stride, one foot lifted off the ground, weight on the front foot, natural walking posture, heel of the back foot raised”처럼 발의 상태까지 적어 주세요. 둘째, 옷과 머리카락이 몸과 한 덩어리로 굳어 버린 경우 — “coat hem lagging behind, scarf trailing, hair ends lifted by momentum”을 추가합니다. 셋째, 옷자락이 바람에 찢어지듯 과하게 날리는 경우 — “gentle follow-through, subtle natural motion, light breeze”로 세기를 낮추세요. 넷째, 영상에서 발이 지면 위를 미끄러지거나 코트가 몸을 뚫고 지나가는 경우 — “planted feet, natural footstep contact, consistent coat, correct walking speed”를 넣고 동작을 너무 빠르지 않게 가져가세요.",
+      "chips": [
+        "걸음·이동",
+        "의상·소품",
+        "물리적 설득력"
+      ],
+      "spec": "측면 보행 · 50mm f/2 · 1/125초 · 자락은 한 박자 늦게",
+      "prompt": "cinematic film still, side view of a woman in her early thirties with shoulder-length dark hair in a cream trench coat and dark scarf caught mid-stride walking past a plain unmarked concrete wall in soft afternoon light, weight shifting over her front foot with the heel of the back foot lifting, long coat hem, scarf tails and the ends of her hair trailing a beat behind her movement with slight natural motion blur on the trailing edges, fabric swinging in follow-through, subtle movement in the loose folds of the coat, frozen at 1/125 second, candid documentary moment, 50mm lens, shallow depth of field, fine film grain, photorealistic, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "정지 이미지에서는 인물을 곧게 세워 두기 쉬워, “walking, mid-stride, one foot lifted, side profile”처럼 자세를 분명히 적고 “coat hem flaring behind, scarf trailing, hair ends lifted”로 늦게 따라오는 요소를 붙이세요. `--style raw`로 과한 스타일화를 줄이고, 배경은 무늬 없는 벽으로 지정하면 옷자락의 움직임이 잘 읽힙니다."
+        },
+        {
+          "model": "Runway",
+          "note": "걷는 동작 자체는 잘 만들지만 “slow motion”이나 “run”을 쓰면 자락이 과하게 날리거나 발이 미끄러질 수 있습니다. “walking at a natural pace, coat and hair moving with the body, slight delay in the fabric, steady side follow, planted feet”처럼 속도와 접지를 함께 적고, 카메라도 같은 보행 속도로 옆에서 따라가는 짧은 클립이 안정적입니다."
+        },
+        {
+          "model": "Kling",
+          "note": "보행 중 발이 미끄러지거나 코트 자락이 다리에 걸려 깨지는 경우가 있습니다. “natural walking cycle, planted feet, consistent coat, no clipping, smooth follow-through”를 넣고 첫 프레임을 고정 이미지로 주세요. 한 번에 여러 걸음을 요구하지 말고 두세 걸음 분량의 짧은 클립으로 나누는 편이 좋습니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "옷과 머리카락을 크게 흔드는 경향이 있어 바람에 날리는 배너처럼 보일 수 있습니다. “gentle natural motion, subtle follow-through, coat hem trailing slightly, light breeze”로 세기를 낮추고, 얼굴과 발이 화면 밖으로 나가지 않게 구도를 여유 있게 잡아 주세요."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/optical-texture/c-06.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "회색 콘크리트 벽 앞을 크림색 트렌치코트와 검은 스카프를 두르고 옆모습으로 성큼 걷는 여성, 뒤꿈치가 들리고 코트 자락과 스카프 끝이 한 박자 늦게 뒤로 끌리는 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/optical-texture/c-06-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    }
+  ]
+}
