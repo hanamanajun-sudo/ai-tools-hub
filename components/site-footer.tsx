@@ -4,6 +4,7 @@ import { ATLAS_COUNT } from "@/lib/generated/atlas-count";
 
 const NAV_LINKS = [
   ...(ATLAS_COUNT > 0 ? [{ href: "/atlas", label: "도감" }] : []),
+  { href: "/voice", label: "AI 음성 비교" },
   { href: "/made", label: "작품" },
   { href: "/posts", label: "글" },
 ];

@@ -53,7 +53,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           ...atlasVolumes.map((v) => ({ url: `${BASE_URL}/atlas/${v.slug}`, lastModified: new Date(v.updatedAt) })),
         ];
 
-  const staticPaths =["", "/posts", "/about", "/contact", "/privacy", "/story", "/made", "/guides/line-sticker-size"];
+  const staticPaths =["", "/posts", "/about", "/contact", "/privacy", "/story", "/made", "/guides/line-sticker-size", "/voice"];
   const staticPages: MetadataRoute.Sitemap = staticPaths.map((path) => ({
     url: `${BASE_URL}${path}`,
   }));
