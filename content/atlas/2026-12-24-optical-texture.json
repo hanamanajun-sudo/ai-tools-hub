@@ -3,17 +3,17 @@
   "slug": "optical-texture",
   "category": "look",
   "volume": 6,
-  "title": "실사 질감 6가지 — 화질이 아니라 촬영한 흔적이 실사를 만든다",
-  "subtitle": "8K도 시네마틱도 실사를 만들지 못합니다. 프롬프트에 그대로 넣는 촬영의 흔적 여섯 가지.",
-  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 실사 질감 여섯 가지. 자연 피부 결과 솜털, 35mm 필름 그레인, 하이라이트 롤오프와 할레이션, 180도 셔터의 자연 모션 블러, 실내 자연광 폴오프, 물체의 무게감과 후속 동작을 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "AI가 만든 그림이 실사 사진과 갈라지는 지점은 해상도가 아닙니다. 피부는 너무 매끈하고, 하이라이트는 종이처럼 하얗게 날아가고, 먼지는 공중에 떠 있지 않으며, 옷자락은 몸과 같은 순간에 멈춥니다. 실제 카메라로 찍은 사진에는 렌즈를 통과한 빛과 필름에 남은 입자, 셔터가 열려 있던 짧은 시간, 그리고 중력에 따라 조금 늦게 따라오는 물체의 흔적이 함께 담겨 있습니다. 8K니 시네마틱이니 하는 화질 단어로는 이 흔적을 채울 수 없습니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙을 다뤘다면, 이 볼륨은 그 위에 얹히는 재질과 광학의 미세한 결을 다룹니다. 이 볼륨의 이미지 여섯 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었습니다. 자연 피부 결, 35mm 필름 그레인, 하이라이트 롤오프와 할레이션, 180도 셔터의 자연 모션 블러, 실내 자연광 폴오프, 물체의 무게감과 후속 동작까지 여섯 가지는 각각 피부, 표면, 빛, 시간, 공간, 몸이라는 서로 다른 층에서 “카메라로 촬영한 흔적”을 만듭니다. 하나하나는 눈에 잘 띄지 않을 만큼 작지만, 이 작은 결이 쌓여야 화면이 생성된 그림이 아니라 누군가 그 순간에 카메라를 들고 찍은 사진처럼 읽힙니다. 각 카드에는 질감이 보이는 생성 이미지, 언제 이 질감을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 질감은 모델과 버전에 따라 결과가 크게 달라지니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 세기를 고쳐 쓰는 편이 낫습니다.",
+  "title": "실사 질감 7가지 — 화질이 아니라 촬영한 흔적이 실사를 만든다",
+  "subtitle": "8K도 시네마틱도 실사를 만들지 못합니다. 프롬프트에 그대로 넣는 촬영의 흔적 일곱 가지.",
+  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 실사 질감 일곱 가지. 자연 피부 결, 35mm 필름 그레인, 하이라이트 롤오프, 180도 셔터 모션 블러, 자연광 폴오프, 물체의 무게감, 아나모픽 렌즈 플레어를 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "AI가 만든 그림이 실사 사진과 갈라지는 지점은 해상도가 아닙니다. 피부는 너무 매끈하고, 하이라이트는 종이처럼 하얗게 날아가고, 먼지는 공중에 떠 있지 않으며, 옷자락은 몸과 같은 순간에 멈춥니다. 실제 카메라로 찍은 사진에는 렌즈를 통과한 빛과 필름에 남은 입자, 셔터가 열려 있던 짧은 시간, 그리고 중력에 따라 조금 늦게 따라오는 물체의 흔적이 함께 담겨 있습니다. 8K니 시네마틱이니 하는 화질 단어로는 이 흔적을 채울 수 없습니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙을 다뤘다면, 이 볼륨은 그 위에 얹히는 재질과 광학의 미세한 결을 다룹니다. 이 볼륨의 이미지 일곱 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었습니다. 자연 피부 결, 35mm 필름 그레인, 하이라이트 롤오프와 할레이션, 180도 셔터의 자연 모션 블러, 실내 자연광 폴오프, 물체의 무게감과 후속 동작, 아나모픽 렌즈 플레어의 수평 빛줄기와 타원 보케까지 일곱 가지는 각각 피부, 표면, 빛, 시간, 공간, 몸, 렌즈라는 서로 다른 층에서 “카메라로 촬영한 흔적”을 만듭니다. 하나하나는 눈에 잘 띄지 않을 만큼 작지만, 이 작은 결이 쌓여야 화면이 생성된 그림이 아니라 누군가 그 순간에 카메라를 들고 찍은 사진처럼 읽힙니다. 각 카드에는 질감이 보이는 생성 이미지, 언제 이 질감을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 질감은 모델과 버전에 따라 결과가 크게 달라지니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 세기를 고쳐 쓰는 편이 낫습니다.",
   "howToUse": [
     "화질을 올리는 단어 대신 질감을 만드는 단어를 씁니다. “8K”, “ultra detailed”, “hyperrealistic”은 과한 샤프니스와 플라스틱 피부를 부르기 쉽습니다. 대신 “visible pores”, “fine film grain”, “soft highlight roll-off”, “restrained sharpness”처럼 무엇이 어떻게 보여야 하는지 적으세요.",
     "카메라의 조건을 함께 적습니다. 렌즈 화각과 조리개(85mm f/2.8, 35mm f/2), 피사체와의 거리, 셔터 속도(1/50 second, 180-degree shutter)를 적어 두면 모델이 그 조건에서 나올 법한 흔적을 고릅니다. 끝에 “no skin smoothing, no over-sharpening, no HDR look” 같은 금지 문장을 붙이면 과보정이 줄어듭니다.",
     "흔적은 한 장면에 두세 개까지만 넣습니다. 그레인·할레이션·모션 블러를 한꺼번에 강하게 요구하면 결과가 뿌옇거나 지저분해집니다. 카드마다 적어 둔 질감 하나를 중심에 두고, 나머지는 “subtle”, “natural”로 세기를 낮춰 곁들이세요. 카드의 팁은 직접 돌려 확인한 기록이 아니라 알려진 경향을 정리한 것입니다."
   ],
   "publishedAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/optical-texture/og.jpg",
@@ -312,6 +312,55 @@
       },
       "thumb": {
         "src": "/images/atlas/optical-texture/c-06-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-07",
+      "title": "아나모픽 렌즈 플레어 · 수평 빛줄기와 타원 보케",
+      "titleEn": "Anamorphic Lens Flare & Oval Bokeh",
+      "when": "밝은 점광원이 좌우로 길게 늘어난 푸른 빛줄기와 타원형 보케로 번지는 아나모픽 렌즈 고유의 광학 결입니다. 야간 도시의 가로등, 창문 불빛, 촛불처럼 화면 뒤쪽에 작은 광원이 여러 개 놓이는 장면에서 씁니다. 모든 빛이 동그란 보케로만 퍼지면 사진이 어디서나 본 듯 평범해지는데, 가로로 길게 늘어선 한 줄기 푸른 빛이 배경에 깔리면 화면이 곧바로 시네마 스크린의 프레임처럼 읽힙니다. 앞선 카드의 필름 할레이션과 헷갈리기 쉬우니, 빛이 번지는 방향과 색을 이 카드 안에서 나누어 두었습니다.",
+      "body": "아나모픽 렌즈는 원래 4:3 필름에 2.39:1 와이드스크린을 담으려고 만든 렌즈입니다. 앞쪽 원통형 요소가 화면을 가로로 압축해 담고 나중에 다시 펼쳐 보여 주는 구조라서, 점처럼 밝은 광원이 좌우로 길게 늘어난 가는 수평 빛줄기가 됩니다. 이 빛줄기는 보통 렌즈 코팅 때문에 푸른 청록빛을 띠고, 초점이 맞지 않는 배경의 불빛은 동그란 원이 아니라 가로로 긴 타원형 보케로 맺힙니다. 화면 가장자리는 살짝 휘고(배럴 왜곡) 중심보다 힘이 빠지며, 모서리는 미세하게 어두워집니다. 낮에도 해를 등지고 찍으면 가로등 대신 태양에서 짧은 푸른 줄기가 스치듯 생깁니다.\n\nc-03의 필름 할레이션과는 재료부터 다릅니다. 할레이션은 필름 유제층 안에서 붉은 주황빛이 밝은 곳의 테두리 둘레로 둥글게 번지는 현상이고, 아나모픽 플레어는 렌즈 유리 안에서 푸른 빛이 광원 높이 그대로 좌우로 곧게 뻗는 현상입니다. 하나는 화면의 가장 밝은 곳을 감싸는 온기이고, 다른 하나는 화면을 가로지르는 한 줄의 선입니다. 둘 다 빛의 번짐이지만 색도 모양도 다르므로 한 장면에 둘을 똑같이 강하게 겹치지는 마세요. 어느 한쪽을 주인공으로 두고 다른 쪽은 “subtle”로 눕혀 두는 편이 훨씬 정돈돼 보입니다.\n\n프롬프트에서는 먼저 배경에 작은 광원 여러 개를 두고, 렌즈의 종류와 빛줄기의 생김새를 적습니다. 예를 들어 “shot on a vintage 2x anamorphic cinema lens, thin horizontal blue-cyan lens flare streaks stretching across the frame from the row of streetlamps, elongated oval bokeh, subtle barrel distortion, soft vignetting at the corners, wet asphalt reflecting stretched lines of warm light, flare stays in the background and never crosses the face, face correctly exposed with natural warm skin tones, sharp focus on her eyes”처럼 씁니다. 빛줄기는 배경의 광원 높이에서 화면 좌우 끝까지 뻗되 인물의 얼굴을 가로지르지 않게 해 주세요. 배경이 어두울수록 푸른 빛줄기가 또렷하게 보이므로, 비 온 뒤 젖은 밤거리나 가로등이 줄지어 선 다리 위처럼 밝은 점과 어두운 면이 함께 있는 장소가 좋습니다. 광원은 두세 개가 적당하고, 그보다 많으면 빛줄기가 겹쳐 화면이 시끄러워집니다. 광원은 인물 뒤쪽에 두고, 초점은 인물의 눈에 맞추고 조리개는 T2~T2.8 부근으로 열어 타원 보케를 살립니다. 차가운 푸른 빛은 렌즈의 빛줄기에만 남기고, 피부에는 가로등의 따뜻한 빛이 닿게 적는 것이 핵심입니다.\n\n실패는 네 갈래입니다. 첫째, 빛줄기가 너무 굵고 환해 광선검처럼 번지는 경우 — “subtle anamorphic flare, thin horizontal blue streak, natural lens flare”로 세기를 낮추고 “laser beam, light sword, heavy glow” 같은 단어는 빼세요. 둘째, 아나모픽을 적었는데도 보케가 전부 동그랗게 나오는 경우 — “2x anamorphic lens, oval bokeh, horizontally stretched bokeh highlights”를 프롬프트 앞쪽에 두고, 배경에 가로등·창문·전조등 같은 작은 불빛을 여러 개 지정합니다. 셋째, 푸른 빛줄기가 얼굴 위를 지나 피부가 파랗게 씻기는 경우 — “flare streaks only in the background, not over the face, correctly exposed natural skin tones”를 넣고, 피부는 따뜻한 등불 빛으로 남깁니다. 넷째, 영상에서 빛줄기가 깜빡이거나 길이가 제멋대로 늘었다 줄었다 하는 경우 — “steady consistent anamorphic flare, locked exposure, stable blue streak, no flicker”를 붙이고 카메라를 고정하거나 아주 느리게 움직입니다.",
+      "chips": [
+        "야간 도시",
+        "아나모픽 렌즈",
+        "타원 보케"
+      ],
+      "spec": "2x 아나모픽 50mm T2.0 · 야간 도시 · 수평 청록 빛줄기 · 타원 보케",
+      "prompt": "cinematic anamorphic film still, a woman in her early thirties with shoulder-length dark hair wearing a dark wool coat standing on a rain-wet empty city street at night after rain, looking slightly off camera, warm street lamps receding in a row behind her, shot on a vintage 2x anamorphic cinema lens, brilliant horizontal blue-cyan lens flare streaking across the frame from the streetlights, elongated oval bokeh, gentle horizontal flare streak near the top of the frame, subtle barrel distortion, soft natural vignetting at the corners, wet asphalt reflecting stretched lines of warm light, face correctly exposed with natural skin tones, sharp focus on her eyes, shallow depth of field, fine film grain, restrained sharpness, photorealistic candid film still, no text, no lettering, no signage, no neon signs, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“anamorphic lens flare”, “2x anamorphic”, “oval bokeh”를 잘 알아듣지만, 빛줄기를 과하게 키워 화면을 가로지르는 커다란 푸른 광선으로 그리기 쉽습니다. “subtle anamorphic flare, thin horizontal blue streak in the background”로 세기를 낮추고 `--style raw`를 함께 쓰세요. `--ar 21:9`처럼 와이드 비율을 주면 빛줄기와 타원 보케가 훨씬 자연스럽게 읽히고, `--no lens flare over face, excessive flare, sci-fi glow`로 과장을 막을 수 있습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "영상에서는 빛줄기가 프레임마다 생겼다 사라지거나 길이가 흔들리는 경우가 있어 “consistent anamorphic lens flare, steady horizontal blue streak, oval bokeh, locked exposure, no flicker”를 넣는 편이 좋습니다. 카메라를 고정한 짧은 클립이나 아주 느린 패닝에서 가장 안정적이고, “neon”이나 “cyberpunk” 같은 단어는 푸른 빛을 화면 전체로 번지게 하니 피하세요."
+        },
+        {
+          "model": "Kling",
+          "note": "장면이 진행되며 빛줄기가 점점 굵어지거나 배경에서 인물 앞으로 밀려오는 경우가 있습니다. “fixed anamorphic flare in the background, constant streak intensity, stable exposure, flare never crosses the face”를 붙이고 첫 프레임을 고정 이미지로 주세요. 인물의 움직임은 작게, 배경의 가로등은 크게 흔들리지 않는 상태가 안정적입니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "장면을 화려하게 꾸미려는 경향이 있어 플레어가 네온사인처럼 화면을 덮거나 사이버펑크 조명으로 번지기 쉽습니다. “subtle natural anamorphic flare, warm street lamps, restrained blue streak, no neon signs, no sci-fi glow”로 범위를 좁히고, 클립은 3~4초로 짧게 쓰세요."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/optical-texture/c-07.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "비 온 뒤 젖은 야간 도시 거리, 어두운 울 코트를 입은 어깨 길이 머리의 여성이 서 있고 뒤편 가로등에서 푸른 청록 아나모픽 렌즈 플레어가 화면 좌우로 길게 뻗으며 타원형 보케가 흩어진 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/optical-texture/c-07-thumb.webp",
         "width": 640,
         "height": 360
       },
