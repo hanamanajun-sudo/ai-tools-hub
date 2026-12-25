@@ -1,0 +1,18 @@
+# ktoolu
+
+직접 만들어 운영하는 웹 도구·앱과, 만들면서 실제로 써본 AI 도구의 기록을 담은 사이트입니다.
+
+## 대표 페이지
+- [홈](https://ktoolu.com): 최신 글과 도구 입구
+- [ktoolu란?](https://ktoolu.com/about): 사이트 소개와 운영 방향
+- [글](https://ktoolu.com/posts): 직접 만든 것과 써본 AI 도구 기록
+- [프롬프트 도감](https://ktoolu.com/atlas): AI 영상·이미지용 촬영 프롬프트 도감
+- [구도·앵글 프롬프트 도감](https://ktoolu.com/atlas/c/angle): 카메라 위치와 화각 프롬프트
+- [조명·색감 프롬프트 도감](https://ktoolu.com/atlas/c/lighting): 빛과 색을 만드는 프롬프트
+- [카메라 무빙 프롬프트 도감](https://ktoolu.com/atlas/c/move): 영상의 카메라 움직임 프롬프트
+- [화풍 프롬프트 도감](https://ktoolu.com/atlas/c/look): 시네마틱·필름 그레인 등 질감 프롬프트
+- [LINE 스티커(스탬프) 규격 총정리](https://ktoolu.com/guides/line-sticker-size): LINE 크리에이터스 마켓 스티커 제출 규격
+- [ktoolu가 직접 만든 것](https://ktoolu.com/made): 직접 만들어 운영하는 웹 도구·앱 모음
+
+## 소개
+직접 만들어 운영하는 웹 도구·앱과, 만들면서 실제로 써본 AI 도구의 기록을 남기는 사이트입니다. AI 영상·이미지를 만들 때 바로 쓰는 사진·촬영 프롬프트를 주제별로 모은 '프롬프트 도감'과 실전 가이드·개발 기록 글을 제공합니다.
