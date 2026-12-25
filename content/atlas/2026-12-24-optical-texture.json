@@ -3,17 +3,17 @@
   "slug": "optical-texture",
   "category": "look",
   "volume": 6,
-  "title": "실사 질감 7가지 — 화질이 아니라 촬영한 흔적이 실사를 만든다",
-  "subtitle": "8K도 시네마틱도 실사를 만들지 못합니다. 프롬프트에 그대로 넣는 촬영의 흔적 일곱 가지.",
-  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 실사 질감 일곱 가지. 자연 피부 결, 35mm 필름 그레인, 하이라이트 롤오프, 180도 셔터 모션 블러, 자연광 폴오프, 물체의 무게감, 아나모픽 렌즈 플레어를 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "AI가 만든 그림이 실사 사진과 갈라지는 지점은 해상도가 아닙니다. 피부는 너무 매끈하고, 하이라이트는 종이처럼 하얗게 날아가고, 먼지는 공중에 떠 있지 않으며, 옷자락은 몸과 같은 순간에 멈춥니다. 실제 카메라로 찍은 사진에는 렌즈를 통과한 빛과 필름에 남은 입자, 셔터가 열려 있던 짧은 시간, 그리고 중력에 따라 조금 늦게 따라오는 물체의 흔적이 함께 담겨 있습니다. 8K니 시네마틱이니 하는 화질 단어로는 이 흔적을 채울 수 없습니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙을 다뤘다면, 이 볼륨은 그 위에 얹히는 재질과 광학의 미세한 결을 다룹니다. 이 볼륨의 이미지 일곱 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었습니다. 자연 피부 결, 35mm 필름 그레인, 하이라이트 롤오프와 할레이션, 180도 셔터의 자연 모션 블러, 실내 자연광 폴오프, 물체의 무게감과 후속 동작, 아나모픽 렌즈 플레어의 수평 빛줄기와 타원 보케까지 일곱 가지는 각각 피부, 표면, 빛, 시간, 공간, 몸, 렌즈라는 서로 다른 층에서 “카메라로 촬영한 흔적”을 만듭니다. 하나하나는 눈에 잘 띄지 않을 만큼 작지만, 이 작은 결이 쌓여야 화면이 생성된 그림이 아니라 누군가 그 순간에 카메라를 들고 찍은 사진처럼 읽힙니다. 각 카드에는 질감이 보이는 생성 이미지, 언제 이 질감을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 질감은 모델과 버전에 따라 결과가 크게 달라지니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 세기를 고쳐 쓰는 편이 낫습니다.",
+  "title": "실사 질감 8가지 — 화질이 아니라 촬영한 흔적이 실사를 만든다",
+  "subtitle": "8K도 시네마틱도 실사를 만들지 못합니다. 프롬프트에 그대로 넣는 촬영의 흔적 여덟 가지.",
+  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 실사 질감 여덟 가지. 자연 피부 결, 35mm 필름 그레인, 하이라이트 롤오프, 180도 셔터 모션 블러, 자연광 폴오프, 물체의 무게감, 아나모픽 렌즈 플레어, 대기 헤이즈와 부유 먼지를 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "AI가 만든 그림이 실사 사진과 갈라지는 지점은 해상도가 아닙니다. 피부는 너무 매끈하고, 하이라이트는 종이처럼 하얗게 날아가고, 먼지는 공중에 떠 있지 않으며, 옷자락은 몸과 같은 순간에 멈춥니다. 실제 카메라로 찍은 사진에는 렌즈를 통과한 빛과 필름에 남은 입자, 셔터가 열려 있던 짧은 시간, 그리고 중력에 따라 조금 늦게 따라오는 물체의 흔적이 함께 담겨 있습니다. 8K니 시네마틱이니 하는 화질 단어로는 이 흔적을 채울 수 없습니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙을 다뤘다면, 이 볼륨은 그 위에 얹히는 재질과 광학의 미세한 결을 다룹니다. 이 볼륨의 이미지 여덟 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었습니다. 자연 피부 결, 35mm 필름 그레인, 하이라이트 롤오프와 할레이션, 180도 셔터의 자연 모션 블러, 실내 자연광 폴오프, 물체의 무게감과 후속 동작, 아나모픽 렌즈 플레어의 수평 빛줄기와 타원 보케, 대기 헤이즈와 빛줄기 속 먼지 입자까지 여덟 가지는 각각 피부, 표면, 빛, 시간, 공간, 몸, 렌즈, 공기라는 서로 다른 층에서 “카메라로 촬영한 흔적”을 만듭니다. 하나하나는 눈에 잘 띄지 않을 만큼 작지만, 이 작은 결이 쌓여야 화면이 생성된 그림이 아니라 누군가 그 순간에 카메라를 들고 찍은 사진처럼 읽힙니다. 각 카드에는 질감이 보이는 생성 이미지, 언제 이 질감을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 질감은 모델과 버전에 따라 결과가 크게 달라지니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 세기를 고쳐 쓰는 편이 낫습니다.",
   "howToUse": [
     "화질을 올리는 단어 대신 질감을 만드는 단어를 씁니다. “8K”, “ultra detailed”, “hyperrealistic”은 과한 샤프니스와 플라스틱 피부를 부르기 쉽습니다. 대신 “visible pores”, “fine film grain”, “soft highlight roll-off”, “restrained sharpness”처럼 무엇이 어떻게 보여야 하는지 적으세요.",
     "카메라의 조건을 함께 적습니다. 렌즈 화각과 조리개(85mm f/2.8, 35mm f/2), 피사체와의 거리, 셔터 속도(1/50 second, 180-degree shutter)를 적어 두면 모델이 그 조건에서 나올 법한 흔적을 고릅니다. 끝에 “no skin smoothing, no over-sharpening, no HDR look” 같은 금지 문장을 붙이면 과보정이 줄어듭니다.",
     "흔적은 한 장면에 두세 개까지만 넣습니다. 그레인·할레이션·모션 블러를 한꺼번에 강하게 요구하면 결과가 뿌옇거나 지저분해집니다. 카드마다 적어 둔 질감 하나를 중심에 두고, 나머지는 “subtle”, “natural”로 세기를 낮춰 곁들이세요. 카드의 팁은 직접 돌려 확인한 기록이 아니라 알려진 경향을 정리한 것입니다."
   ],
   "publishedAt": "2026-12-24",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/optical-texture/og.jpg",
@@ -361,6 +361,55 @@
       },
       "thumb": {
         "src": "/images/atlas/optical-texture/c-07-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-08",
+      "title": "대기 헤이즈 · 빛줄기 속 먼지 입자",
+      "titleEn": "Atmospheric Haze & Floating Dust Motes",
+      "when": "공기 중의 미세한 먼지와 옅은 안개가 빛을 산란해 빛줄기와 공기 원근감을 만드는 질감입니다. 아침 햇살이 창문이나 나뭇잎 사이로 비스듬히 들어오는 실내·숲·골목처럼 화면 안에 공기가 실제로 보이길 바랄 때 씁니다. AI가 그린 장면은 공기가 진공처럼 투명해서 앞뒤 물체가 같은 또렷함으로 붙어 보이는데, 빛줄기 속에 떠다니는 작은 먼지와 먼 곳을 옅게 덮는 안개 한 겹이 들어가면 화면에 깊이와 시간이 생깁니다. c-07의 렌즈 플레어와 헷갈리기 쉬우니, 빛줄기가 렌즈 유리에서 생기는지 공기 중 입자에서 생기는지도 이 카드 안에서 나누어 두었습니다.",
+      "body": "햇살이 창문 틈으로 비스듬히 내려오는 모습을 볼 때 공기가 실제로 보이는 이유는 공기 중에 떠 있는 아주 작은 입자 때문입니다. 먼지, 꽃가루, 수증기 같은 미세 입자가 빛을 사방으로 흩뿌리면(산란) 광원에서 보는 사람 쪽으로 이어지는 빛의 길이 밝게 드러나고, 이것이 빛줄기 또는 틴들 현상입니다. 빛줄기가 또렷해지는 조건은 세 가지입니다. 창이나 나뭇잎 사이로 들어오는 방향이 뚜렷한 강한 광원, 공기 중에 충분한 미세 입자, 그리고 광원 반대편에 있는 어두운 배경입니다. 실내에서는 창살이나 커튼 틈, 블라인드가 빛줄기에 줄무늬를 만들어 주고, 숲에서는 나뭇가지 사이로 빛줄기가 부채꼴로 퍼집니다. 여기에 먼 곳의 물체일수록 대비가 줄고 색이 옅어지며 푸르스름하게 바래는 공기 원근감이 겹치면, 앞뒤 물체 사이의 거리가 한눈에 읽힙니다.\n\nc-05의 실내 자연광 폴오프는 빛이 벽과 바닥에 닿으며 멀어질수록 약해지는 감쇠와 반사광을 그린 것이고, c-07의 아나모픽 렌즈 플레어는 렌즈 유리 안에서 광원 높이 그대로 좌우로 곧게 뻗는 푸른 수평 선입니다. 이 카드의 빛줄기는 렌즈가 아니라 공기 자체에 떠 있는 입자가 태양빛을 산란해 만드는 부피 있는 기둥으로, 광원에서 화면 안쪽을 향해 비스듬히 내려옵니다. c-03의 할레이션은 필름 유제층이 밝은 곳의 경계에 붉은 주황빛을 번지게 하는 것인데, 헤이즈는 화면 전체의 먼 배경을 옅고 차가운 공기 한 겹으로 물러나게 합니다. 한 장면에 플레어와 헤이즈를 함께 쓸 수는 있지만 빛의 재료가 렌즈인지 공기인지 구분해 적어야 서로 뒤섞여 지저분해지지 않습니다.\n\n프롬프트에서는 먼저 역광에 가까운 창문이나 햇살을 두고, 빛줄기·먼지·안개를 차례로 적습니다. 예를 들어 “strong golden morning sunbeams pouring diagonally through a tall window, clearly visible shafts of light sculpted by the window frame, delicate dust motes drifting and sparkling inside the sunbeams, faint thin atmospheric haze softening the distant bookshelves, the far corner fading into pale cool air with low contrast, clear contrasty foreground, warm rim light on her hair and shoulder”처럼 씁니다. 광원은 인물의 뒤쪽이나 옆쪽에 두고, 빛줄기는 인물의 어깨와 머리카락 가장자리를 스치듯 지나가게 합니다. 조리개는 35mm f/2.8~f/4 부근이 좋은데, f/1.4처럼 너무 열면 배경의 빛줄기와 먼지가 함께 날아가고 f/11처럼 닫으면 인물 뒤 공간이 또렷해져 공기 원근감이 사라집니다. 먼지는 “delicate, tiny, subtle”로 세기를 낮추고, 안개는 배경에만 얇게 깔아 앞쪽 인물의 대비는 살립니다. 창고·다락·오래된 서재·성당·아침 숲처럼 빛이 들어올 구멍과 들어간 빛이 머무를 깊은 배경이 함께 있는 장소가 가장 잘 어울립니다.\n\n실패는 네 갈래입니다. 첫째, 빛줄기가 레이저나 무대 조명처럼 지나치게 선명하고 강하게 그려지는 경우 — “soft volumetric sunlight, natural god rays, gentle haze”로 표현을 낮추고 “laser beam, light sword, stage lighting, neon” 같은 단어는 빼세요. 둘째, 먼지가 눈송이나 큰 흰 점처럼 떠다니는 경우 — “delicate tiny dust motes, subtle, barely visible specks of dust in the sunbeam”으로 다듬고 “snow, sparkles, fireflies, large particles”를 피하세요. 셋째, 안개가 화면 전체를 덮어 인물과 배경이 함께 뿌옇게 죽는 경우 — “light haze only in the distant background, clear contrasty foreground, subject well exposed, no fog over the face”를 넣고 안개를 배경에만 남깁니다. 넷째, 영상에서 빛줄기와 먼지가 깜빡이거나 불꽃처럼 튀는 경우 — “steady consistent sunbeams, slowly drifting dust motes, locked exposure, no flicker, no strobing light”를 붙이고 카메라를 고정하거나 아주 느리게 움직입니다.",
+      "chips": [
+        "아침 창가",
+        "빛줄기·틴들",
+        "부유 먼지"
+      ],
+      "spec": "아침 창가 역광 · 35mm f/2.8 · 틴들 빛줄기 · 옅은 대기 헤이즈",
+      "prompt": "cinematic photorealistic film still, a woman in her early thirties with shoulder-length dark hair wearing a cream knit sweater and dark pleated trousers, standing near a tall dusty old wooden window in a quiet attic studio in early morning, body angled toward the window and face turned toward the incoming sunlight with a calm natural expression, strong golden morning sunbeams pouring diagonally through the window panes, clearly visible shafts of light sculpted by the window frame and wooden beams, delicate tiny dust motes drifting and sparkling inside the sunbeams, faint thin layer of atmospheric haze softening the distant bookshelves and stacked paintings in the background, the far corner of the room fading into pale cool blue-grey air with low contrast, clear contrasty foreground, warm rim light on her hair and shoulder, shot on a 35mm lens f/2.8, natural color, fine film grain, photorealistic candid film still, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“volumetric lighting”, “god rays”, “dust motes in sunlight”을 잘 알아듣지만 빛줄기를 과장해 숲속 신전이나 판타지 폐허처럼 그리는 경향이 있습니다. “subtle natural sunbeams through a dusty window, delicate floating dust, faint haze in the background”로 범위를 좁히고 `--style raw`를 함께 쓰세요. `--no fantasy glow, heavy fog, laser beams, smoke`로 과장을 막고, `--ar 16:9`에서 빛줄기의 대각선이 가장 자연스럽습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "영상에서는 빛줄기가 깜빡이거나 먼지가 불꽃·눈처럼 튀는 경우가 있어 “steady consistent sunbeams, slowly drifting dust motes, locked exposure, no flicker”를 넣는 편이 좋습니다. “magic forest”, “fantasy light” 같은 단어는 빛줄기를 판타지 광선으로 키우니 피하고, 카메라를 고정한 짧은 클립이나 아주 느린 패닝에서 먼지의 움직임이 가장 차분합니다."
+        },
+        {
+          "model": "Kling",
+          "note": "장면이 진행되며 빛줄기가 흐려지거나 안개가 인물 앞까지 밀려와 화면이 뿌옇게 되는 경우가 있습니다. “fixed window light direction, constant sunbeam intensity, haze only in the distant background, clear foreground”를 붙이고 첫 프레임을 고정 이미지로 주세요. 인물의 움직임이 작을수록 빛줄기와 먼지가 안정적으로 유지됩니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "장면을 화려하게 꾸미려는 경향이 있어 빛줄기가 무대 조명처럼 강해지거나 안개가 화면을 꽉 채우기 쉽습니다. “restrained morning sunlight, subtle dust, light haze in the background only, no stage lighting, no heavy fog, no fantasy glow”로 범위를 좁히고, 클립은 3~4초로 짧게 쓰세요."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/optical-texture/c-08.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "아침 햇살이 높은 창살을 통해 낡은 목조 다락방 안으로 비스듬히 쏟아지고, 크림색 니트를 입은 어깨 길이 머리의 여성이 창가에 서서 빛을 바라보며, 빛줄기 속 부유 먼지가 반짝이고 먼 배경의 책장과 그림들은 옅은 안개로 낮은 대비로 물러난 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/optical-texture/c-08-thumb.webp",
         "width": 640,
         "height": 360
       },
