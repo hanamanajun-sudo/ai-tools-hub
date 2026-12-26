@@ -2,7 +2,7 @@
 //
 // 도구 디렉터리(lib/ai-tools-data.ts)와 일부러 분리했다. 여기에 넣어도 /tools/[slug] 페이지는
 // 생기지 않는다 — 작품마다 얇은 도구 상세 페이지가 늘어나는 걸 막기 위해서.
-// 소개 문구는 각 작품 사이트가 직접 쓰는 제목·meta description(찍고보카는 Play 스토어 설명)에서
+// 소개 문구는 각 작품 사이트가 직접 쓰는 제목·meta description(앱은 Play 스토어 설명)에서
 // 가져왔다. 작품 쪽 문구가 바뀌면 여기도 맞출 것.
 
 export type Work = {
@@ -67,14 +67,6 @@ export const LIVE_WORKS: Work[] = [
     tagline: "좋아하는 걸 태그로 심고, 내 SNS·추천·만든 것을 링크로 거는 취향 카드. 공유하면 친구가 나랑 몇 겹 겹치는지 바로 알 수 있어요",
     url: "https://snsno.ktoolu.com",
     platform: "web",
-  },
-  {
-    id: "chigovaca",
-    image: "/work-images/chigovaca.webp",
-    name: "찍고보카",
-    tagline: "사진 한 장으로 단어장을 자동으로 만들어줘요. 잊기 직전에 알려주는 AI 간격 반복 단어장",
-    url: "https://play.google.com/store/apps/details?id=com.chigovaca.app",
-    platform: "android",
   },
   {
     id: "crop",
