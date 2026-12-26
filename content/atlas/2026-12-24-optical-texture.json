@@ -3,17 +3,17 @@
   "slug": "optical-texture",
   "category": "look",
   "volume": 6,
-  "title": "실사 질감 8가지 — 화질이 아니라 촬영한 흔적이 실사를 만든다",
-  "subtitle": "8K도 시네마틱도 실사를 만들지 못합니다. 프롬프트에 그대로 넣는 촬영의 흔적 여덟 가지.",
-  "description": "AI 영상·이미지 프롬프트에 바로 쓰는 실사 질감 여덟 가지. 자연 피부 결, 35mm 필름 그레인, 하이라이트 롤오프, 180도 셔터 모션 블러, 자연광 폴오프, 물체의 무게감, 아나모픽 렌즈 플레어, 대기 헤이즈와 부유 먼지를 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "AI가 만든 그림이 실사 사진과 갈라지는 지점은 해상도가 아닙니다. 피부는 너무 매끈하고, 하이라이트는 종이처럼 하얗게 날아가고, 먼지는 공중에 떠 있지 않으며, 옷자락은 몸과 같은 순간에 멈춥니다. 실제 카메라로 찍은 사진에는 렌즈를 통과한 빛과 필름에 남은 입자, 셔터가 열려 있던 짧은 시간, 그리고 중력에 따라 조금 늦게 따라오는 물체의 흔적이 함께 담겨 있습니다. 8K니 시네마틱이니 하는 화질 단어로는 이 흔적을 채울 수 없습니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙을 다뤘다면, 이 볼륨은 그 위에 얹히는 재질과 광학의 미세한 결을 다룹니다. 이 볼륨의 이미지 여덟 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었습니다. 자연 피부 결, 35mm 필름 그레인, 하이라이트 롤오프와 할레이션, 180도 셔터의 자연 모션 블러, 실내 자연광 폴오프, 물체의 무게감과 후속 동작, 아나모픽 렌즈 플레어의 수평 빛줄기와 타원 보케, 대기 헤이즈와 빛줄기 속 먼지 입자까지 여덟 가지는 각각 피부, 표면, 빛, 시간, 공간, 몸, 렌즈, 공기라는 서로 다른 층에서 “카메라로 촬영한 흔적”을 만듭니다. 하나하나는 눈에 잘 띄지 않을 만큼 작지만, 이 작은 결이 쌓여야 화면이 생성된 그림이 아니라 누군가 그 순간에 카메라를 들고 찍은 사진처럼 읽힙니다. 각 카드에는 질감이 보이는 생성 이미지, 언제 이 질감을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 질감은 모델과 버전에 따라 결과가 크게 달라지니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 세기를 고쳐 쓰는 편이 낫습니다.",
+  "title": "실사 질감 9가지 — 화질이 아니라 촬영한 흔적이 실사를 만든다",
+  "subtitle": "8K도 시네마틱도 실사를 만들지 못합니다. 프롬프트에 그대로 넣는 촬영의 흔적 아홉 가지.",
+  "description": "AI 영상·이미지 프롬프트에 쓰는 실사 질감 아홉 가지. 자연 피부 결, 35mm 필름 그레인, 하이라이트 롤오프, 180도 셔터 블러, 자연광 폴오프, 물체의 무게감, 아나모픽 렌즈 플레어, 대기 헤이즈·부유 먼지, 색수차·색 프린지를 이미지·영어 프롬프트로 정리했습니다.",
+  "lede": "AI가 만든 그림이 실사 사진과 갈라지는 지점은 해상도가 아닙니다. 피부는 너무 매끈하고, 하이라이트는 종이처럼 하얗게 날아가고, 먼지는 공중에 떠 있지 않으며, 옷자락은 몸과 같은 순간에 멈춥니다. 실제 카메라로 찍은 사진에는 렌즈를 통과한 빛과 필름에 남은 입자, 셔터가 열려 있던 짧은 시간, 그리고 중력에 따라 조금 늦게 따라오는 물체의 흔적이 함께 담겨 있습니다. 8K니 시네마틱이니 하는 화질 단어로는 이 흔적을 채울 수 없습니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙을 다뤘다면, 이 볼륨은 그 위에 얹히는 재질과 광학의 미세한 결을 다룹니다. 이 볼륨의 이미지 아홉 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었습니다. 자연 피부 결, 35mm 필름 그레인, 하이라이트 롤오프와 할레이션, 180도 셔터의 자연 모션 블러, 실내 자연광 폴오프, 물체의 무게감과 후속 동작, 아나모픽 렌즈 플레어의 수평 빛줄기와 타원 보케, 대기 헤이즈와 빛줄기 속 먼지 입자, 색수차와 가장자리 색 프린지까지 아홉 가지는 각각 피부, 표면, 빛, 시간, 공간, 몸, 렌즈, 공기, 가장자리라는 서로 다른 층에서 “카메라로 촬영한 흔적”을 만듭니다. 하나하나는 눈에 잘 띄지 않을 만큼 작지만, 이 작은 결이 쌓여야 화면이 생성된 그림이 아니라 누군가 그 순간에 카메라를 들고 찍은 사진처럼 읽힙니다. 각 카드에는 질감이 보이는 생성 이미지, 언제 이 질감을 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것입니다. 질감은 모델과 버전에 따라 결과가 크게 달라지니, 프롬프트는 보장이 아니라 출발점으로 쓰고 자기 결과를 보고 세기를 고쳐 쓰는 편이 낫습니다.",
   "howToUse": [
     "화질을 올리는 단어 대신 질감을 만드는 단어를 씁니다. “8K”, “ultra detailed”, “hyperrealistic”은 과한 샤프니스와 플라스틱 피부를 부르기 쉽습니다. 대신 “visible pores”, “fine film grain”, “soft highlight roll-off”, “restrained sharpness”처럼 무엇이 어떻게 보여야 하는지 적으세요.",
     "카메라의 조건을 함께 적습니다. 렌즈 화각과 조리개(85mm f/2.8, 35mm f/2), 피사체와의 거리, 셔터 속도(1/50 second, 180-degree shutter)를 적어 두면 모델이 그 조건에서 나올 법한 흔적을 고릅니다. 끝에 “no skin smoothing, no over-sharpening, no HDR look” 같은 금지 문장을 붙이면 과보정이 줄어듭니다.",
     "흔적은 한 장면에 두세 개까지만 넣습니다. 그레인·할레이션·모션 블러를 한꺼번에 강하게 요구하면 결과가 뿌옇거나 지저분해집니다. 카드마다 적어 둔 질감 하나를 중심에 두고, 나머지는 “subtle”, “natural”로 세기를 낮춰 곁들이세요. 카드의 팁은 직접 돌려 확인한 기록이 아니라 알려진 경향을 정리한 것입니다."
   ],
   "publishedAt": "2026-12-24",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/optical-texture/og.jpg",
@@ -410,6 +410,55 @@
       },
       "thumb": {
         "src": "/images/atlas/optical-texture/c-08-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-09",
+      "title": "색수차 · 렌즈 가장자리의 붉은·푸른 번짐",
+      "titleEn": "Chromatic Aberration & Color Fringing",
+      "when": "화면 가장자리에서 어두운 실루엣과 밝은 배경이 맞닿는 경계를 따라 붉은색과 푸른색 윤곽이 어긋나는 렌즈 광학의 결입니다. 역광에 마주 선 나뭇가지·난간·지붕선처럼 짙은 윤곽이 밝은 하늘을 등지고 화면 모서리에 걸릴 때 씁니다. AI가 만든 그림은 렌즈를 통과한 빛의 분산이 없어 가장자리까지 색이 지나치게 깨끗한데, 구형 단렌즈를 활짝 연 듯한 얇은 색 프린지 한 겹이 들어가면 누군가 실제 카메라로 그 순간을 찍었다는 느낌이 살아납니다. c-03 할레이션·c-07 아나모픽 플레어와 헷갈리기 쉬우니, 빛이 번지는 것인지 색이 어긋나는 것인지도 이 카드 안에서 나누어 두었습니다.",
+      "body": "색수차는 렌즈 유리가 빛의 색깔마다 다른 각도로 꺾이는 현상(분산) 때문에 생깁니다. 빨간빛은 파란빛보다 덜 꺾이는데, 이 차이 때문에 서로 다른 파장의 빛이 같은 한 점에 맺히지 못하고 어긋납니다. 그 결과 하얀 배경과 검은 실루엣이 맞닿는 고대비 경계에 얇은 빨강·마젠타 윤곽과 청록·파랑 윤곽이 나란히 끼어듭니다. 색수차는 두 가지로 나뉩니다. 하나는 횡색수차(배율 색수차)로, 파장마다 상의 크기가 살짝 달라져 화면 가장자리와 모서리로 갈수록 붉은색과 청록색 프린지가 커집니다. 광각 렌즈나 값싼 구형 단렌즈, 줌 렌즈의 양 끝 화각에서 특히 심합니다. 다른 하나는 종색수차로, 파장마다 초점면이 조금씩 앞뒤로 어긋나 밝은 하이라이트나 잔가지 끝 주변에 보라색·초록색 테두리가 둥글게 생깁니다. 조리개를 활짝 열 때 두드러지고 몇 스톱 조이면 줄어듭니다. 영화·사진 후반 작업에서는 이 결함을 일부러 남겨 렌즈를 통과한 빛이라는 인상을 줍니다.\n\n구분할 지점이 여럿 있습니다. c-03의 할레이션은 필름 유제층이 밝은 빛을 안쪽으로 산란시켜 하이라이트 가장자리에 붉은 주황빛이 부드럽게 번지는 현상이지만, 색수차는 밝은 면이 아니라 어두운 윤곽의 양쪽에 빨강과 청록이 서로 반대 방향으로 어긋나게 끼는 얇은 선입니다. c-07의 아나모픽 렌즈 플레어는 점광원에서 좌우로 길게 뻗는 수평 푸른 빛줄기와 타원 보케이고, c-02의 필름 그레인은 화면 전체에 고르게 깔리는 입자입니다. 색수차는 화면 한가운데보다 가장자리·모서리에서 두드러지고, 밝기와 무관하게 고대비 경계에서만 나타납니다. 볼륨 04의 색보정 카드들처럼 화면 전체의 색을 푸르게 또는 붉게 미는 틴트와도 다릅니다. 색수차는 색 자체를 바꾸는 것이 아니라 윤곽선 하나하나에서 색이 옆으로 밀려 보이는 현상이므로, 프롬프트에서도 “blue tint” 같은 전체 색조 단어가 아니라 “red-cyan fringing along edges near the frame borders”처럼 위치와 방향을 적어야 합니다.\n\n프롬프트에서는 먼저 화면 가장자리에 고대비 실루엣을 배치합니다. 역광에 선 나뭇가지, 난간, 전봇대, 지붕 처마, 창틀, 머리카락 윤곽처럼 어두운 선이 밝은 하늘·창문·조명을 등지면 색 프린지가 생길 자리가 마련됩니다. 예를 들어 “shot wide open on a vintage 28mm prime lens, subtle chromatic aberration, thin magenta-red and cyan-blue color fringing along the high-contrast edges near the frame borders, bare branches against the bright sky in the upper right corner showing blue-violet and red fringing, the center of the frame clean and sharp”처럼 씁니다. 렌즈는 24~35mm 광각과 구형 단렌즈, 조리개 f/1.8~f/2.8 정도면 가장자리 색수차가 자연스럽고, 인물은 화면 중앙에서 살짝 비켜 두어야 얼굴과 눈 주변에까지 색이 번지지 않습니다. 세기는 “subtle”, “thin”, “slight”로 낮추고, “near the frame borders”, “at the corners”로 범위를 제한합니다. 인물 화보보다 거리 스냅, 다큐멘터리, 빈티지 렌즈 룩, 겨울·역광 야외 장면에 잘 어울리고, 제품 클로즈업처럼 경계가 깔끔해야 하는 장면에는 모서리만 약하게 넣거나 빼는 편이 안전합니다.\n\n실패는 네 갈래입니다. 첫째, 색 프린지가 화면 전체에 두껍게 겹쳐 3D 안경이나 VHS 글리치처럼 보이는 경우 — “subtle lens chromatic aberration, only at the frame edges, thin color fringing”으로 범위와 두께를 줄이고 “glitch, RGB split, VHS, 3D glasses, prism effect” 같은 단어를 빼세요. 둘째, 인물의 얼굴·눈·입술 윤곽까지 빨강과 파랑으로 갈라져 인체가 어긋나 보이는 경우 — “clean sharp center, no color fringing on the face, subject sharp and well focused”를 넣고 색 프린지를 가장자리 실루엣에만 남깁니다. 셋째, 고대비 경계가 아니라 하늘 전체나 그림자가 붉거나 파랗게 물드는 경우 — 전역 색 틴트 단어(“red tint, cyan cast, cold blue grade”)를 지우고 “color fringing on high-contrast outlines only”로 한정하세요. 넷째, 영상에서 프린지가 깜빡이거나 윤곽을 따라 무지개색으로 흔들리는 경우 — “stable lens look, constant subtle color fringing, locked focus, no flicker, no rainbow shimmer”를 붙이고 카메라를 고정하거나 아주 천천히 움직입니다.",
+      "chips": [
+        "역광·고대비",
+        "화면 모서리",
+        "빈티지 렌즈"
+      ],
+      "spec": "구형 28mm f/2 · 역광 고대비 · 화면 모서리 · 청록·마젠타 색 프린지",
+      "prompt": "cinematic photorealistic film still shot on a vintage 28mm wide-angle prime lens wide open, a woman in her early thirties with shoulder-length dark hair wearing a charcoal wool coat and a cream knit scarf, standing on the right side of a quiet winter city sidewalk at blue-hour dusk, three-quarter view, looking back over her shoulder toward the camera with a calm natural expression, in the left foreground a black wrought-iron stair railing with decorative scrolls silhouetted against a pale cold sky, a warm glowing shop window behind her, a receding row of streetlamps down the empty sidewalk, bare tree branches crossing the bright sky in the upper right corner, high-contrast backlight, subtle chromatic aberration, thin magenta-red and cyan-blue color fringing along the high-contrast edges near the frame borders, blue-violet and red fringing on the bare branches in the upper right corner, slight purple-green fringe on the window frame at the edge, clean sharp center, natural exposure on her face, fine film grain, natural color, photorealistic candid film still, clean unmarked storefront, no signs, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“chromatic aberration”, “color fringing”, “lens distortion” 같은 단어를 알아듣지만 화면 전체에 색을 번지게 하거나 일부러 이상하게 비트는 글리치 톤으로 갈 때가 있습니다. “subtle chromatic aberration near the frame edges only, thin red-cyan fringing on backlit branches, clean sharp center”처럼 범위를 좁히고 `--style raw`를 함께 쓰세요. `--no glitch, RGB split, VHS, heavy color fringe, prism effect`로 과장을 막고, `--ar 16:9`에서 모서리 실루엣을 배치하기 좋습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "영상에서는 색 프린지가 프레임마다 깜빡이거나 윤곽을 따라 무지개색으로 흔들리는 경우가 있습니다. “subtle stable chromatic aberration at the frame edges, fixed lens, locked focus, no flicker, no rainbow shimmer”를 넣고, 카메라를 고정하거나 아주 느리게 움직이는 짧은 클립에서 가장 차분합니다. “glitch”, “VHS”, “RGB split”은 장면을 디지털 오류처럼 만들기 쉬우니 피하세요."
+        },
+        {
+          "model": "Kling",
+          "note": "장면이 진행되며 가장자리 색수차가 사라지거나 반대로 화면 중앙까지 번지는 경우가 있습니다. “consistent subtle edge color fringing, clean sharp subject in the center, constant lens character throughout the shot”을 붙이고 첫 프레임을 고정 이미지로 주세요. 인물의 움직임이 작을수록 가장자리 나뭇가지와 난간의 색 프린지가 안정적으로 유지됩니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "장면을 화려하게 꾸미려는 경향이 있어 색 프린지가 무지개빛 오라나 네온 번짐으로 커지기 쉽습니다. “restrained vintage lens look, thin color fringing only on high-contrast edges near the frame borders, natural colors, no neon glow, no rainbow halo, no glitch”로 범위를 좁히고, 클립은 3~4초로 짧게 쓰세요."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/optical-texture/c-09.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "푸른 저녁빛이 남은 겨울 도시 인도에서 짙은 회색 코트와 크림색 니트 목도리를 한 어깨 길이 어두운 머리의 여성이 화면 오른쪽에 서서 카메라를 돌아보고, 왼쪽 앞 난간의 검은 철제 장식이 밝은 하늘을 배경으로 실루엣을 이루며, 오른쪽 위 마른 나뭇가지들의 고대비 윤곽을 따라 푸른 보라색과 붉은색 색수차 프린지가 번지고, 뒤편 상점 창에서는 따뜻한 빛이 새어 나오는 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/optical-texture/c-09-thumb.webp",
         "width": 640,
         "height": 360
       },
