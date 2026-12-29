@@ -31,6 +31,8 @@ export const metadata: Metadata = {
       "e6397e836d51aa8ac6451a90eb94e809754ea940", // 구 서브도메인(ai 호스트) 속성
       "8a1a558c4ea1d19d9657d399ff82baf19d581d21", // apex 속성
     ],
+    // Pinterest 비즈니스 계정(@studioktoolu) 도메인 인증용 — 設定 > アカウント連携에서 인증 확인
+    "p:domain_verify": "258f5a59bfbe2330a09bc4bcefe8cfe5",
   },
   title: "ktoolu - 직접 만든 도구와 써본 기록",
   description: "직접 만들어 운영하는 웹 도구·앱과, 만들면서 실제로 써본 AI 도구의 기록.",
