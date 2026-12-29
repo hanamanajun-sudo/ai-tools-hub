@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "slug": "lens-depth",
+  "category": "look",
+  "volume": 7,
+  "title": "렌즈·화각·심도 6가지 — 초점거리를 바꾸면 원근이 달라진다",
+  "subtitle": "24mm 광각부터 135mm 망원 압축, f/16 딥 포커스까지. 같은 인물을 어떤 렌즈로 어느 거리에서 담는지에 따라 화면이 달라지는 여섯 가지.",
+  "description": "AI 영상·이미지 프롬프트에 쓰는 렌즈·화각·심도 여섯 가지. 24mm 광각, 35mm 스냅, 50mm 표준, 85mm 포트레이트, 135mm 망원 압축, f/16 딥 포커스를 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "같은 사람이 서 있는 같은 자리에서도 렌즈를 바꾸면 화면은 다른 사진이 됩니다. 24mm는 좁은 골목을 넓게 펼치고 가까운 사물을 부풀리며, 50mm는 눈으로 보는 비례를 그대로 담고, 85mm는 배경을 부드럽게 흩어 얼굴을 앞으로 데려옵니다. 망원으로 물러서면 먼 산이 인물 어깨 뒤에 바짝 다가오고, 조리개를 f/16까지 조이면 전경의 풀잎과 원경의 능선이 한꺼번에 또렷해집니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙, 실사 질감을 다뤘다면, 이 볼륨은 카메라 앞에 어떤 렌즈를 달고 어디에 서서 어느 조리개로 찍는지를 다룹니다. 이 볼륨의 이미지 여섯 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었습니다. 24mm 광각의 환경 인물, 35mm 다큐멘터리 스냅, 50mm 표준의 정직한 비례, 85mm 포트레이트의 배경 분리, 135mm 망원의 압축, f/16 딥 포커스의 전 거리 선명함까지 여섯 가지는 각각 넓이, 현장감, 비례, 분리, 압축, 선명이라는 서로 다른 층에서 초점거리와 조리개가 장면을 바꾸는 방식을 보여 줍니다. 각 카드에는 초점거리의 특성이 드러나는 생성 이미지, 언제 이 렌즈를 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 결과를 보고 화각과 거리, 조리개를 조정하는 편이 낫습니다.",
+  "howToUse": [
+    "프롬프트에는 렌즈 이름과 숫자를 함께 적습니다. “wide-angle”이나 “zoom lens”만 쓰면 모델이 어느 정도의 넓이인지, 얼마나 압축할지 결정하지 못합니다. “24mm wide-angle”, “50mm standard prime”, “135mm telephoto lens”, “f/16 deep focus”처럼 초점거리와 조리개를 숫자로 밝히세요.",
+    "원근 과장과 압축은 화각만으로 정해지지 않습니다. 카메라와 피사체 사이의 거리를 문장에 함께 적어야 합니다. 광각은 “camera close to subject, about one meter away”로 가까이 붙고, 망원 압축은 “camera 15 meters away”처럼 멀리 물러서야 배경이 인물 뒤로 당겨집니다.",
+    "한 장면에 렌즈 특성은 하나만 앞세웁니다. 광각 과장과 얕은 심도, 망원 압축과 딥 포커스를 동시에 요구하면 모델은 중간쯤의 어중간한 화면을 냅니다. 카드마다 적어 둔 초점거리나 조리개 하나를 중심에 두고, 나머지는 세기를 낮춰 곁들이세요."
+  ],
+  "cards": [
+    {
+      "id": "c-01",
+      "title": "24mm 광각 · 넓은 공간감과 원근 과장",
+      "titleEn": "24mm Wide-Angle Environmental",
+      "when": "가까운 것과 먼 것의 크기 차이를 과장해 좁은 공간도 넓게 펼쳐 보여 주는 화각입니다. 좁은 골목, 작은 방, 시장 통로처럼 공간 전체를 인물과 함께 담고 싶을 때 씁니다. 인물은 화면 가장자리보다 중앙에 두고, 과일 상자나 꽃, 의자처럼 가까운 사물을 전경에 크게 놓으면 원근 과장이 살아납니다. 14~16mm 초광각처럼 왜곡이 심하지 않아 실내 인테리어와 여행 스냅에 두루 어울립니다.",
+      "body": "24mm는 풀프레임 기준 가로 화각이 약 84도에 이르는 광각 렌즈입니다. 사람이 두 눈으로 한 번에 인식하는 범위보다 넓어서, 카메라를 든 사람이 고개를 돌려 주변을 둘러보는 듯한 인상을 만듭니다. 특징은 단순히 “많이 담는다”가 아니라 거리에 따른 크기 차이를 과장한다는 점입니다. 카메라에서 팔 길이만큼 떨어진 손이나 과일 상자는 화면에서 거대하게 커지고, 십여 미터 뒤의 건물과 골목 끝은 빠르게 작아지며 사라집니다. 이 강한 원근감이 화면에 깊이와 공간감을 만들고, 보는 사람을 장면 안으로 끌어들입니다.\n\n프롬프트에서는 “24mm wide-angle lens”와 함께 카메라와 인물의 거리를 반드시 적습니다. “wide-angle”만 쓰면 모델은 14mm처럼 둥글게 휘어지는 피시아이 화각이나 평범한 풍경으로 해석하기 쉽습니다. 예를 들어 “24mm wide-angle environmental portrait, camera close to subject about one meter away, foreground crate of oranges and canvas awnings filling the near frame, narrow old-town alley receding to a distant archway, deep depth of field f/4”처럼 쓰면 가까운 전경과 먼 배경이 한 프레임에서 대비됩니다. 인물은 화면 정중앙에서 살짝 비켜 세우고 얼굴은 중앙부에 두어야 왜곡이 적습니다. 조리개는 f/4~f/8 정도로 조여 전경과 배경을 함께 살리고, 흐린 날 확산광이나 건물 그늘처럼 부드러운 빛을 고르면 화면이 깔끔합니다.\n\n실패는 네 갈래입니다. 첫째, 얼굴이 화면 구석에 걸려 코나 이마가 부풀어 보이는 경우 — “subject centered, face near the center of the frame, natural facial proportions”를 넣고 인물을 가장자리에서 중앙으로 옮기세요. 둘째, 24mm를 썼는데 평범한 망원 사진처럼 납작하게 나오는 경우 — “strong perspective exaggeration, foreground objects large, deep receding alley”처럼 원근을 직접 문장으로 요구하고 카메라를 피사체 가까이 붙입니다. 셋째, 피시처럼 선이 둥글게 휘는 경우 — “no fisheye, straight vertical lines, rectilinear wide-angle lens”를 붙이세요. 넷째, 영상에서 카메라가 움직일 때 가장자리가 물결처럼 늘어나는 경우 — “24mm rectilinear lens, stable perspective, no edge stretching, slow steady camera”를 넣고 움직임을 작게 가져갑니다.",
+      "chips": [
+        "좁은 실내",
+        "시장·골목",
+        "원근 과장"
+      ],
+      "spec": "24mm · 84° 화각 · 1m 거리 · 전경 강조 · 넓은 환경",
+      "prompt": "24mm wide-angle environmental portrait, a woman in her early thirties with shoulder-length dark hair wearing a beige wool coat standing slightly off-center in a narrow old-town market alley at midday, camera close to subject about one meter away at chest height, an open wooden crate of oranges and folded canvas awnings filling the near foreground, weathered stucco walls and hanging laundry receding steeply toward a distant stone archway, strong wide-angle perspective exaggeration, deep depth of field f/4, crisp architectural lines, natural soft overcast daylight, candid documentary travel photograph, photorealistic, sharp focus, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“24mm wide-angle”를 문장 맨 앞에 두면 화각이 비교적 충실하게 나오지만, 인물을 화면 옆에 붙이면 얼굴이 과장되기 쉽습니다. “subject centered, natural facial proportions”를 넣고 `--no fisheye, distorted face, edge stretching`으로 과한 왜곡을 막으세요. `--ar 16:9`와 `--style raw`를 함께 쓰면 광각 과장이 덜 과장된 사진 톤으로 남습니다. “ultra-wide”나 “fisheye”는 24mm보다 훨씬 넓게 해석되므로 피하세요."
+        },
+        {
+          "model": "Runway",
+          "note": "영상에서는 광각 구도가 가장자리로 갈수록 수직선이 휘거나 인물이 이동할 때 배경이 늘어나는 경향이 있습니다. “24mm rectilinear lens, straight vertical lines, subject stays centered, stable perspective, no edge stretching”을 넣고, 카메라는 느린 전진이나 고정 샷으로 두는 편이 안전합니다. “dolly zoom”이나 “barrel roll” 같은 움직임 단어와 겹치지 않게 하세요."
+        },
+        {
+          "model": "Kling",
+          "note": "인물이 화면 가운데를 벗어나거나 크게 움직이면 얼굴 비율이 틀어지거나 배경 건물이 휘는 경우가 있습니다. “keep subject near center, 24mm wide-angle lens, straight architecture, steady camera, natural face proportions”를 붙이고, 첫 프레임을 광각 구도로 고정한 뒤 작은 걸음이나 고개 움직임 정도로 제한해 보세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "가로로 넓은 장면을 16:9로 압축하면서 가장자리 전경이 잘리거나 과장이 줄어드는 경향이 있습니다. 핵심 인물과 전경 소품을 화면 중앙 쪽으로 모으고 “wide-angle environmental portrait, strong foreground perspective, keep both subject and foreground in frame”처럼 범위를 못 박으세요. 클립은 3~5초로 짧게 씁니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/lens-depth/c-01.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "좁은 골목 시장에서 카메라 가까이 선 베이지 코트 여성, 오른쪽 전경에 크게 잡힌 오렌지 상자와 멀리 아치문까지 이어지는 골목의 원근 과장이 두드러지는 24mm 광각 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/lens-depth/c-01-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-02",
+      "title": "35mm 다큐멘터리 스냅 · 사람의 자연스러운 시야",
+      "titleEn": "35mm Street & Natural Reportage",
+      "when": "두 눈으로 보는 시야와 가장 가까워 현장감이 살아나는 화각입니다. 길거리 스냅, 여행지의 일상, 인물과 배경이 반반쯤 함께 읽히는 다큐멘터리 장면에 씁니다. 인물을 화면 옆쪽에 두고 지나가는 순간을 담은 듯한 구도가 잘 어울립니다. 광각만큼 과장되지 않고 50mm만큼 배경을 잘라내지 않아, 인물이 어디서 무엇을 하는지 한 번에 읽힙니다.",
+      "body": "35mm는 풀프레임 기준 가로 화각 약 63도로, 사람이 두 눈을 정면으로 둔 시야와 비슷합니다. 그래서 사진을 봤을 때 “내가 거기 서서 본 것 같다”는 현장감이 남습니다. 24mm처럼 가까운 사물이 부풀지도 않고, 85mm처럼 배경이 납작하게 압축되지도 않습니다. 인물이 화면의 3분의 1쯤을 차지하고 나머지 3분의 2에 거리와 건물, 지나가는 사람들이 함께 읽히는 비율이 잘 맞습니다. 카메라는 눈높이에 두고 피사체까지 3~4미터 거리를 두면, 인물의 걸음이나 표정이 자연스럽게 담깁니다.\n\n프롬프트에서는 “35mm documentary street photograph, eye-level, subject about three meters away, candid mid-stride”처럼 화각·높이·거리·순간을 함께 적습니다. 배경은 조금 흐리게 하되 무슨 장소인지 알아볼 수 있을 정도로 남겨야 합니다. “f/2.8, moderate background separation, street context still readable”가 좋은 기준이고, f/1.4처럼 너무 열면 배경이 뭉개져 다큐멘터리 느낌이 사라집니다. 인물은 화면 한쪽에 비대칭으로 두고 시선이 이동하는 방향에 여백을 주면 스냅 사진다운 추진력이 생깁니다. 빛은 늦은 오후의 부드러운 측광이나 흐린 날 확산광이 어울리고, 비 온 뒤 젖은 노면은 반응을 살짝 더해 줍니다.\n\n앞선 볼륨의 Vol.01 c-01 아이레벨 거리 스냅도 35mm를 썼지만, 그 카드는 눈높이라는 앵글에 초점을 맞춘 것이고 이 카드는 35mm라는 화각 자체가 만드는 현장감과 배경 맥락을 다룹니다. 실패는 네 갈래입니다. 첫째, 배경이 너무 흐려 어디인지 알 수 없는 경우 — “moderate depth of field, background readable, f/2.8”로 조리개를 조이고 “bokeh” 같은 단어를 빼세요. 둘째, 인물이 카메라를 똑바로 쳐다보며 포즈를 취하는 경우 — “candid unposed moment, looking ahead, mid-stride, not looking at camera”를 넣습니다. 셋째, 광각처럼 가장자리가 휘거나 얼굴이 길게 나오는 경우 — “natural 35mm perspective, no wide-angle distortion, no fisheye”를 붙이세요. 넷째, 영상에서 배경 행인들이 한 방향으로 미끄러지는 경우 — “natural walking pedestrians, steady eye-level camera, subtle handheld sway”로 움직임을 자연스럽게 잡아 줍니다.",
+      "chips": [
+        "길거리 스냅",
+        "여행 다큐",
+        "현장감"
+      ],
+      "spec": "35mm · 63° 화각 · 3~4m 거리 · f/2.8 · 배경 맥락 유지",
+      "prompt": "35mm documentary street photograph, eye-level candid mid-stride moment of a woman in her early thirties with shoulder-length dark hair in a charcoal wool coat crossing a quiet city street in soft late-afternoon light, placed slightly to the left of frame, modest shopping street with plain unmarked awnings and bicycles stretching behind her, natural human field of view, moderate background separation at f/2.8 with the street context still readable, honest everyday proportions, subtle natural motion, muted natural colors, film-like reportage realism, photorealistic, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“35mm street photography”는 알아듣기 쉽지만 “cinematic”, “epic” 같은 단어가 섞이면 배경을 과하게 흐리거나 극적인 색으로 기울기 쉽습니다. “candid, documentary, f/2.8, background readable, muted natural color”로 담백하게 쓰고 `--style raw`로 자연스러운 톤을 잡으세요. “bokeh”를 빼면 현장 맥락이 더 잘 남습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "배경이 흐릿한 프레임에 행인이 늘어서고 인물이 미끄러지는 경향이 있어 “steady handheld eye-level camera, natural walking motion, pedestrians moving naturally, no sliding feet”를 넣는 편이 좋습니다. 카메라는 인물을 옆에서 천천히 따라가는 트래킹이나 고정 샷이 어울립니다."
+        },
+        {
+          "model": "Kling",
+          "note": "인물이 걸을 때 얼굴이나 손이 흐려지거나 배경이 멜팅되는 경우가 있습니다. “keep face sharp, natural walking gait, consistent 35mm street perspective, steady camera”를 붙이고 걸음 속도를 보통으로 지정하세요. “slow motion”은 스냅 느낌을 죽이니 피합니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "장면 전환이나 카메라 움직임이 과해져 스냅 사진보다 뮤직비디오처럼 보이기 쉽습니다. “documentary street snapshot, static camera, natural everyday movement, no dramatic effect”로 차분하게 잡고 클립은 3~4초로 짧게 씁니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/lens-depth/c-02.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "늦은 오후 젖은 도시 도로를 눈높이에서 걸어가는 차콜 코트 여성, 왼쪽 화면에 인물을 두고 뒤로 가게와 자전거가 맥락처럼 남는 35mm 다큐멘터리 스냅 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/lens-depth/c-02-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-03",
+      "title": "50mm 표준 렌즈 · 왜곡 없는 정직한 비례",
+      "titleEn": "50mm Standard Prime",
+      "when": "인간의 시야와 비슷한 화각으로 얼굴과 사물의 비례를 왜곡 없이 담는 표준 렌즈입니다. 인물의 상반신, 일상적인 거리의 장면, 사물과 사람을 같은 무게로 보여 주고 싶을 때 씁니다. 광각의 과장도 망원의 압축도 없어 화면 속 비례가 눈으로 보는 것과 가장 비슷합니다. 카메라를 2~3m 떨어뜨려 놓고 대화하듯 자연스럽게 담는 장면에 어울립니다.",
+      "body": "50mm는 풀프레임 기준 가로 화각 약 47도로, 화면 모서리까지의 왜곡이 적고 사람의 눈이 사물을 인식하는 비례에 가깝습니다. 그래서 “가장 정직한 렌즈”라고 불립니다. 코가 커지지도, 얼굴이 납작해지지도 않고, 배경 건물이 과장되지도, 인물 뒤에 빽빽하게 붙지도 않습니다. 대신 화면에 무엇을 넣고 뺄지는 촬영자가 직접 골라야 합니다. 50mm로 인물을 크게 담으려면 카메라를 가까이 대야 하고, 배경을 많이 보여 주려면 뒤로 물러서야 합니다. 그 거리 조절이 곧 50mm의 문법입니다.\n\n프롬프트에서는 “50mm standard prime lens, camera about 2.5 meters away, eye-level, waist-up composition, natural undistorted facial proportions”처럼 적습니다. 배경은 f/2.8이면 흐리되 형태는 남고, f/4~f/5.6이면 실내 풍경까지 함께 읽힙니다. 예를 들어 “50mm standard lens, waist-up, small wooden cafe table, ceramic cup and notebook, softly blending interior with shelves and a potted plant still recognizable, gentle window light f/2.8”처럼 쓰면 정직한 비례와 일상적인 거리감이 함께 남습니다. 조명은 부드러운 창가 빛이나 흐린 날 확산광이 50mm의 담백한 인상을 잘 살립니다. 배경이 무질서하면 50mm는 숨겨 주지 않으므로 미리 정리된 배경을 고르는 것이 좋습니다.\n\n실패는 네 갈래입니다. 첫째, 50mm라고 했는데 24mm처럼 얼굴이 부풀거나 배경이 휘는 경우 — “standard 50mm perspective, no wide-angle distortion, natural facial proportions”를 넣고 “wide-angle”이라는 단어를 지우세요. 둘째, 반대로 85mm처럼 배경이 완전히 사라지는 경우 — “f/2.8, background recognizable, moderate depth of field”로 조리개를 조이고 “creamy bokeh”를 빼세요. 셋째, 인물이 어색하게 잘려 어깨나 손이 화면 밖으로 이상하게 나가는 경우 — “waist-up composition, hands resting naturally on the table”처럼 팔과 손의 위치를 지정하세요. 넷째, 영상에서 표정 변화가 뻣뻣한 경우 — “subtle natural movement, gentle blink, calm smile, steady 50mm framing”을 넣고 큰 동작은 피합니다.",
+      "chips": [
+        "상반신 일상",
+        "자연스러운 비례",
+        "카페·실내"
+      ],
+      "spec": "50mm · 47° 화각 · 2.5m 거리 · f/2.8 · 비례 왜곡 최소",
+      "prompt": "50mm standard prime lens photograph, a woman in her early thirties with shoulder-length dark hair sitting naturally at a small wooden cafe table beside a large window, waist-up composition shot from about 2.5 meters away at eye level, a ceramic cup and an open notebook on the table, honest undistorted facial proportions, softly blending interior background with wooden shelves and a potted plant still recognizable, gentle diffused window light from the left, f/2.8, natural true-to-life color, calm candid everyday moment, photorealistic, sharp focus on eyes, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“50mm lens”는 비교적 잘 지켜지지만 “portrait”만 강조하면 85mm처럼 배경을 부드럽게 날려 버리기 쉽습니다. “50mm, f/2.8, background recognizable, natural perspective”를 함께 쓰고 `--style raw`로 과한 미화를 줄이세요. “shallow depth of field”나 “bokeh”를 빼면 50mm 특유의 담백한 거리감이 남습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "인물 표정과 고개 움직임이 클수록 얼굴이 흐려지거나 비율이 흔들리기 쉽습니다. “50mm lens, steady eye-level camera, natural subtle movement, keep facial proportions consistent, both eyes sharp”를 넣고, 고개를 살짝 돌리거나 시선을 옮기는 정도의 작은 동작을 지정하세요."
+        },
+        {
+          "model": "Kling",
+          "note": "장면이 길어지면 인물의 얼굴형이 미묘하게 달라지거나 배경 물체가 흐물거리는 경우가 있습니다. “natural undistorted face, consistent 50mm perspective, steady window light, no morphing”을 붙이고 첫 프레임에 얼굴이 정면을 향하게 둔 뒤 3~5초 짧게 쓰는 편이 안정적입니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "50mm 같은 중간 화각은 모델이 자주 “영화 같은” 보케나 과장된 색으로 밀어붙이기 쉽습니다. “plain everyday 50mm photo, moderate depth of field, natural muted color, no cinematic grade”로 차분하게 잡으세요. 클립은 3~4초로 짧게 씁니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/lens-depth/c-03.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "큰 창가 카페 테이블에 앉아 오른쪽 창밖을 바라보는 올리브색 카디건 여성, 커피잔과 펼친 노트, 뒤로 나무 선반과 화분이 또렷이 남는 50mm 표준 화각의 상반신 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/lens-depth/c-03-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-04",
+      "title": "85mm 포트레이트 · 얼굴 비례 보정과 배경 분리",
+      "titleEn": "85mm Portrait Telephoto",
+      "when": "얼굴이 가장 자연스럽게 보이고 배경이 부드럽게 흐려지는 인물 전용 초점거리입니다. 프로필, 화보, 감정이 중심인 클로즈업에서 얼굴의 비례를 편안하게 잡아 줍니다. 가슴 위나 어깨 위로 크롭하고, 배경은 나뭇잎이나 도시 불빛처럼 점 광원이 있을 때 보케가 잘 살아납니다. 50mm보다 더 가까이 부를 수 없어 편안한 거리에서 자연스러운 표정을 끌어냅니다.",
+      "body": "85mm는 풀프레임 기준 가로 화각 약 28도로, 인물 사진의 표준으로 불리는 망원 렌즈입니다. 2~3미터 밖에서 촬영하기 때문에 코가 얼굴 앞으로 도드라지지 않고 얼굴의 가로세로 비율이 편안해 보입니다. 망원 특유의 원근 압축이 귀와 어깨를 얼굴 뒤로 살짝 밀어 내고, 개방 조리개(f/1.8~f/2.8)를 쓰면 인물 뒤 배경이 부드럽게 흩어져 시선이 눈과 표정에 머뭅니다. 이때 배경 보케는 구형 렌즈의 자연스러운 둥근 모양입니다. Vol.06 c-07의 아나모픽 2x 렌즈가 만드는 타원형 보케와는 다른, 평범한 85mm 포트레이트 렌즈의 둥근 보케라고 구분해 두면 좋습니다.\n\n프롬프트에서는 “85mm portrait lens, f/1.8, camera about 2.5 meters away at eye level, waist-up three-quarter pose, creamy round bokeh background”처럼 적습니다. 배경은 나뭇잎 사이로 스며드는 빛이나 멀리 흩어진 공원 램프처럼 점 광원이 있어야 원형 보케가 예쁘게 맺힙니다. “both eyes sharp, shallow depth of field, flattering natural facial proportions”로 초점과 비례를 함께 잡고, 빛은 노을의 낮은 역광이나 흐린 날 확산광을 골라 머리카락에 윤곽광이 살짝 걸리게 하면 화보 느낌이 살아납니다. 어깨와 몸은 카메라에 대해 45도쯤 돌려 입체감을 주고, 시선은 렌즈에서 살짝 비켜 공원의 먼 곳을 보게 하세요.\n\n실패는 네 갈래입니다. 첫째, 배경 보케가 과장되거나 소용돌이처럼 일그러지는 경우 — “creamy round natural bokeh, gentle background blur, no swirly bokeh, no heavy lens flare”로 세기를 정하세요. 둘째, 얼굴이 너무 가깝게 크롭되어 이마나 턱이 잘리는 경우 — “waist-up framing, full head and shoulders inside frame, comfortable headroom”을 넣습니다. 셋째, 피부가 플라스틱처럼 매끈해지는 경우 — “natural skin texture, visible fine pores, minimal makeup”을 추가하세요. 넷째, 영상에서 얼굴이 흐물거리거나 눈이 초점에서 벗어나는 경우 — “sharp eyes, consistent facial features, steady eye-level camera, subtle natural head movement”를 넣고 표정 변화를 작게 가져갑니다.",
+      "chips": [
+        "인물 화보",
+        "프로필",
+        "배경 분리"
+      ],
+      "spec": "85mm · 28° 화각 · f/1.8 · 2.5m 거리 · 둥근 보케",
+      "prompt": "85mm portrait photograph, a woman in her early thirties with shoulder-length dark hair standing in a city park at golden hour, three-quarter waist-up framing, camera about 2.5 meters away at eye level, warm low sunlight rimming her hair and cheek, genuine relaxed half-smile looking slightly off camera, background of trees and distant park lamps dissolving into creamy round bokeh at f/1.8, flattering natural facial proportions, both eyes sharply in focus, soft warm tones, photorealistic editorial portrait, natural skin texture, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“85mm portrait”만 쓰면 배경을 과하게 날리고 얼굴을 지나치게 매끈하게 미화하는 경향이 있습니다. “f/1.8, creamy round bokeh, natural skin texture, both eyes sharp”를 넣고 `--style raw`로 화보 보정을 줄이세요. “anamorphic”이나 “oval bokeh”는 타원 보케를 부르므로 일반 85mm에는 쓰지 않습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "인물이 고개를 크게 돌리면 눈이 초점에서 벗어나거나 얼굴 윤곽이 흔들리기 쉽습니다. “85mm portrait lens, sharp eyes, subtle natural head movement, steady focus on face, creamy bokeh background”를 넣고 미소 짓거나 시선을 옮기는 정도의 작은 움직임으로 제한하세요."
+        },
+        {
+          "model": "Kling",
+          "note": "얼굴 클로즈업에서 피부가 뭉개지거나 머리카락 윤곽이 배경과 섞이는 경우가 있습니다. “keep facial detail, natural skin texture, consistent face, keep hair edges clean, steady golden-hour rim light”을 붙이고 3~5초 안에 끝내는 편이 좋습니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "보케를 과장하거나 배경까지 얼굴처럼 일그러뜨리는 경향이 있습니다. “natural round bokeh, clean background blur, sharp eyes, natural face, no distortion”으로 잡고, 카메라 무빙은 넣지 말고 고정에 가깝게 두세요."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/lens-depth/c-04.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "노을 빛 도시 공원에서 옅게 미소 지으며 먼 곳을 바라보는 여성의 가슴 위 화보, 따뜻한 역광이 머리카락을 감싸고 나무와 공원 램프가 부드러운 둥근 보케로 흩어지는 85mm 인물 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/lens-depth/c-04-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-05",
+      "title": "135mm 망원 압축 · 배경을 바짝 당겨 쌓는 원근",
+      "titleEn": "135mm Telephoto Compression",
+      "when": "먼 배경을 크게 당겨 인물 뒤에 빽빽하게 쌓아 올리는 압축 효과를 보여 줍니다. 인물은 작게 유지하면서 뒤의 산이나 도시 빌딩, 해를 화면 가득 끌어오고 싶을 때 씁니다. 카메라가 피사체에서 10m 이상 떨어져 있어 앞뒤 거리가 압축돼 보이고, 배경이 마치 인물 바로 뒤에 붙어 있는 벽처럼 느껴집니다. 스포츠, 공연, 풍경 인물처럼 물러설 수 없는 상황에도 씁니다.",
+      "body": "135mm는 풀프레임 기준 가로 화각 약 18도의 망원 렌즈입니다. 인물 사진에서는 85mm보다 한 단계 더 멀리 물러나는 렌즈로, 10~20미터 거리에서 상반신이나 전신을 담습니다. 망원 렌즈의 특징은 좁은 화각으로 배경의 일부만 잘라내는 것이고, 여기에 촬영 거리가 멀어지면서 앞뒤 사물의 크기 차이가 눈에 띄게 줄어듭니다. 그 결과 5킬로미터 뒤의 산과 2미터 뒤의 나무가 같은 두께로 붙어 보이고, 해가 어깨 바로 옆에 커다랗게 걸립니다. 이 압축 효과는 화각 자체보다 “멀리서 망원으로 찍었다”는 조건이 함께 만들며, 85mm보다 135mm에서 훨씬 강하게 드러납니다.\n\n프롬프트에서는 “135mm telephoto lens, camera 15 meters away from the subject, compressed perspective, distant mountain towering directly behind her, layered ridges stacked behind her shoulders, f/2.8”처럼 렌즈·거리·배경 층을 함께 적어야 합니다. “telephoto compression”이라는 말만 쓰고 거리를 빼면 모델은 그냥 평범한 인물 사진에 큰 산을 합성합니다. 인물은 화면 아래쪽에 작게 두고 배경이 화면의 대부분을 차지하게 하면 압축감이 분명해집니다. 긴 초점거리는 같은 조리개에서도 심도가 얕아지므로, 인물은 또렷하게 두고 가까운 풀숲만 살짝 흐리게 하는 f/2.8~f/4가 알맞습니다. 빛은 해 질 무렵의 낮은 측광이 배경 산의 능선을 입체적으로 만들어 줍니다.\n\n실패는 네 갈래입니다. 첫째, “135mm”라고 썼는데 50mm처럼 인물과 배경이 멀리 떨어져 평범하게 나오는 경우 — “strong telephoto compression, background appears large and close behind subject, camera far away”를 넣고 인물 크기를 화면의 4분의 1 정도로 낮추세요. 둘째, 배경이 흐려져 형태를 알 수 없는 경우 — “background in sharp focus, f/5.6, detailed distant mountain ridge”로 조리개를 조이세요. 셋째, 인물이 작아져서 얼굴이 뭉개지는 경우 — “sharp focus on subject, clear facial features, natural face”를 붙이고 인물 비율을 너무 작게 잡지 않습니다. 넷째, 영상에서 먼 배경이 흔들리거나 앞뒤가 따로 움직이는 경우 — “stable telephoto perspective, background locked to subject, compressed depth, slow steady camera”를 넣어 배경을 인물에 고정시킵니다.",
+      "chips": [
+        "산·스카이라인",
+        "배경 압축",
+        "원거리 인물"
+      ],
+      "spec": "135mm · 18° 화각 · 15m 거리 · f/2.8 · 배경 압축",
+      "prompt": "135mm telephoto lens photograph, a woman in her early thirties with shoulder-length dark hair wearing a rust-orange coat standing on a grassy ridge in the mid-ground, camera positioned far away about 15 meters at eye level, a giant snow-capped mountain peak and layered valley ridges appearing enormous directly behind her, strong telephoto perspective compression stacking the distant layers right behind her shoulders, foreground meadow grasses softly blurred, crisp golden-hour side light, f/2.8, natural warm tones, photorealistic travel editorial photograph, sharp focus on subject, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“135mm telephoto lens, compressed perspective”를 문장 앞에 두고 인물을 화면에서 작게 잡아야 배경이 크게 당겨집니다. 인물을 크게 묘사하면 모델이 85mm 인물 사진처럼 배경을 흐리게 뭉갭니다. `--no wide-angle, fisheye, tilted horizon`으로 광각 해석을 막고 `--style raw`를 함께 쓰세요."
+        },
+        {
+          "model": "Runway",
+          "note": "망원 장면은 카메라가 흔들리면 배경 산이 좌우로 크게 흔들리거나 인물과 배경의 원근이 따로 놀기 쉽습니다. “locked-off telephoto shot, stable compressed perspective, background stays fixed behind subject, minimal camera movement”를 넣고, 천천히 걸어가는 인물을 고정 카메라로 담는 구성을 권합니다."
+        },
+        {
+          "model": "Kling",
+          "note": "먼 배경의 산이나 구름이 프레임마다 흐물거리거나 눈과 다른 부위의 초점이 흔들리는 경우가 있습니다. “sharp subject, stable distant mountain, consistent compressed perspective, steady light”를 붙이고, 인물의 움직임은 작게, 클립은 3~5초로 유지하세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "망원 구도를 16:9로 압축하면서 인물이 너무 작아지거나 배경이 과장돼 촌스러운 합성처럼 보이는 경향이 있습니다. “realistic telephoto compression, subject clearly visible, natural mountain backdrop, no collage look”으로 잡고, 카메라 움직임을 넣지 않는 편이 안전합니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/lens-depth/c-05.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "언덕에 선 주황 코트 여성 뒤로 거대한 설산과 겹겹의 계곡 능선이 바짝 붙어 올라온 135mm 망원 압축 장면, 가까운 풀숲만 살짝 흐리다"
+      },
+      "thumb": {
+        "src": "/images/atlas/lens-depth/c-05-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    },
+    {
+      "id": "c-06",
+      "title": "딥 포커스 · 팬 포커스 — f/16으로 전경부터 원경까지",
+      "titleEn": "Deep Focus & Pan Focus (f/11–f/16)",
+      "when": "조리개를 f/11~f/16까지 조여 화면 안 모든 거리를 선명하게 담는 심도 제어입니다. 전경의 풀잎, 중간의 인물, 원경의 산까지 한 장면에 또렷하게 살리고 싶은 풍경·건축·그룹 화보에서 씁니다. 얕은 심도와 정반대로, 배경을 흐리지 않고 장소 전체를 읽히게 합니다. 초점을 하이퍼포컬 디스턴스에 두고 셔터 속도를 확보하는 것이 핵심입니다.",
+      "body": "사람들은 아웃포커스와 보케를 “좋은 사진의 조건”처럼 여기지만, 풍경·건축·거리 사진에는 반대로 화면 안의 모든 거리가 또렷해야 하는 장면이 많습니다. 조리개를 f/11이나 f/16까지 조이면 피사계심도가 깊어져, 1미터 앞의 야생화와 10킬로미터 뒤의 산 능선이 한 장에 모두 선명하게 담깁니다. 이렇게 화면 전체에 초점이 걸린 상태를 딥 포커스(deep focus), 초점 거리를 특정하지 않고 전경부터 원경까지 다 선명하게 잡는 기법을 팬 포커스(pan focus)라고 부릅니다. 초점을 무한대에 맞추는 대신, 전경의 절반과 원경의 무한대까지가 심도 안에 들어오는 지점인 하이퍼포컬 디스턴스에 맞추는 것이 기본입니다. 반대로 f/22처럼 너무 조이면 회절 때문에 전체가 살짝 부드러워지므로 f/11~f/16이 실용적인 상한선입니다.\n\n프롬프트에서는 “deep focus landscape, f/16, everything sharp from foreground to far horizon, hyperfocal distance, no bokeh”처럼 적는 것이 핵심입니다. “sharp”만 쓰면 모델은 인물만 선명하고 배경은 흐릿한 인물 사진을 그리기 쉽습니다. “near wildflowers and mossy stones crisp in the foreground, stone bridge and walking figure sharp in the mid-ground, lakeside village and distant mountain ridge pin-sharp”처럼 전경·중경·원경을 층별로 나열해야 모델이 각 거리에 초점이 걸린 화면을 만듭니다. 화각은 24~35mm가 알맞고, 넓은 풍경에서 f/11~f/16이면 모든 층이 심도 안에 들어옵니다. 빛은 흐린 날 확산광이나 이른 아침의 고른 빛이 좋습니다. 강한 역광은 대비를 키워 그림자 속 디테일을 잃게 만듭니다.\n\n이 카드는 렌즈의 조리개가 심도를 제어하는 방식을 다룹니다. Vol.05 c-10의 랙 포커스가 한 샷 안에서 초점을 1~2초 사이에 옮기는 “시간에 따른 전환”이라면, 이 카드는 초점을 옮기지 않고 f/16 하나로 처음부터 끝까지 선명하게 유지하는 “조리개에 의한 심도”입니다. Vol.06 c-07의 타원 보케와도 달리, 보케를 만들지 않는 것이 목표입니다. 실패는 네 갈래입니다. 첫째, “f/16”이라고 썼는데 배경이 여전히 흐린 경우 — “everything in focus, deep depth of field, no background blur, no bokeh”를 문장 앞쪽에 넣고 “shallow depth of field”나 “cinematic bokeh”를 지우세요. 둘째, 너무 크게 조여서 전체가 뿌옇게 나오는 경우 — “f/11, crisp sharp detail, no diffraction softness, no haze”로 조리개를 낮추세요. 셋째, 전경만 유독 커지고 왜곡되는 경우 — “35mm lens, natural perspective, moderate foreground scale”로 화각과 전경 비중을 조정합니다. 넷째, 영상에서 초점이 프레임마다 앞뒤로 오가는 경우 — “locked deep focus, consistent sharpness across all planes, static focus, no focus breathing”을 넣습니다.",
+      "chips": [
+        "풍경·건축",
+        "그룹 화보",
+        "f/11~f/16"
+      ],
+      "spec": "f/16 · 하이퍼포컬 · 35mm · 전경~원경 전부 선명 · 보케 없음",
+      "prompt": "deep focus landscape photograph at f/16, everything sharp from the nearest foreground to the far horizon, a woman in her early thirties with shoulder-length dark hair in a navy coat walking across an old stone bridge in the middle of the frame, crisp wildflowers and weathered mossy stones in the near foreground, a calm river, a small lakeside village with tiled roofs and a towering distant mountain ridge all rendered pin-sharp with no bokeh, hyperfocal distance focus, 35mm lens at f/16, bright soft overcast daylight, rich fine detail across every plane, natural color, photorealistic, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“deep focus”, “everything in focus”, “f/16”을 함께 넣고 “bokeh”, “shallow depth of field”를 빼야 배경까지 선명하게 나옵니다. 그래도 배경을 흐리게 그리는 경향이 있으면 “sharp foreground wildflowers, sharp distant mountains, pin-sharp detail everywhere, no blur”를 반복해 강조하세요. `--style raw`를 쓰면 과장된 시네마틱 보정이 줄어듭니다."
+        },
+        {
+          "model": "Runway",
+          "note": "영상 모델은 배경을 흐리게 두는 인물 샷에 익숙해 딥 포커스를 잘 유지하지 못하는 경향이 있습니다. “deep focus, everything sharp, no background blur, static focus, consistent depth of field”를 넣고, 카메라는 고정이나 아주 느린 팬으로 두어 초점이 흔들리지 않게 하세요."
+        },
+        {
+          "model": "Kling",
+          "note": "프레임이 길어지면 배경이 슬금슬금 흐려지거나 초점이 인물에게만 붙는 경우가 있습니다. “keep all planes sharp, deep depth of field f/16, no focus pull, static camera, detailed distant mountains”을 붙이고, 클립은 3~5초로 짧게 가져가세요."
+        },
+        {
+          "model": "PixVerse",
+          "note": "영상을 만들며 자동으로 배경을 흐리게 하거나 색을 과하게 보정하는 경향이 있습니다. “everything sharp, deep focus landscape, no bokeh, natural color, no cinematic blur”로 못 박고, 빠른 카메라 무빙을 피하세요."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/lens-depth/c-06.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "맑은 개울 위 오래된 돌다리를 건너는 네이비 코트 여성과 전경의 야생화·이끼 바위, 호숫가 마을과 먼 산 능선까지 전경부터 원경까지 또렷하게 담긴 f/16 딥 포커스 풍경"
+      },
+      "thumb": {
+        "src": "/images/atlas/lens-depth/c-06-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "author": "ktoolu",
+  "ogImage": {
+    "src": "/images/atlas/lens-depth/og.jpg",
+    "width": 1200,
+    "height": 630,
+    "alt": "ktoolu 프롬프트 도감 Vol.07 렌즈·화각·심도 — 카페 창가에 앉은 여성의 상반신과 뒤로 나무 선반·화분이 자연스럽게 남는 50mm 표준 화각 장면 위에 볼륨 제목을 얹은 표지"
+  },
+  "toolIds": [
+    "midjourney",
+    "runway",
+    "kling",
+    "pixverse"
+  ]
+}
