@@ -1,6 +1,8 @@
+import Link from "next/link";
 import { ExternalLink } from "lucide-react";
 import { OutboundLink } from "@/components/outbound-link";
 import type { MakingWork, Work } from "@/lib/works";
+import { getWorkPage } from "@/lib/works-pages";
 
 const PLATFORM_LABEL: Record<Work["platform"], string> = {
   web: "웹",
@@ -18,12 +20,15 @@ function platformLabel(work: Work) {
 
 /** 운영 중인 작품 카드 — 누르면 작품(서브도메인·스토어)으로 바로 이동 */
 export function WorkCard({ work, source }: { work: Work; source: string }) {
+  const hasPage = !!getWorkPage(work.id);
+
   return (
+    <div className="group flex h-full flex-col overflow-hidden rounded-xl border border-border/50 bg-card transition-all hover:-translate-y-0.5 hover:border-border hover:shadow-md">
     <OutboundLink
       href={work.url}
       eventName="made_card_click"
       eventParams={{ tool_id: work.id, tool_name: work.name, source }}
-      className="group flex h-full flex-col overflow-hidden rounded-xl border border-border/50 bg-card transition-all hover:-translate-y-0.5 hover:border-border hover:shadow-md"
+      className="flex flex-1 flex-col"
     >
       <div className="overflow-hidden border-b border-border/50 bg-muted/30" style={{ aspectRatio: "768 / 375" }}>
         {/* /_next/image는 이 배포에서 404라 <img>를 직접 쓴다 */}
@@ -56,6 +61,15 @@ export function WorkCard({ work, source }: { work: Work; source: string }) {
         </span>
       </div>
     </OutboundLink>
+      {hasPage && (
+        <Link
+          href={`/made/${work.id}`}
+          className="border-t border-border/50 px-5 py-3 text-xs font-semibold text-muted-foreground transition-colors hover:bg-muted/40 hover:text-foreground"
+        >
+          업데이트 소식 →
+        </Link>
+      )}
+    </div>
   );
 }
 

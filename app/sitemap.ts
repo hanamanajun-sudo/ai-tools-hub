@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { getPosts } from "@/lib/posts";
 import { getAtlasVolumes, getActiveCategories } from "@/lib/atlas";
+import { getWorkPages } from "@/lib/works-pages";
 
 const BASE_URL = "https://ktoolu.com";
 
@@ -58,5 +59,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     url: `${BASE_URL}${path}`,
   }));
 
-  return [...staticPages, ...atlasPages, ...postPages];
+  // 제품 페이지: 내용 파일이 있는 제품만. lastModified는 가장 최근 업데이트 날짜.
+  const workDetailPages: MetadataRoute.Sitemap = getWorkPages().map((p) => ({
+    url: `${BASE_URL}/made/${p.id}`,
+    lastModified: new Date(p.updates[0].date),
+  }));
+
+  return [...staticPages, ...workDetailPages, ...atlasPages, ...postPages];
 }
