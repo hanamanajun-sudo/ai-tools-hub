@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ExternalLink } from "lucide-react";
+import { Bell, ExternalLink } from "lucide-react";
 import { OutboundLink } from "@/components/outbound-link";
 import type { MakingWork, Work } from "@/lib/works";
 import { getWorkPage } from "@/lib/works-pages";
@@ -9,8 +9,8 @@ const PLATFORM_LABEL: Record<Work["platform"], string> = {
   android: "Android 앱",
 };
 
-function hostLabel(work: Work) {
-  return work.platform === "android" ? "Google Play" : work.url.replace(/^https?:\/\//, "");
+function openLabel(work: Work) {
+  return work.platform === "android" ? "Google Play" : "바로 열기";
 }
 
 function platformLabel(work: Work) {
@@ -42,7 +42,7 @@ export function WorkCard({ work, source }: { work: Work; source: string }) {
           className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
         />
       </div>
-      <div className="flex flex-1 flex-col p-5">
+      <div className="flex flex-1 flex-col p-5 pb-4">
         <div className="mb-3 flex items-center gap-2">
           <span className="rounded-full border border-emerald-500/20 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-medium text-emerald-600 dark:text-emerald-400">
             운영 중
@@ -52,23 +52,32 @@ export function WorkCard({ work, source }: { work: Work; source: string }) {
           </span>
         </div>
         <h3 className="mb-1.5 font-semibold text-foreground transition-colors group-hover:text-primary">{work.name}</h3>
-        <p className="mb-4 flex-1 text-sm leading-relaxed text-muted-foreground" style={{ wordBreak: "keep-all" }}>
+        <p className="flex-1 text-sm leading-relaxed text-muted-foreground" style={{ wordBreak: "keep-all" }}>
           {work.tagline}
         </p>
-        <span className="inline-flex items-center gap-1 text-xs text-primary">
-          {hostLabel(work)}
-          <ExternalLink className="h-3 w-3 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-        </span>
       </div>
     </OutboundLink>
-      {hasPage && (
-        <Link
-          href={`/made/${work.id}`}
-          className="border-t border-border/50 px-5 py-3 text-xs font-semibold text-muted-foreground transition-colors hover:bg-muted/40 hover:text-foreground"
+      {/* 스토어(채운 버튼)와 업데이트 소식(테두리 버튼)은 모양으로 구분한다 */}
+      <div className="flex gap-2 px-5 pb-5">
+        <OutboundLink
+          href={work.url}
+          eventName="made_card_click"
+          eventParams={{ tool_id: work.id, tool_name: work.name, source }}
+          className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg bg-primary px-3 py-2 text-xs font-semibold text-primary-foreground transition-opacity hover:opacity-90"
         >
-          업데이트 소식 →
-        </Link>
-      )}
+          {openLabel(work)}
+          <ExternalLink className="h-3.5 w-3.5" />
+        </OutboundLink>
+        {hasPage && (
+          <Link
+            href={`/made/${work.id}`}
+            className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-primary/40 px-3 py-2 text-xs font-semibold text-primary transition-colors hover:bg-primary/10"
+          >
+            <Bell className="h-3.5 w-3.5" />
+            업데이트 소식
+          </Link>
+        )}
+      </div>
     </div>
   );
 }
