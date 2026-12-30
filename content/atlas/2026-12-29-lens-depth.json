@@ -3,12 +3,12 @@
   "slug": "lens-depth",
   "category": "look",
   "volume": 7,
-  "title": "렌즈·화각·심도 6가지 — 초점거리를 바꾸면 원근이 달라진다",
-  "subtitle": "24mm 광각부터 135mm 망원 압축, f/16 딥 포커스까지. 같은 인물을 어떤 렌즈로 어느 거리에서 담는지에 따라 화면이 달라지는 여섯 가지.",
-  "description": "AI 영상·이미지 프롬프트에 쓰는 렌즈·화각·심도 여섯 가지. 24mm 광각, 35mm 스냅, 50mm 표준, 85mm 포트레이트, 135mm 망원 압축, f/16 딥 포커스를 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "같은 사람이 서 있는 같은 자리에서도 렌즈를 바꾸면 화면은 다른 사진이 됩니다. 24mm는 좁은 골목을 넓게 펼치고 가까운 사물을 부풀리며, 50mm는 눈으로 보는 비례를 그대로 담고, 85mm는 배경을 부드럽게 흩어 얼굴을 앞으로 데려옵니다. 망원으로 물러서면 먼 산이 인물 어깨 뒤에 바짝 다가오고, 조리개를 f/16까지 조이면 전경의 풀잎과 원경의 능선이 한꺼번에 또렷해집니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙, 실사 질감을 다뤘다면, 이 볼륨은 카메라 앞에 어떤 렌즈를 달고 어디에 서서 어느 조리개로 찍는지를 다룹니다. 이 볼륨의 이미지 여섯 장은 모두 AI로 생성한 것이고, 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었습니다. 24mm 광각의 환경 인물, 35mm 다큐멘터리 스냅, 50mm 표준의 정직한 비례, 85mm 포트레이트의 배경 분리, 135mm 망원의 압축, f/16 딥 포커스의 전 거리 선명함까지 여섯 가지는 각각 넓이, 현장감, 비례, 분리, 압축, 선명이라는 서로 다른 층에서 초점거리와 조리개가 장면을 바꾸는 방식을 보여 줍니다. 각 카드에는 초점거리의 특성이 드러나는 생성 이미지, 언제 이 렌즈를 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 결과를 보고 화각과 거리, 조리개를 조정하는 편이 낫습니다.",
+  "title": "렌즈·화각·심도 7가지 — 초점거리를 바꾸면 원근이 달라진다",
+  "subtitle": "24mm 광각부터 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로까지. 같은 인물을 어떤 렌즈로 어느 거리에서 담는지에 따라 화면이 달라지는 일곱 가지.",
+  "description": "AI 영상·이미지 프롬프트에 쓰는 렌즈·화각·심도 일곱 가지. 24mm 광각, 35mm 스냅, 50mm 표준, 85mm 포트레이트, 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로를 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "같은 사람이 서 있는 같은 자리에서도 렌즈를 바꾸면 화면은 다른 사진이 됩니다. 24mm는 좁은 골목을 넓게 펼치고 가까운 사물을 부풀리며, 50mm는 눈으로 보는 비례를 그대로 담고, 85mm는 배경을 부드럽게 흩어 얼굴을 앞으로 데려옵니다. 망원으로 물러서면 먼 산이 인물 어깨 뒤에 바짝 다가오고, 조리개를 f/16까지 조이면 전경의 풀잎과 원경의 능선이 한꺼번에 또렷해집니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙, 실사 질감을 다뤘다면, 이 볼륨은 카메라 앞에 어떤 렌즈를 달고 어디에 서서 어느 조리개로 찍는지를 다룹니다. 이 볼륨의 이미지 일곱 장은 모두 AI로 생성한 것이고, 앞의 여섯 카드는 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었으며, 마지막 매크로 카드만 인물 없이 꿀벌과 꽃을 화면 가득 담았습니다. 24mm 광각의 환경 인물, 35mm 다큐멘터리 스냅, 50mm 표준의 정직한 비례, 85mm 포트레이트의 배경 분리, 135mm 망원의 압축, f/16 딥 포커스의 전 거리 선명함, 100mm 매크로의 1:1 극초접사까지 일곱 가지는 각각 넓이, 현장감, 비례, 분리, 압축, 선명, 배율이라는 서로 다른 층에서 초점거리와 조리개가 장면을 바꾸는 방식을 보여 줍니다. 각 카드에는 초점거리의 특성이 드러나는 생성 이미지, 언제 이 렌즈를 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 결과를 보고 화각과 거리, 조리개를 조정하는 편이 낫습니다.",
   "howToUse": [
-    "프롬프트에는 렌즈 이름과 숫자를 함께 적습니다. “wide-angle”이나 “zoom lens”만 쓰면 모델이 어느 정도의 넓이인지, 얼마나 압축할지 결정하지 못합니다. “24mm wide-angle”, “50mm standard prime”, “135mm telephoto lens”, “f/16 deep focus”처럼 초점거리와 조리개를 숫자로 밝히세요.",
+    "프롬프트에는 렌즈 이름과 숫자를 함께 적습니다. “wide-angle”이나 “zoom lens”만 쓰면 모델이 어느 정도의 넓이인지, 얼마나 압축할지 결정하지 못합니다. “24mm wide-angle”, “50mm standard prime”, “135mm telephoto lens”, “f/16 deep focus”, “100mm macro, 1:1 magnification”처럼 초점거리·조리개·배율을 숫자로 밝히세요.",
     "원근 과장과 압축은 화각만으로 정해지지 않습니다. 카메라와 피사체 사이의 거리를 문장에 함께 적어야 합니다. 광각은 “camera close to subject, about one meter away”로 가까이 붙고, 망원 압축은 “camera 15 meters away”처럼 멀리 물러서야 배경이 인물 뒤로 당겨집니다.",
     "한 장면에 렌즈 특성은 하나만 앞세웁니다. 광각 과장과 얕은 심도, 망원 압축과 딥 포커스를 동시에 요구하면 모델은 중간쯤의 어중간한 화면을 냅니다. 카드마다 적어 둔 초점거리나 조리개 하나를 중심에 두고, 나머지는 세기를 낮춰 곁들이세요."
   ],
@@ -306,10 +306,59 @@
         "kling",
         "pixverse"
       ]
+    },
+    {
+      "id": "c-07",
+      "title": "매크로 100mm · 1:1 극초접사와 얕은 피사계 심도",
+      "titleEn": "100mm Macro Lens · 1:1 Extreme Close-Up & Razor-Thin Depth of Field",
+      "when": "1:1 배율로 동전만 한 곤충이나 꽃잎을 화면 가득 담는 100mm 매크로 렌즈입니다. 초점면이 몇 밀리미터에 불과해 겹눈 하나에 초점이 맞으면 몸통은 이미 크림처럼 흐려집니다. 꽃과 곤충, 이슬 맺힌 잎사귀, 작은 제품의 질감처럼 작은 것의 구조를 크게 보여 주고 싶은 장면에 씁니다. 사람 얼굴을 크게 담는 클로즈업 프레이밍이 아니라, 접사 배율 하나로 초점 거리와 심도의 규칙을 통째로 바꾸는 렌즈입니다.",
+      "body": "매크로 렌즈는 그냥 가까이 붙는 렌즈가 아니라, 센서 위에 실물과 같은 크기(1:1 배율)로 피사체를 맺히게 하는 렌즈입니다. 100mm 매크로는 최대 배율 1:1에 최소 초점 거리가 30cm 안팎이라, 50mm나 60mm 매크로보다 한 뼘 더 물러서서 같은 배율을 얻습니다. 그 거리 덕분에 곤충을 놀라게 하지 않고 조명이나 반사판을 넣을 공간도 남습니다. 이 카드는 초점 거리 숫자보다 “배율”이 화면을 지배하는 경우를 다룹니다. Vol.01 c-06의 클로즈업·익스트림 클로즈업이 사람 얼굴을 크게 담는 프레이밍의 이름이라면, 매크로는 손톱만 한 피사체를 화면 가득 채우도록 광학적으로 확대하는 방식입니다. Vol.07 c-04의 85mm 포트레이트가 1~2미터 밖 인물의 배경을 부드럽게 떼어 내는 얕은 심도라면, 여기서는 초점면 자체가 몇 밀리미터로 줄어드는 다른 세계입니다.\n\n매크로에서 가장 중요한 사실은 심도가 촬영 거리에 반비례해 극단적으로 얇아진다는 점입니다. 1:1 배율에서는 조리개를 f/16까지 조여도 피사계 심도가 1~2밀리미터에 불과해, 벌의 겹눈에 초점이 맞는 순간 옆의 더듬이 끝과 등 뒤의 날개는 이미 흐릿해집니다. 보통은 f/2.8~f/8에서 얇은 초점면을 그대로 살리거나, f/8~f/11에서 초점을 조금씩 옮겨 여러 장을 합치는 포커스 스태킹(focus stacking)으로 피사체 전체를 선명하게 만듭니다. 배경은 자연스럽게 크림처럼 녹아내리는데, 이때의 보케는 100mm 구형 렌즈 특유의 크고 둥근 모양이라 Vol.06 c-07의 아나모픽 타원 보케와는 모양부터 다릅니다. 빛은 이른 아침의 부드러운 역광이 좋습니다. 잔털과 이슬방울에 금빛 림 라이트가 걸리면서 얇은 초점면 안의 디테일이 살아납니다.\n\n프롬프트에서는 “extreme macro photograph, 100mm macro lens, 1:1 magnification, f/2.8, razor-thin depth of field, only the compound eye and antennae in sharp focus, rest melting into creamy bokeh”처럼 배율·조리개·초점 부위를 숫자와 이름으로 못 박아야 합니다. “macro”나 “close-up”만 쓰면 모델은 사람 얼굴을 크게 담은 일반 클로즈업이나 전체가 선명한 곤충 표본 사진을 그리기 쉽습니다. “fills the frame, life-size, a 5mm honeybee”처럼 실제 크기와 배율을 함께 적으면 피사체가 거대해지거나 미니어처처럼 보이는 것을 막을 수 있습니다. “dew drops on the petal edge catching backlight” 같은 작은 소품을 넣으면 배율감이 더 분명해집니다.\n\n실패는 네 갈래입니다. 첫째, 초점면이 너무 넓어 벌 전체가 선명한 경우 — “only the eye in razor-sharp focus, the back and wings already soft, shallow macro depth of field of a few millimeters”로 초점 범위를 좁히고 “everything sharp, deep focus”를 지우세요. 둘째, 반대로 너무 흐려 피사체를 알아볼 수 없는 경우 — “sharp compound eye, crisp antennae, detailed pollen grains on the head”로 최소한의 선명한 부위를 지정하세요. 셋째, 다리가 여섯 개를 넘거나 더듬이가 세 개로 늘어나는 해부학 오류 — “anatomically correct honeybee, two antennae, six legs, translucent veined wings”를 넣고 “insect swarm”이나 “multiple insects”를 피하세요. 넷째, 영상에서 초점이 프레임마다 앞뒤로 미끄러지거나 카메라가 흔들리는 경우 — “static macro shot, locked focus plane, tripod, slow subtle movement of the antennae only, no focus breathing”을 붙이고 클립을 3~5초로 짧게 가져가세요.",
+      "chips": [
+        "꽃·곤충 접사",
+        "1:1 배율",
+        "극얕은 심도"
+      ],
+      "spec": "100mm 매크로 · 1:1 배율 · f/2.8 · 초점면 수 mm · 크리미 보케",
+      "prompt": "extreme macro photograph shot with a 100mm macro lens at 1:1 magnification and f/2.8, razor-thin depth of field only a few millimeters deep, a tiny honeybee feeding on a dew-covered purple wildflower, the bee's compound eye and elbowed antennae pin-sharp while its fuzzy back, abdomen and translucent wings already dissolve into soft blur, glistening dew drops on the petal edge catching golden morning backlight, background melted into smooth round creamy bokeh discs of green and lilac, life-size subject filling most of the frame, natural soft rim light on fine hairs, photorealistic, ultra detailed, no text, no lettering, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“macro photography”나 “close-up”만 넣으면 얼굴 클로즈업이나 전체가 선명한 곤충 표본 사진이 나오기 쉽습니다. “extreme macro, 100mm macro lens, 1:1 magnification, razor-thin depth of field, only the compound eye sharp, creamy bokeh”처럼 배율과 초점 부위를 함께 적고, `--style raw`로 과장된 보정을 줄이세요. `--no text, watermark, extra legs, deformed antennae`로 해부학 오류와 글자를 덜어내면 좋습니다. “macro”는 때때로 피사체를 거대하게 그리므로 “life-size, tiny honeybee”로 크기를 밝히세요."
+        },
+        {
+          "model": "Runway",
+          "note": "영상 모델은 얕은 심도를 유지하면서 초점이 프레임마다 미세하게 흔들리는(focus breathing) 경향이 있습니다. “static macro shot, locked focus plane, tripod, shallow depth of field, only the eye in focus, no focus pull, no zoom”을 넣고, 카메라는 고정, 피사체 움직임은 “subtle antennae twitch, gentle breeze in the petals” 정도로 작게 두세요. 클립은 3~5초가 안전합니다."
+        },
+        {
+          "model": "Kling",
+          "note": "접사 장면에서 피사체 일부가 프레임 밖으로 크게 움직이거나 형태가 늘어나는 경우가 있습니다. “subject stays centered, consistent anatomy, two antennae, six legs, stable macro framing, slow motion”을 넣고 카메라 무빙 단어를 빼세요. 배경 보케가 과하게 소용돌이치면 “calm still background, smooth round bokeh”를 덧붙입니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "영상으로 만들 때 색을 과하게 채우거나 배경을 인위적으로 흐리게 뭉개는 경향이 있습니다. “natural color, gentle morning light, realistic macro bokeh, no heavy saturation, no artificial blur”로 눌러 주고, 빠른 움직임을 요구하지 마세요."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/lens-depth/c-07.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "보랏빛 꽃잎의 이슬방울 사이에 앉아 꿀을 빠는 꿀벌의 겹눈과 더듬이에만 초점이 맞고 등과 날개, 초록빛 배경은 크림처럼 흐려진 100mm 매크로 1:1 극초접사 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/lens-depth/c-07-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
     }
   ],
   "publishedAt": "2026-12-29",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/lens-depth/og.jpg",
