@@ -3,12 +3,12 @@
   "slug": "lens-depth",
   "category": "look",
   "volume": 7,
-  "title": "렌즈·화각·심도 7가지 — 초점거리를 바꾸면 원근이 달라진다",
-  "subtitle": "24mm 광각부터 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로까지. 같은 인물을 어떤 렌즈로 어느 거리에서 담는지에 따라 화면이 달라지는 일곱 가지.",
-  "description": "AI 영상·이미지 프롬프트에 쓰는 렌즈·화각·심도 일곱 가지. 24mm 광각, 35mm 스냅, 50mm 표준, 85mm 포트레이트, 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로를 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "같은 사람이 서 있는 같은 자리에서도 렌즈를 바꾸면 화면은 다른 사진이 됩니다. 24mm는 좁은 골목을 넓게 펼치고 가까운 사물을 부풀리며, 50mm는 눈으로 보는 비례를 그대로 담고, 85mm는 배경을 부드럽게 흩어 얼굴을 앞으로 데려옵니다. 망원으로 물러서면 먼 산이 인물 어깨 뒤에 바짝 다가오고, 조리개를 f/16까지 조이면 전경의 풀잎과 원경의 능선이 한꺼번에 또렷해집니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙, 실사 질감을 다뤘다면, 이 볼륨은 카메라 앞에 어떤 렌즈를 달고 어디에 서서 어느 조리개로 찍는지를 다룹니다. 이 볼륨의 이미지 일곱 장은 모두 AI로 생성한 것이고, 앞의 여섯 카드는 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었으며, 마지막 매크로 카드만 인물 없이 꿀벌과 꽃을 화면 가득 담았습니다. 24mm 광각의 환경 인물, 35mm 다큐멘터리 스냅, 50mm 표준의 정직한 비례, 85mm 포트레이트의 배경 분리, 135mm 망원의 압축, f/16 딥 포커스의 전 거리 선명함, 100mm 매크로의 1:1 극초접사까지 일곱 가지는 각각 넓이, 현장감, 비례, 분리, 압축, 선명, 배율이라는 서로 다른 층에서 초점거리와 조리개가 장면을 바꾸는 방식을 보여 줍니다. 각 카드에는 초점거리의 특성이 드러나는 생성 이미지, 언제 이 렌즈를 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 결과를 보고 화각과 거리, 조리개를 조정하는 편이 낫습니다.",
+  "title": "렌즈·화각·심도 8가지 — 초점거리를 바꾸면 원근이 달라진다",
+  "subtitle": "24mm 광각부터 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로, 틸트시프트까지. 같은 인물을 어떤 렌즈로 어느 거리에서 담는지에 따라 화면이 달라지는 여덟 가지.",
+  "description": "AI 영상·이미지 프롬프트에 쓰는 렌즈·화각·심도 여덟 가지. 24mm 광각, 35mm 스냅, 50mm 표준, 85mm 포트레이트, 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로, 틸트시프트를 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "같은 사람이 서 있는 같은 자리에서도 렌즈를 바꾸면 화면은 다른 사진이 됩니다. 24mm는 좁은 골목을 넓게 펼치고 가까운 사물을 부풀리며, 50mm는 눈으로 보는 비례를 그대로 담고, 85mm는 배경을 부드럽게 흩어 얼굴을 앞으로 데려옵니다. 망원으로 물러서면 먼 산이 인물 어깨 뒤에 바짝 다가오고, 조리개를 f/16까지 조이면 전경의 풀잎과 원경의 능선이 한꺼번에 또렷해집니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙, 실사 질감을 다뤘다면, 이 볼륨은 카메라 앞에 어떤 렌즈를 달고 어디에 서서 어느 조리개로 찍는지를 다룹니다. 이 볼륨의 이미지 여덟 장은 모두 AI로 생성한 것이고, 앞의 여섯 카드는 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었으며, 일곱 번째 매크로 카드는 인물 없이 꿀벌과 꽃을, 마지막 틸트시프트 카드는 높은 곳에서 내려다본 광장의 작은 군중과 트램을 화면 가득 담았습니다. 24mm 광각의 환경 인물, 35mm 다큐멘터리 스냅, 50mm 표준의 정직한 비례, 85mm 포트레이트의 배경 분리, 135mm 망원의 압축, f/16 딥 포커스의 전 거리 선명함, 100mm 매크로의 1:1 극초접사, 틸트시프트의 미니어처 효과와 선택적 초점 띠까지 여덟 가지는 각각 넓이, 현장감, 비례, 분리, 압축, 선명, 배율, 초점면이라는 서로 다른 층에서 초점거리와 조리개, 렌즈 면의 기울기가 장면을 바꾸는 방식을 보여 줍니다. 각 카드에는 초점거리의 특성이 드러나는 생성 이미지, 언제 이 렌즈를 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 결과를 보고 화각과 거리, 조리개를 조정하는 편이 낫습니다.",
   "howToUse": [
-    "프롬프트에는 렌즈 이름과 숫자를 함께 적습니다. “wide-angle”이나 “zoom lens”만 쓰면 모델이 어느 정도의 넓이인지, 얼마나 압축할지 결정하지 못합니다. “24mm wide-angle”, “50mm standard prime”, “135mm telephoto lens”, “f/16 deep focus”, “100mm macro, 1:1 magnification”처럼 초점거리·조리개·배율을 숫자로 밝히세요.",
+    "프롬프트에는 렌즈 이름과 숫자를 함께 적습니다. “wide-angle”이나 “zoom lens”만 쓰면 모델이 어느 정도의 넓이인지, 얼마나 압축할지 결정하지 못합니다. “24mm wide-angle”, “50mm standard prime”, “135mm telephoto lens”, “f/16 deep focus”, “100mm macro, 1:1 magnification”, “45mm tilt-shift, f/2.8 miniature effect”처럼 초점거리·조리개·배율·렌즈 기능을 숫자와 이름으로 밝히세요.",
     "원근 과장과 압축은 화각만으로 정해지지 않습니다. 카메라와 피사체 사이의 거리를 문장에 함께 적어야 합니다. 광각은 “camera close to subject, about one meter away”로 가까이 붙고, 망원 압축은 “camera 15 meters away”처럼 멀리 물러서야 배경이 인물 뒤로 당겨집니다.",
     "한 장면에 렌즈 특성은 하나만 앞세웁니다. 광각 과장과 얕은 심도, 망원 압축과 딥 포커스를 동시에 요구하면 모델은 중간쯤의 어중간한 화면을 냅니다. 카드마다 적어 둔 초점거리나 조리개 하나를 중심에 두고, 나머지는 세기를 낮춰 곁들이세요."
   ],
@@ -355,10 +355,59 @@
         "kling",
         "pixverse"
       ]
+    },
+    {
+      "id": "c-08",
+      "title": "틸트시프트 · 선택적 초점면과 미니어처 효과",
+      "titleEn": "Tilt-Shift Lens · Selective Focus Plane & Miniature Effect",
+      "when": "초점면을 기울여 화면의 한 줄기만 선명하게 남기거나 도시 풍경을 장난감 미니어처처럼 작아 보이게 만드는 연출입니다. 45mm 안팎의 틸트시프트 렌즈로 높은 곳에서 내려다보면 사람과 차가 장난감처럼 작아집니다. 긴 식탁이나 진열대에서 시선을 한 줄로 모으거나, 여행지 광장을 아기자기한 모형 세트처럼 바꾸고 싶을 때 씁니다. 85mm 포트레이트의 얕은 심도와 달리 초점면 자체를 비스듬히 기울이는 것이 핵심입니다.",
+      "body": "틸트시프트 렌즈는 렌즈의 광축을 센서 면에 대해 기울이는 틸트(tilt)와 평행하게 위아래로 움직이는 시프트(shift), 두 가지 기능을 가진 렌즈입니다. 보통 렌즈는 센서와 나란히 달려 있어 초점면이 화면과 평행하지만, 틸트를 주면 초점면이 비스듬히 기울어집니다. 이때 초점면과 렌즈면, 센서면이 한 직선에서 만난다는 스키어플루크(Scheimpflug) 원리에 따라, 가까운 아래쪽과 먼 위쪽을 한꺼번에 선명하게 담는 대각선 초점 띠가 생깁니다. 시프트는 카메라를 들지 않고 렌즈만 움직여 고층 건물의 수직선을 곧게 세우는 기능이라, 이 카드가 다루는 초점 띠와는 다른 축입니다.\n\n이 카드는 초점면을 비트는 틸트 쪽을 다룹니다. 첫째는 선택적 초점입니다. 긴 식탁 위의 접시들이나 제품 진열대, 걷는 사람들 사이에서 한 줄기만 선명하게 남기고 나머지를 흐리게 하면 시선이 그 띠를 따라 자연스럽게 이동합니다. 둘째는 미니어처 효과(fake tilt-shift)입니다. 높은 곳에서 내려다본 도시 풍경에 얇은 초점 띠를 가로로 걸면 사람과 차가 장난감처럼 작아 보이고, 화면 전체가 스케일 모형 세트처럼 느껴집니다. 이 효과는 세 가지가 겹쳐야 비로소 제대로 보입니다. 높은 곳에서 아래로 내려다보는 시점, 초점 띠를 화면 중간에 가로로 가두는 틸트, 그리고 f/2.8~f/4처럼 조리개를 연 얕은 심도입니다. Vol.07 c-04의 85mm 포트레이트가 주인공 뒤의 배경을 원형 보케로 떼어 내는 것이라면, 여기서는 보케가 위아래 대역으로만 나뉘고 중간 띠는 끝까지 선명합니다.\n\n프롬프트에서는 “tilt-shift photograph, 45mm tilt-shift lens, f/2.8, miniature effect, a narrow horizontal band of sharp focus across the middle of the frame, top and bottom heavily blurred, high angle view of a busy old town square, tiny pedestrians and a red vintage tram looking like toys, saturated colors”처럼 초점 띠의 위치와 방향, 시점의 높이, 크기감을 한꺼번에 못 박아야 합니다. “tilt-shift”나 “miniature effect”만 쓰면 모델은 평범한 얕은 심도 사진이나 진짜 장난감 세트를 그리기 쉽습니다. “narrow horizontal band of sharp focus, everything above and below the band out of focus, not a single focal point”처럼 띠 모양을 문장으로 설명하고, “high angle, looking down from a tall building”으로 카메라 높이를 밝히세요. “tiny pedestrians, small cars, toy-like scale” 같은 크기 단서를 넣으면 스케일 감각이 살아납니다.\n\n실패는 네 갈래입니다. 첫째, 초점이 한 점에만 맞고 주변을 원형 보케로 풀어 버리는 평범한 얕은 심도 사진이 나오는 경우 — “a sharp band stretching across the full width of the frame, blur only above and below the band, not a round bokeh background”로 띠 모양을 강조하고 “shallow depth of field, bokeh”를 지우세요. 둘째, 위아래가 살짝만 흐려져 미니어처 느낌이 약한 경우 — “strong miniature effect, the top third and bottom third completely out of focus, people and cars look like tiny toys”로 세기를 올리세요. 셋째, 작은 사람들의 얼굴이나 팔이 뭉개지거나 뒤틀리는 경우 — “simple clean tiny figures, natural poses, no distorted limbs”를 넣고 “crowd”나 “dozens of people”로 인원을 늘리지 마세요. 넷째, 초점 띠 안의 간판 글자가 깨져 보이거나 건물 수직선이 기우는 경우 — “no text, no lettering, no signage, straight vertical buildings, level horizon”을 붙이고, “dutch angle”이나 “tilted horizon”이 섞이지 않게 하세요.",
+      "chips": [
+        "도시 미니어처",
+        "선택적 초점 띠",
+        "스키어플루크"
+      ],
+      "spec": "45mm 틸트시프트 · ±8° 틸트 · f/2.8 · 가로 초점 띠 · 미니어처 스케일",
+      "prompt": "tilt-shift miniature photograph shot with a 45mm tilt-shift lens at f/2.8, strong miniature effect: only a narrow horizontal band across the middle third of the frame is in razor-sharp focus while the top and bottom thirds melt into heavy soft blur, high angle view looking down at a charming European old town square in bright afternoon sun, tiny pedestrians crossing the cobblestones, a red vintage tram, small cars, colorful striped market awnings, a stone fountain and green trees looking like a tiny toy scale model, vivid saturated colors, crisp detail inside the focus band, photorealistic, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“tilt-shift”만 넣으면 평범한 얕은 심도 사진이 나오기 쉽습니다. “tilt-shift miniature effect, narrow horizontal band of sharp focus across the middle, top and bottom heavily blurred, high angle aerial view, tiny toy-like people”처럼 띠 모양과 시점을 함께 적고, `--style raw`로 과한 보정을 줄이세요. `--no text, watermark, tilted horizon, dutch angle`로 글자와 기운 수평선을 덜어내면 좋습니다. 실제 축소 모형처럼 보이게 하려면 “saturated colors, high contrast, toy scale”을 덧붙이고, “macro”나 “close-up”을 넣으면 장난감 클로즈업으로 흐르니 피하세요."
+        },
+        {
+          "model": "Runway",
+          "note": "영상 모델은 미니어처 효과를 한 점 보케로 해석해 초점 띠가 사라지는 경향이 있습니다. “tilt-shift miniature video, horizontal band of sharp focus stays across the middle, top and bottom blurred, high angle locked-off view”로 띠를 고정하고, “no zoom, no focus pull, no rack focus, no camera tilt”를 붙이세요. 사람과 트램이 너무 빠르게 움직이면 장난감 느낌이 깨지므로 “slow tiny movement, miniature toy motion”으로 속도를 낮추고 클립은 3~5초가 안전합니다."
+        },
+        {
+          "model": "Kling",
+          "note": "인물이 많은 장면에서 얼굴과 팔다리가 뭉개지거나 걷는 자세가 어색해지기 쉽습니다. “simple clean tiny figures, natural walking poses, consistent scale, stable high angle view”를 넣고 카메라 무빙 단어는 빼세요. 건물 수직선이 기울지 않게 “straight vertical buildings, level horizon, no dutch tilt”를 덧붙이고, 인원이 많을수록 오류가 늘어나니 군중 대신 몇 명만 남기는 편이 안전합니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "색을 과하게 채우거나 배경을 인위적으로 뭉개는 경향이 있습니다. “natural afternoon sunlight, vivid but natural colors, realistic tilt-shift blur, no heavy saturation, no artificial vignette”로 눌러 주고, 빠른 카메라 이동이나 줌을 요구하지 마세요. 초점 띠가 위아래로 흔들리면 “steady tilt-shift focus band, static camera”를 첫 문장에 넣으세요."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/lens-depth/c-08.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "높은 곳에서 내려다본 유럽 구시가지 광장에 붉은 트램과 시장 천막, 작은 행인들이 보이고 화면 가운데 가로 띠만 선명하게 남은 채 위쪽 건물과 아래쪽 지붕이 부드럽게 흐려진 틸트시프트 미니어처 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/lens-depth/c-08-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
     }
   ],
   "publishedAt": "2026-12-29",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/lens-depth/og.jpg",
