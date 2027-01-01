@@ -3,12 +3,12 @@
   "slug": "lens-depth",
   "category": "look",
   "volume": 7,
-  "title": "렌즈·화각·심도 8가지 — 초점거리를 바꾸면 원근이 달라진다",
-  "subtitle": "24mm 광각부터 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로, 틸트시프트까지. 같은 인물을 어떤 렌즈로 어느 거리에서 담는지에 따라 화면이 달라지는 여덟 가지.",
-  "description": "AI 영상·이미지 프롬프트에 쓰는 렌즈·화각·심도 여덟 가지. 24mm 광각, 35mm 스냅, 50mm 표준, 85mm 포트레이트, 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로, 틸트시프트를 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "같은 사람이 서 있는 같은 자리에서도 렌즈를 바꾸면 화면은 다른 사진이 됩니다. 24mm는 좁은 골목을 넓게 펼치고 가까운 사물을 부풀리며, 50mm는 눈으로 보는 비례를 그대로 담고, 85mm는 배경을 부드럽게 흩어 얼굴을 앞으로 데려옵니다. 망원으로 물러서면 먼 산이 인물 어깨 뒤에 바짝 다가오고, 조리개를 f/16까지 조이면 전경의 풀잎과 원경의 능선이 한꺼번에 또렷해집니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙, 실사 질감을 다뤘다면, 이 볼륨은 카메라 앞에 어떤 렌즈를 달고 어디에 서서 어느 조리개로 찍는지를 다룹니다. 이 볼륨의 이미지 여덟 장은 모두 AI로 생성한 것이고, 앞의 여섯 카드는 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었으며, 일곱 번째 매크로 카드는 인물 없이 꿀벌과 꽃을, 마지막 틸트시프트 카드는 높은 곳에서 내려다본 광장의 작은 군중과 트램을 화면 가득 담았습니다. 24mm 광각의 환경 인물, 35mm 다큐멘터리 스냅, 50mm 표준의 정직한 비례, 85mm 포트레이트의 배경 분리, 135mm 망원의 압축, f/16 딥 포커스의 전 거리 선명함, 100mm 매크로의 1:1 극초접사, 틸트시프트의 미니어처 효과와 선택적 초점 띠까지 여덟 가지는 각각 넓이, 현장감, 비례, 분리, 압축, 선명, 배율, 초점면이라는 서로 다른 층에서 초점거리와 조리개, 렌즈 면의 기울기가 장면을 바꾸는 방식을 보여 줍니다. 각 카드에는 초점거리의 특성이 드러나는 생성 이미지, 언제 이 렌즈를 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 결과를 보고 화각과 거리, 조리개를 조정하는 편이 낫습니다.",
+  "title": "렌즈·화각·심도 9가지 — 초점거리를 바꾸면 원근이 달라진다",
+  "subtitle": "24mm 광각부터 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로, 틸트시프트, 어안 렌즈까지. 같은 인물을 어떤 렌즈로 어느 거리에서 담는지에 따라 화면이 달라지는 아홉 가지.",
+  "description": "AI 영상·이미지 프롬프트에 쓰는 렌즈·화각·심도 아홉 가지. 24mm 광각, 35mm 스냅, 50mm 표준, 85mm 포트레이트, 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로, 틸트시프트, 어안 렌즈를 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "같은 사람이 서 있는 같은 자리에서도 렌즈를 바꾸면 화면은 다른 사진이 됩니다. 24mm는 좁은 골목을 넓게 펼치고 가까운 사물을 부풀리며, 50mm는 눈으로 보는 비례를 그대로 담고, 85mm는 배경을 부드럽게 흩어 얼굴을 앞으로 데려옵니다. 망원으로 물러서면 먼 산이 인물 어깨 뒤에 바짝 다가오고, 조리개를 f/16까지 조이면 전경의 풀잎과 원경의 능선이 한꺼번에 또렷해집니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙, 실사 질감을 다뤘다면, 이 볼륨은 카메라 앞에 어떤 렌즈를 달고 어디에 서서 어느 조리개로 찍는지를 다룹니다. 이 볼륨의 이미지 아홉 장은 모두 AI로 생성한 것이고, 앞의 여섯 카드는 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었으며, 일곱 번째 매크로 카드는 인물 없이 꿀벌과 꽃을, 여덟 번째 틸트시프트 카드는 높은 곳에서 내려다본 광장의 작은 군중과 트램을, 마지막 어안 렌즈 카드는 좁은 골목 한가운데 선 여성의 뒤로 건물이 머리 위까지 둥글게 휘어 감기는 장면을 화면 가득 담았습니다. 24mm 광각의 환경 인물, 35mm 다큐멘터리 스냅, 50mm 표준의 정직한 비례, 85mm 포트레이트의 배경 분리, 135mm 망원의 압축, f/16 딥 포커스의 전 거리 선명함, 100mm 매크로의 1:1 극초접사, 틸트시프트의 미니어처 효과와 선택적 초점 띠, 어안 렌즈의 180° 곡선 왜곡까지 아홉 가지는 각각 넓이, 현장감, 비례, 분리, 압축, 선명, 배율, 초점면, 곡률이라는 서로 다른 층에서 초점거리와 조리개, 렌즈 면의 기울기, 화각 설계가 장면을 바꾸는 방식을 보여 줍니다. 각 카드에는 초점거리의 특성이 드러나는 생성 이미지, 언제 이 렌즈를 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 결과를 보고 화각과 거리, 조리개를 조정하는 편이 낫습니다.",
   "howToUse": [
-    "프롬프트에는 렌즈 이름과 숫자를 함께 적습니다. “wide-angle”이나 “zoom lens”만 쓰면 모델이 어느 정도의 넓이인지, 얼마나 압축할지 결정하지 못합니다. “24mm wide-angle”, “50mm standard prime”, “135mm telephoto lens”, “f/16 deep focus”, “100mm macro, 1:1 magnification”, “45mm tilt-shift, f/2.8 miniature effect”처럼 초점거리·조리개·배율·렌즈 기능을 숫자와 이름으로 밝히세요.",
+    "프롬프트에는 렌즈 이름과 숫자를 함께 적습니다. “wide-angle”이나 “zoom lens”만 쓰면 모델이 어느 정도의 넓이인지, 얼마나 압축할지 결정하지 못합니다. “24mm wide-angle”, “50mm standard prime”, “135mm telephoto lens”, “f/16 deep focus”, “100mm macro, 1:1 magnification”, “45mm tilt-shift, f/2.8 miniature effect”, “8mm fisheye, 180° barrel distortion”처럼 초점거리·조리개·배율·렌즈 기능·화각을 숫자와 이름으로 밝히세요.",
     "원근 과장과 압축은 화각만으로 정해지지 않습니다. 카메라와 피사체 사이의 거리를 문장에 함께 적어야 합니다. 광각은 “camera close to subject, about one meter away”로 가까이 붙고, 망원 압축은 “camera 15 meters away”처럼 멀리 물러서야 배경이 인물 뒤로 당겨집니다.",
     "한 장면에 렌즈 특성은 하나만 앞세웁니다. 광각 과장과 얕은 심도, 망원 압축과 딥 포커스를 동시에 요구하면 모델은 중간쯤의 어중간한 화면을 냅니다. 카드마다 적어 둔 초점거리나 조리개 하나를 중심에 두고, 나머지는 세기를 낮춰 곁들이세요."
   ],
@@ -404,10 +404,59 @@
         "kling",
         "pixverse"
       ]
+    },
+    {
+      "id": "c-09",
+      "title": "어안 렌즈 · 180° 곡선 왜곡과 휘어진 직선",
+      "titleEn": "Fisheye Lens · 180° Barrel Distortion & Bending Lines",
+      "when": "직선을 둥글게 휘어 화면 전체를 물고기눈처럼 부풀리는 180° 어안 렌즈 연출입니다. 8~10mm 어안 렌즈를 피사체 바로 앞에 들이대면 코앞의 얼굴과 손은 커지고, 뒤쪽 건물과 지평선은 가장자리를 따라 둥글게 휘어 감깁니다. 좁은 골목이나 돔 천장, 스케이트파크처럼 공간 전체를 한 장에 감아 넣거나, 얼굴을 우스꽝스럽게 부풀린 셀피 느낌을 만들 때 씁니다. 24mm 광각이 직선을 곧게 둔 채 원근만 과장하는 것과 달리, 일부러 선을 곡선으로 비트는 것이 핵심입니다.",
+      "body": "어안 렌즈(fisheye lens)는 사람 눈의 화각인 약 46°를 훌쩍 넘어 180°에 가까운 반구를 한 장의 센서에 우겨 넣는 렌즈입니다. 풀프레임 기준 초점거리는 보통 8~10mm이고, 화면 네 귀퉁이까지 영상이 꽉 차는 대각선 어안(full-frame diagonal fisheye)과 네 모서리가 검게 잘려 동그란 원이 되는 원형 어안(circular fisheye)으로 나뉩니다. 16:9 도감 이미지에는 화면을 꽉 채우는 대각선 어안이 어울립니다. 핵심은 왜곡의 방향입니다. 어안 렌즈는 반구를 평면에 펼치려다 보니 중심에서 멀어질수록 화각을 빽빽하게 눌러 담는 배럴 왜곡을 일부러 남겨 둡니다. 그래서 렌즈 중심을 지나는 직선은 곧게 남지만, 그 밖의 직선은 중심에서 멀수록 바깥으로 부풀어 원호를 그리고, 머리 위로 지나가는 처마나 건물 모서리는 화면 가장자리를 따라 둥글게 감깁니다. 가장자리로 갈수록 사물이 압축되고 가운데가 상대적으로 크게 보이는 이 왜곡이 물고기 눈으로 세상을 본 듯한 둥근 화면을 만듭니다.\n\n쓰임새는 크게 두 갈래입니다. 첫째는 공간 감아 담기입니다. 좁은 골목 한가운데에 서서 카메라를 살짝 위로 들면 양옆 건물이 머리 위로 모여들어 하늘을 아치형 터널로 감싸고, 돔 천장이나 원형 도서관, 스케이트보드 볼처럼 곡선이 많은 공간은 화면 전체가 둥근 지구본처럼 보입니다. 둘째는 코앞 셀피 과장입니다. 렌즈를 얼굴 30cm 앞에 들이대면 코와 이마는 커지고 어깨와 발은 급격히 작아지며, 손을 렌즈 쪽으로 뻗으면 손만 거대해집니다. 다른 카드와의 차이도 분명합니다. Vol.07 c-01의 24mm 광각은 직선을 곧게 세우는 렌즈라 건물 모서리가 기울지 않고 원근만 과장되며, Vol.01 c-11의 웜즈아이 뷰는 바닥에 붙인 낮은 시점이 주인공이라 14mm 화각에서도 수직선이 곧게 섭니다. Vol.05 c-06의 FPV 드론 카드는 방사형 속도선과 모션 블러가 핵심이고, Vol.06 c-07의 아나모픽 렌즈는 가장자리가 살짝 휘는 정도의 약한 배럴 왜곡과 타원형 보케를 함께 보여 줍니다. 어안 렌즈는 이들과 달리 화면을 채우는 모든 직선이 눈에 띄게 굽는 것이 정체성입니다.\n\n프롬프트에서는 “fisheye” 한 단어에 기대지 말고 화각 숫자와 곡률의 방향을 함께 적습니다. “8mm fisheye lens, 180-degree field of view, extreme barrel distortion, curved horizon, all straight lines bowing into wide arcs around the center, buildings bending inward and arching overhead”처럼 렌즈 이름, 화각, 선이 휘는 모양을 한꺼번에 못 박으세요. 피사체는 화면 한가운데에 둡니다. 중심을 지나는 직선만 곧게 남기 때문에 얼굴을 중앙에 놓으면 얼굴 비례는 지키면서 뒤쪽 건물만 휘게 만들 수 있습니다. “full-frame diagonal fisheye filling the entire frame, edge to edge”로 화면을 꽉 채우게 하고, “rectilinear, straight lines, architectural photography, tilt-shift”처럼 선을 곧게 세우는 단어는 빼세요. 카메라를 살짝 위로 기울이면(“camera tilted slightly upward, looking up”) 건물과 지평선이 위로 감기며, 수평으로 두면 지평선만 활처럼 굽습니다. “circular fisheye with a black border”는 동그란 원 안에 상이 맺히는 화면을 일부러 원할 때만 쓰세요.\n\n실패는 네 갈래입니다. 첫째, 평범한 14mm 초광각으로 나와 직선이 곧게 선 경우 — “extreme 180-degree fisheye, strong barrel distortion, horizon bowing in a wide arc, buildings curving and arching overhead”로 세기를 올리고 “wide-angle, rectilinear, straight vertical lines, tilt-shift”를 지우세요. 둘째, 화면 안에 검은 원형 테두리가 생기거나 사진이 작은 유리구슬처럼 표현되는 경우 — “full-frame fisheye filling the whole frame edge to edge, no black border, no circular vignette, no lens ball”을 붙이고 “crystal ball, peephole, circular mask”를 피하세요. 셋째, 얼굴과 손이 뭉개지는 경우(눈이 멀리 떨어지거나 이가 뭉개지고 손가락이 여분으로 붙는 경우) — 얼굴을 중앙에 두고 “subject centered, natural face proportions, natural hands, distortion only in the surrounding buildings”를 넣으며, “close-up selfie, stretched face” 같은 표현은 빼세요. 넷째, 가장자리 간판 글자가 뒤틀려 깨져 보이는 경우 — “no text, no signage, no shop signs, plain walls”를 넣고, 글자가 몰린 시장 골목보다 담벼락이 많은 주택가를 고르세요.",
+      "chips": [
+        "곡선 지평선",
+        "배럴 왜곡",
+        "코앞 셀피"
+      ],
+      "spec": "8~10mm 어안 · 180° 화각 · f/2.8 · 배럴 왜곡 · 곡선 지평선",
+      "prompt": "extreme 180-degree fisheye photograph shot with an 8mm full-frame diagonal fisheye lens at f/2.8, heavy barrel distortion wrapping the whole scene into a round globe, all straight lines bowing into wide arcs around the center of the frame, a young woman with shoulder-length dark hair in a mustard-yellow hoodie standing very close in the center of the frame smiling naturally, tall pastel European old-town buildings on both sides bending inward and arching overhead like a tunnel, cobblestone street curving, blue sky with fluffy clouds enclosed in a round shape above, bright afternoon sunlight, crisp detail, vivid natural colors, photorealistic, natural face proportions, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“fisheye” 한 단어만 넣으면 약한 배럴 왜곡이나 평범한 광각으로 나오는 경향이 있습니다. “8mm fisheye lens, 180 degree field of view, extreme barrel distortion, curved horizon, buildings bending inward overhead”처럼 화각 숫자와 선의 곡률을 함께 적고, `--style raw`로 과한 색 보정을 줄이세요. `--no text, watermark, black border, circular vignette, straight horizon, rectilinear`로 검은 테두리와 곧은 직선을 덜어내면 좋습니다. “circular fisheye”는 원형 마스크가 생기므로 대각선 어안을 원하면 “full-frame diagonal fisheye”라고 못 박으세요."
+        },
+        {
+          "model": "Runway",
+          "note": "영상 모델은 첫 프레임의 어안 왜곡을 몇 초 만에 펴 버리거나 지평선이 물결치듯 흔들리는 경향이 있습니다. “locked-off camera, static fisheye view, constant barrel distortion, stable curved horizon, no camera movement, no zoom, no lens correction, no stabilization”을 넣고 클립은 3~5초로 짧게 잡으세요. 인물이 렌즈 쪽으로 빠르게 다가오면 얼굴이 부풀거나 뭉개지므로 “slow gentle movement”로 제한하는 편이 안전합니다."
+        },
+        {
+          "model": "Kling",
+          "note": "인물이 화면 가장자리로 밀리면 얼굴과 팔다리가 크게 늘어나거나 손가락 수가 어긋나기 쉽습니다. “subject centered in the middle of the frame, natural face proportions, natural hands, curved architecture only at the edges”를 넣고, 회전이나 팬 같은 카메라 무빙 단어는 빼세요. 건물 윤곽은 “buildings arching overhead in wide curves”처럼 곡률을 문장으로 고정해야 중간에 곧게 펴지지 않습니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "검은 원형 테두리나 과한 비네팅을 덧붙이고 색을 지나치게 채우는 경향이 있습니다. “full-frame fisheye filling the entire frame, edge to edge image, natural afternoon colors, no black border, no circular mask, no heavy vignette, no oversaturation”으로 눌러 주고, 빠른 카메라 이동이나 줌은 요구하지 마세요. 스타일 단어를 많이 섞기보다 “fisheye lens, 180-degree barrel distortion, curved horizon” 세 가지를 앞머리에 두는 편이 읽히기 쉽습니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/lens-depth/c-09.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "유럽 구시가지의 좁은 골목 한가운데서 노란 후드티를 입은 젊은 여성이 카메라 코앞에서 웃고 있고, 180° 어안 렌즈로 담아 양옆 건물이 머리 위로 둥글게 휘어 아치를 이루며 하늘과 자갈길이 둥근 지구본처럼 감긴 장면"
+      },
+      "thumb": {
+        "src": "/images/atlas/lens-depth/c-09-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
     }
   ],
   "publishedAt": "2026-12-29",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/lens-depth/og.jpg",
