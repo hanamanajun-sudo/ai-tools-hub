@@ -13,6 +13,7 @@
 - [화풍 프롬프트 도감](https://ktoolu.com/atlas/c/look): 시네마틱·필름 그레인 등 질감 프롬프트
 - [LINE 스티커(스탬프) 규격 총정리](https://ktoolu.com/guides/line-sticker-size): LINE 크리에이터스 마켓 스티커 제출 규격
 - [ktoolu가 직접 만든 것](https://ktoolu.com/made): 직접 만들어 운영하는 웹 도구·앱 모음
+- [나 대신 세계일주](https://ktoolu.com/made/walkworld): 방치형 여행 게임 소개와 업데이트 소식
 
 ## 소개
 직접 만들어 운영하는 웹 도구·앱과, 만들면서 실제로 써본 AI 도구의 기록을 남기는 사이트입니다. AI 영상·이미지를 만들 때 바로 쓰는 사진·촬영 프롬프트를 주제별로 모은 '프롬프트 도감'과 실전 가이드·개발 기록 글을 제공합니다.
