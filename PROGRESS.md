@@ -3,6 +3,24 @@
 > 2026-09-12부로 이 저장소가 **ktoolu.com 본체**가 되었다. 구 ktoolu.com 코드베이스
 > (`클로드cowork/ktoolu.com`, Vercel)는 더 이상 도메인을 서빙하지 않는다.
 
+## 2027-01-01 — llms.txt 6개 사이트 배포
+
+### llms.txt (12/22 #사이트관리 지시, 12/25에 열린 PR 6건)
+- lalalakorea #32 · trip-blog #7 · infoepic #2 · gift-infoepic #2 · ai-tools-hub #37 · year-ktoolu #3 모두 머지·배포.
+- 머지 전 수정: lalalakorea 거주지 표기("한국 10년" → "일본 이주 10년")와 제목 일본어화, gift 가이드 개수 표기 제거,
+  ktoolu에 `/made/walkworld` 추가(대표 페이지 11개).
+- 라이브 확인(6곳): `/llms.txt` 200 text/plain, 없는 주소 404, robots.txt·sitemap·홈 canonical 정상.
+- 결과는 지시 스레드에 답글로 보고.
+- ktoolu 주요 페이지가 바뀌면 `public/llms.txt`도 함께 고칠 것(빌드가 자동으로 갱신하지 않음).
+
+### 그 밖
+- PR #50(12/30 작업 기록) 머지.
+- 도감 Vol.07 카드 2장 추가(#51·#52, 이 세션 작업 아님).
+
+### 확인 필요
+- [ ] AI 학습 봇 차단 규칙이 lalalakorea.com·trip에만 있고 infoepic·gift·ktoolu·year의 robots.txt에는 없음.
+  차단할 의도였다면 Cloudflare 설정 확인.
+
 ## 2026-12-30 — 제품 페이지 1단계 배포, 카드 버튼 구분
 
 ### 제품 페이지 (PR #48, 배포·라이브 확인)
