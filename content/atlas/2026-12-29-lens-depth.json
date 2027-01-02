@@ -3,12 +3,12 @@
   "slug": "lens-depth",
   "category": "look",
   "volume": 7,
-  "title": "렌즈·화각·심도 9가지 — 초점거리를 바꾸면 원근이 달라진다",
-  "subtitle": "24mm 광각부터 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로, 틸트시프트, 어안 렌즈까지. 같은 인물을 어떤 렌즈로 어느 거리에서 담는지에 따라 화면이 달라지는 아홉 가지.",
-  "description": "AI 영상·이미지 프롬프트에 쓰는 렌즈·화각·심도 아홉 가지. 24mm 광각, 35mm 스냅, 50mm 표준, 85mm 포트레이트, 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로, 틸트시프트, 어안 렌즈를 이미지와 영어 프롬프트로 정리했습니다.",
-  "lede": "같은 사람이 서 있는 같은 자리에서도 렌즈를 바꾸면 화면은 다른 사진이 됩니다. 24mm는 좁은 골목을 넓게 펼치고 가까운 사물을 부풀리며, 50mm는 눈으로 보는 비례를 그대로 담고, 85mm는 배경을 부드럽게 흩어 얼굴을 앞으로 데려옵니다. 망원으로 물러서면 먼 산이 인물 어깨 뒤에 바짝 다가오고, 조리개를 f/16까지 조이면 전경의 풀잎과 원경의 능선이 한꺼번에 또렷해집니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙, 실사 질감을 다뤘다면, 이 볼륨은 카메라 앞에 어떤 렌즈를 달고 어디에 서서 어느 조리개로 찍는지를 다룹니다. 이 볼륨의 이미지 아홉 장은 모두 AI로 생성한 것이고, 앞의 여섯 카드는 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었으며, 일곱 번째 매크로 카드는 인물 없이 꿀벌과 꽃을, 여덟 번째 틸트시프트 카드는 높은 곳에서 내려다본 광장의 작은 군중과 트램을, 마지막 어안 렌즈 카드는 좁은 골목 한가운데 선 여성의 뒤로 건물이 머리 위까지 둥글게 휘어 감기는 장면을 화면 가득 담았습니다. 24mm 광각의 환경 인물, 35mm 다큐멘터리 스냅, 50mm 표준의 정직한 비례, 85mm 포트레이트의 배경 분리, 135mm 망원의 압축, f/16 딥 포커스의 전 거리 선명함, 100mm 매크로의 1:1 극초접사, 틸트시프트의 미니어처 효과와 선택적 초점 띠, 어안 렌즈의 180° 곡선 왜곡까지 아홉 가지는 각각 넓이, 현장감, 비례, 분리, 압축, 선명, 배율, 초점면, 곡률이라는 서로 다른 층에서 초점거리와 조리개, 렌즈 면의 기울기, 화각 설계가 장면을 바꾸는 방식을 보여 줍니다. 각 카드에는 초점거리의 특성이 드러나는 생성 이미지, 언제 이 렌즈를 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 결과를 보고 화각과 거리, 조리개를 조정하는 편이 낫습니다.",
+  "title": "렌즈·화각·심도 10가지 — 초점거리를 바꾸면 원근이 달라진다",
+  "subtitle": "24mm 광각부터 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로, 틸트시프트, 어안 렌즈, 스플릿 디옵터까지. 같은 인물을 어떤 렌즈로 어느 거리에서 담는지에 따라 화면이 달라지는 열 가지.",
+  "description": "AI 영상·이미지 프롬프트에 쓰는 렌즈·화각·심도 열 가지. 24mm 광각, 35mm 스냅, 50mm 표준, 85mm 포트레이트, 135mm 망원 압축, f/16 딥 포커스, 100mm 매크로, 틸트시프트, 어안 렌즈, 스플릿 디옵터를 이미지와 영어 프롬프트로 정리했습니다.",
+  "lede": "같은 사람이 서 있는 같은 자리에서도 렌즈를 바꾸면 화면은 다른 사진이 됩니다. 24mm는 좁은 골목을 넓게 펼치고 가까운 사물을 부풀리며, 50mm는 눈으로 보는 비례를 그대로 담고, 85mm는 배경을 부드럽게 흩어 얼굴을 앞으로 데려옵니다. 망원으로 물러서면 먼 산이 인물 어깨 뒤에 바짝 다가오고, 조리개를 f/16까지 조이면 전경의 풀잎과 원경의 능선이 한꺼번에 또렷해집니다. 앞선 볼륨이 구도와 앵글, 조명, 색보정, 카메라 무빙, 실사 질감을 다뤘다면, 이 볼륨은 카메라 앞에 어떤 렌즈를 달고 어디에 서서 어느 조리개로 찍는지를 다룹니다. 이 볼륨의 이미지 열 장은 모두 AI로 생성한 것이고, 앞의 여섯 카드는 어깨 길이의 어두운 머리를 한 삼십 대 초반 여성을 공통 인물로 두되 장소와 옷, 빛을 카드마다 바꿔 만들었으며, 일곱 번째 매크로 카드는 인물 없이 꿀벌과 꽃을, 여덟 번째 틸트시프트 카드는 높은 곳에서 내려다본 광장의 작은 군중과 트램을, 아홉 번째 어안 렌즈 카드는 좁은 골목 한가운데 선 여성의 뒤로 건물이 머리 위까지 둥글게 휘어 감기는 장면을, 마지막 스플릿 디옵터 카드는 도서관 복도 왼쪽 가장자리의 여성과 오른쪽 끝 문가의 남성이 둘 다 선명하고 그 사이 책장만 가운데 세로 흐림 선을 따라 부드럽게 풀리는 장면을 화면 가득 담았습니다. 24mm 광각의 환경 인물, 35mm 다큐멘터리 스냅, 50mm 표준의 정직한 비례, 85mm 포트레이트의 배경 분리, 135mm 망원의 압축, f/16 딥 포커스의 전 거리 선명함, 100mm 매크로의 1:1 극초접사, 틸트시프트의 미니어처 효과와 선택적 초점 띠, 어안 렌즈의 180° 곡선 왜곡, 스플릿 디옵터의 좌우 두 초점면까지 열 가지는 각각 넓이, 현장감, 비례, 분리, 압축, 선명, 배율, 초점면, 곡률, 이중 초점이라는 서로 다른 층에서 초점거리와 조리개, 렌즈 면의 기울기, 화각 설계, 초점면의 분할이 장면을 바꾸는 방식을 보여 줍니다. 각 카드에는 초점거리의 특성이 드러나는 생성 이미지, 언제 이 렌즈를 꺼내야 하는지, 복사해서 쓸 수 있는 영어 프롬프트 한 줄, 그리고 모델별로 알려진 경향과 작성 주의점을 담았습니다. 카드마다 적어 둔 팁은 각 모델에 직접 넣어 확인한 기록이 아니라 공개 문서와 사용자 경험에서 흔히 전해지는 특성을 정리한 것이니, 프롬프트는 보장이 아니라 출발점으로 쓰고 결과를 보고 화각과 거리, 조리개를 조정하는 편이 낫습니다.",
   "howToUse": [
-    "프롬프트에는 렌즈 이름과 숫자를 함께 적습니다. “wide-angle”이나 “zoom lens”만 쓰면 모델이 어느 정도의 넓이인지, 얼마나 압축할지 결정하지 못합니다. “24mm wide-angle”, “50mm standard prime”, “135mm telephoto lens”, “f/16 deep focus”, “100mm macro, 1:1 magnification”, “45mm tilt-shift, f/2.8 miniature effect”, “8mm fisheye, 180° barrel distortion”처럼 초점거리·조리개·배율·렌즈 기능·화각을 숫자와 이름으로 밝히세요.",
+    "프롬프트에는 렌즈 이름과 숫자를 함께 적습니다. “wide-angle”이나 “zoom lens”만 쓰면 모델이 어느 정도의 넓이인지, 얼마나 압축할지 결정하지 못합니다. “24mm wide-angle”, “50mm standard prime”, “135mm telephoto lens”, “f/16 deep focus”, “100mm macro, 1:1 magnification”, “45mm tilt-shift, f/2.8 miniature effect”, “8mm fisheye, 180° barrel distortion”, “split diopter, both near and far subjects in sharp focus”처럼 초점거리·조리개·배율·렌즈 기능·화각·초점면 분할을 숫자와 이름으로 밝히세요.",
     "원근 과장과 압축은 화각만으로 정해지지 않습니다. 카메라와 피사체 사이의 거리를 문장에 함께 적어야 합니다. 광각은 “camera close to subject, about one meter away”로 가까이 붙고, 망원 압축은 “camera 15 meters away”처럼 멀리 물러서야 배경이 인물 뒤로 당겨집니다.",
     "한 장면에 렌즈 특성은 하나만 앞세웁니다. 광각 과장과 얕은 심도, 망원 압축과 딥 포커스를 동시에 요구하면 모델은 중간쯤의 어중간한 화면을 냅니다. 카드마다 적어 둔 초점거리나 조리개 하나를 중심에 두고, 나머지는 세기를 낮춰 곁들이세요."
   ],
@@ -453,10 +453,59 @@
         "kling",
         "pixverse"
       ]
+    },
+    {
+      "id": "c-10",
+      "title": "스플릿 디옵터 · 근경과 원경을 동시에 맞추는 두 개의 초점면",
+      "titleEn": "Split Diopter · Two Focal Planes from Near to Far in One Frame",
+      "when": "코앞의 인물과 먼 배경을 한 화면에서 동시에 칼초점으로 담고, 그 사이에 얇은 흐림 선을 남기는 스플릿 디옵터 연출입니다. 렌즈 앞에 반쪽짜리 볼록 렌즈(디옵터)를 끼워 화면의 절반은 가까운 거리에, 나머지 절반은 먼 거리에 초점을 맞춥니다. 그래서 왼쪽 가장자리의 옆얼굴과 오른쪽 끝 문가에 선 인물이 둘 다 선명하고, 그 사이 중간 거리의 책장과 배경만 부드럽게 풀립니다. 두 사람 사이의 긴장이나 엿듣는 듯한 시선을 한 프레임에 담고 싶을 때, 또는 f/16 딥 포커스로는 빛이 부족한 실내에서 두 개의 초점면을 만들고 싶을 때 씁니다.",
+      "body": "스플릿 디옵터(split diopter, split-field diopter)는 클로즈업용 볼록 렌즈를 반으로 잘라 만든 반쪽짜리 부착물입니다. 렌즈 앞 필터 자리에 끼우면 화면의 절반은 맨 렌즈 그대로여서 먼 배경에 초점이 맞고, 나머지 절반은 +1~+3디옵터의 볼록 렌즈가 빛을 더 꺾어 0.5~1m 앞의 근경에 초점을 맞춥니다. 디옵터 세기는 미터의 역수라 +2는 렌즈가 무한대 초점일 때 약 0.5m, +1은 약 1m, +0.5는 약 2m 앞이 선명해집니다. 그래서 초점은 맨 렌즈로 먼 쪽에 먼저 맞춘 뒤, 근경이 맞는 세기의 디옵터를 고릅니다. 부착물은 회전할 수 있어 흐림 선을 세로로, 가로로, 대각선으로 둘 수 있고, 프레임 가운데 일부만 디옵터로 덮는 스트립형도 있습니다. 이 기법은 1930~40년대 그레그 톨랜드(Gregg Toland)가 깊은 심도 촬영과 함께 발전시키기 시작해, 1970~80년대 브라이언 드 팔마가 「블로우 아웃」(1981)과 「언터처블」(1987)에서 즐겨 쓰며 널리 알려졌습니다. 「All the President's Men」(1976)과 「Reservoir Dogs」(1992)에도 같은 방식의 장면이 나옵니다.\n\n핵심은 초점면이 두 개로 갈라진다는 점입니다. 디옵터는 조리개를 조여 심도를 늘리는 장치가 아니라, 렌즈의 초점 거리를 바꿔 두 번째 초점면을 하나 더 만드는 장치입니다. 그래서 가까운 절반과 먼 절반은 각자 자기 심도를 가지고 선명하게 남고, 두 면이 맞닿는 컷의 가장자리에는 부드럽게 흐린 경계선이 생깁니다. 조리개를 f/4~f/5.6 이상으로 조이면 이 흐림 선이 가늘어지고 열면 넓어집니다. 또 망원 렌즈일수록 선이 넓고 부드러워지며, 광각 렌즈일수록 선이 또렷하게 보입니다. 쓰임새는 두 갈래입니다. 첫째는 근경과 원경의 인물을 한 화면에 동시에 세우는 장면입니다. 한쪽 가장자리에 어깨 너머 얼굴을 크게 두고 반대쪽 끝에 상대를 작게 세우면, 관객이 두 사람 사이에 서서 엿듣는 듯한 긴장과 대비가 생깁니다. 둘째는 실내에서 깊은 심도를 만드는 것입니다. f/16까지 조이면 빛이 부족한 실내에서는 노출을 감당하기 어려운데, 스플릿 디옵터는 두 피사체만 골라 선명하게 남기고 가운데는 흐리게 둘 수 있습니다. 다른 카드와의 차이도 분명합니다. Vol.07 c-06의 f/16 딥 포커스는 전경부터 원경까지 전부 선명하고 중간 흐림 선이 없으며, c-08 틸트시프트는 초점면을 기울여 가운데 띠만 선명하고 위아래가 흐려지는 반대 모양입니다. c-04 85mm 포트레이트와 c-05 135mm 망원 압축은 한 장면에 초점면이 하나뿐이라 한쪽만 선명하고 나머지는 흐려집니다. 스플릿 디옵터는 선명한 면이 좌우 두 군데이고 그 사이에만 흐림 선이 있다는 것이 정체성입니다.\n\n프롬프트에서는 “split diopter”라는 말을 앞머리에 두고, 화면이 어떻게 나뉘는지 위치와 초점을 문장으로 풀어 씁니다. “split diopter shot, left half of the frame is a tack-sharp close-up of a woman in the near foreground, right half of the frame is a tack-sharp far background of a man standing in a doorway at the end of the room, the middle distance between them is heavily out of focus with a narrow vertical blurred seam line down the center”처럼 왼쪽 근경·오른쪽 원경·가운데 흐림 선 세 가지를 한꺼번에 지정하세요. “both near and far subjects in equal sharp focus”로 두 초점면이 같은 선명도임을 못 박고, “50mm lens, f/5.6”처럼 초점 거리와 조리개도 적어 주면 좋습니다. 반대로 “blurry foreground”, “out-of-focus background”, “bokeh background”, “shallow depth of field” 같은 흔한 표현은 한쪽 면만 흐리게 만들어 두 초점면 효과를 무너뜨리니 빼세요. 흐림 선은 되도록 화면 한가운데가 아니라 문틀·책장 기둥처럼 직선이 있는 자리나 디테일이 적은 배경 위에 놓으면 덜 튑니다.\n\n실패는 네 갈래입니다. 첫째, “split diopter”라는 단어를 모델이 알아듣지 못해 평범한 얕은 심도 사진이 나오는 경우 — 얼굴은 선명한데 배경 인물이 흐릿하다면 “both subjects in sharp focus, foreground subject and background subject both tack sharp, foreground close-up on the left edge, background figure far away on the right, blurred soft vertical seam between them”처럼 두 사람의 선명도를 각각 거듭 밝히세요. 둘째, 흐림 선이 사라지고 그냥 딥 포커스 사진이 되는 경우 — “a visible soft out-of-focus vertical band in the middle of the frame, middle distance blurry with a soft seam line, only the near left subject and the far right subject are sharp”로 가운데만 골라 흐리게 만드세요. 셋째, 선이 너무 날카롭게 잘려 이어 붙인 합성 사진처럼 보이거나 유리판·거울·창문 반사처럼 나오는 경우 — “seamless single photograph, natural soft transition at the seam, no collage, no split screen, no mirror, no glass pane”을 넣고 “split screen, diptych, collage, reflection”을 피하세요. 넷째, 가까운 얼굴이 과하게 부풀거나 손가락이 뭉개지는 경우 — 근경 인물은 어깨 위 옆얼굴 정도로 두고 “natural face proportions, natural hands, realistic anatomy”를 넣으며, 렌즈 바로 앞까지 붙는 “macro close-up right against the lens” 같은 표현은 피하세요.",
+      "chips": [
+        "두 개의 초점면",
+        "가운데 흐림 선",
+        "근경+원경 동시 선명"
+      ],
+      "spec": "스플릿 디옵터 +1~+2 · 50mm · f/4~f/5.6 · 좌우 두 초점면 · 가운데 흐림 선",
+      "prompt": "split diopter cinematic film still, 50mm lens at f/5.6, two focal planes in equal tack-sharp focus: on the left edge of the frame a woman with shoulder-length dark hair in a camel coat in crisp close-up from the shoulders up, seen in profile facing right, very close to the camera in the near foreground; far away on the right side of the frame a man in a dark suit stands in an open doorway at the end of the room, also razor sharp; the middle distance between them is heavily out of focus, wooden bookshelves dissolving into soft bokeh with a narrow soft blurred vertical seam line running from top to bottom in the center of the frame, old library corridor interior, warm late afternoon window light, photorealistic, natural face proportions, single continuous photograph, no text, no lettering, no signage, no watermark, 16:9 --ar 16:9",
+      "tips": [
+        {
+          "model": "Midjourney",
+          "note": "“split diopter”만으로는 잘 알아듣지 못하고 평범한 얕은 심도나 딥 포커스 사진으로 나오는 경향이 있습니다. “two focal planes, both the near foreground subject on the left edge and the distant background figure on the right in tack-sharp focus, middle distance heavily blurred with a soft vertical seam line down the center, 50mm lens”처럼 화면 분할과 두 초점면을 풀어 쓰세요. `--style raw`로 색 보정을 줄이고 `--no blurry foreground, out-of-focus background, split screen, collage, mirror, text, watermark`로 한쪽 흐림과 합성 느낌을 덜어내면 좋습니다."
+        },
+        {
+          "model": "Runway",
+          "note": "영상 모델은 두 초점면을 금세 잃고 한쪽으로 초점이 쏠리거나 흐림 선이 물결처럼 흔들리는 경향이 있습니다. “locked-off camera, static split diopter shot, both near foreground subject and far background subject stay in sharp focus, constant soft vertical blur line in the middle, no camera movement, no zoom, no focus pull, no rack focus”를 넣고 클립은 3~5초로 짧게 잡으세요. 근경 인물과 원경 인물 사이를 누가 지나가게 하면 크기가 순간적으로 부풀어 보이므로 “no one walks between the two subjects”로 막는 편이 안전합니다."
+        },
+        {
+          "model": "Kling",
+          "note": "근경 인물이 움직이면 얼굴이 늘어나거나 손가락이 어긋나기 쉽고, 원경 인물은 흐려지거나 사라지는 경향이 있습니다. “foreground subject on the left stays in sharp focus in profile, natural face proportions, natural hands, background figure on the right stays small and sharp, soft vertical blur seam in the center”를 넣고, 회전·팬·줌 같은 카메라 무빙 단어는 빼세요. 인물의 움직임은 “very slow subtle movement”로 제한하면 두 초점면이 안정적으로 유지됩니다."
+        },
+        {
+          "model": "PixVerse",
+          "note": "흐림 선을 과한 빛 번짐(lens flare)이나 비네팅으로 덧붙이거나, 화면을 좌우로 딱 잘라 합성한 듯한 이중 화면처럼 만드는 경향이 있습니다. “single continuous photograph, natural soft-edged vertical blur band in the middle, no hard split line, no split screen, no lens flare, no heavy vignette, no collage”로 눌러 주고, “split diopter, dual focus plane, both near and far subjects sharp” 세 가지를 앞머리에 두는 편이 읽히기 쉽습니다."
+        }
+      ],
+      "image": {
+        "src": "/images/atlas/lens-depth/c-10.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "오래된 도서관 복도에서 스플릿 디옵터로 담은 장면 — 화면 왼쪽 가장자리의 카멜색 코트를 입은 여성이 옆얼굴 클로즈업으로 칼초점이고, 오른쪽 끝 문가에 선 검은 정장 남성도 또렷하게 선명하며, 그 사이 중간 거리의 책장은 부드럽게 흐려져 가운데 세로로 가는 흐림 선이 지나가는 화면"
+      },
+      "thumb": {
+        "src": "/images/atlas/lens-depth/c-10-thumb.webp",
+        "width": 640,
+        "height": 360
+      },
+      "toolIds": [
+        "midjourney",
+        "runway",
+        "kling",
+        "pixverse"
+      ]
     }
   ],
   "publishedAt": "2026-12-29",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "author": "ktoolu",
   "ogImage": {
     "src": "/images/atlas/lens-depth/og.jpg",
